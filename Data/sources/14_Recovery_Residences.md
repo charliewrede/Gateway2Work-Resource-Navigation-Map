@@ -1,6 +1,19 @@
-# Layer 14 — Recovery Residences / Sober Living
+# Layer 14 — Recovery Residences and Transitional Housing
 
-**Output:** `Data/Recovery_Residences_by_City.geojson` (22 city points: 80 Oxford Houses, 655 beds) · **Build script:** `scripts/build_14_recovery_residences.py` · **Built:** 2026-11-13
+**Output:** `Data/Recovery_Residences.geojson` (25 points: 22 Oxford House city summaries covering 80 houses and 655 beds, plus 3 reentry transitional housing sites) · **Build script:** `scripts/build_14_recovery_residences.py` · **Built:** 2026-11-13 (Oxford) · **Merged:** 2026-11-30
+
+> **A major rebuild of this layer is planned.** On 2026-11-30 Layer 12 (Halfway Houses and Transitional Housing) was retired and its 3 sites were added here, unchanged. The file was renamed from `Recovery_Residences_by_City.geojson`, because it no longer holds only city summaries. Each point's `housing_type` says which kind it is.
+
+## 0. Reentry transitional housing sites (from former Layer 12)
+These are programs and facilities with published addresses, not private homes, so they are mapped at their street addresses. The city-summary privacy rule below still applies to recovery homes.
+
+| Site | Source | Coordinates |
+|---|---|---|
+| Independence House (RRK Enterprise), 2765 S Federal Blvd, Denver: federal BOP Residential Reentry Center, 25 beds (20 M / 5 F), contract expires 05-31-2030 | **BOP RRC public feed**, https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json, saved as `Data/raw/bop_rrc.json`. The only Colorado RRC among 154 nationally. | BOP |
+| Bridge House Ready to Work, Boulder (4747 Table Mesa Dr): paid work plus transitional housing | WAGEES partner page, https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/ | Census |
+| Bridge House Ready to Work, Aurora (3176 S Peoria Ct) | Same WAGEES page | OpenStreetMap |
+
+Not the same as Independence House Pecos (4101 Pecos St), a state community corrections program in Layer 5. For what was searched and not added, see [12_Halfway_Houses.md](12_Halfway_Houses.md) section 3.
 
 ## 1. Is there a statewide dataset?
 | Searched | Result |

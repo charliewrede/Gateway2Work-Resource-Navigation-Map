@@ -269,6 +269,12 @@
   "matched": "1071 COURTESY RD, LOUISVILLE, CO, 80027",
   "method": "census-rooftop"
  },
+ "1073 MAIN AVENUE, DURANGO, CO 81301": {
+  "lat": 37.275248,
+  "lon": -107.880161,
+  "matched": "1073 MAIN AVE, DURANGO, CO, 81301",
+  "method": "census-rooftop"
+ },
  "108 WEST BASELINE RD, LAFAYETTE, CO 80026": {
   "lat": 40.000175,
   "lon": -105.091548,
@@ -285,6 +291,12 @@
   "lat": 38.546569,
   "lon": -106.926444,
   "matched": "109 E GEORGIA AVE, GUNNISON, CO, 81230",
+  "method": "census-rooftop"
+ },
+ "109 E VICTORY WAY, CRAIG, CO 81625": {
+  "lat": 40.514309,
+  "lon": -107.545892,
+  "matched": "109 E VICTORY WAY, CRAIG, CO, 81625",
   "method": "census-rooftop"
  },
  "109 E. GEORGIA, GUNNISON, CO 81230": {
@@ -315,6 +327,12 @@
   "lat": 38.221668,
   "lon": -103.756477,
   "matched": "110 E 6TH ST, ORDWAY, CO, 81063",
+  "method": "census-rooftop"
+ },
+ "110 MAIN STREET, CANON CITY, CO 81212": {
+  "lat": 38.438118,
+  "lon": -105.245647,
+  "matched": "110 MAIN ST, CANON CITY, CO, 81212",
   "method": "census-rooftop"
  },
  "110 N. RIVERVIEW ROAD, STERLING, CO 80751": {
@@ -447,6 +465,12 @@
   "lat": 38.829893,
   "lon": -104.785503,
   "matched": "115 S PARKSIDE DR, COLORADO SPRINGS, CO, 80910",
+  "method": "census-rooftop"
+ },
+ "1150 ACADEMY PARK LOOP, COLORADO SPRINGS, CO 80910": {
+  "lat": 38.815115,
+  "lon": -104.759845,
+  "matched": "1150 ACADEMY PARK LOOP, COLORADO SPRINGS, CO, 80910",
   "method": "census-rooftop"
  },
  "11500 W SECURITY AVENUE, LAKEWOOD, CO 80215": {
@@ -911,6 +935,12 @@
   "matched": "1410 W 13TH ST, PUEBLO, CO, 81003",
   "method": "census-rooftop"
  },
+ "14100 E EXPOSITION AVE, AURORA, CO 80012": {
+  "lat": 39.703827,
+  "lon": -104.824942,
+  "matched": "14100 E EXPOSITION AVE, AURORA, CO, 80012",
+  "method": "census-rooftop"
+ },
  "14100 E EXPOSITION AVENUE, AURORA, CO 80012": {
   "lat": 39.703827,
   "lon": -104.824942,
@@ -939,6 +969,12 @@
   "lat": 39.722607,
   "lon": -105.158017,
   "matched": "14162 W 4TH AVE, GOLDEN, CO, 80401",
+  "method": "census-rooftop"
+ },
+ "1417 AIRPORT ROAD, RIFLE, CO 81650": {
+  "lat": 39.522594,
+  "lon": -107.776312,
+  "matched": "1417 AIRPORT RD, RIFLE, CO, 81650",
   "method": "census-rooftop"
  },
  "1420 AUSTIN BLUFFS PARKWAY, COLORADO SPRINGS, CO 80918": {
@@ -1859,6 +1895,12 @@
   "matched": "2255 MIDPOINT DR, FORT COLLINS, CO, 80525",
   "method": "census-rooftop"
  },
+ "226 N 3RD STREET, STERLING, CO 80751": {
+  "lat": 40.625734,
+  "lon": -103.206929,
+  "matched": "226 N 3RD ST, STERLING, CO, 80751",
+  "method": "census-rooftop"
+ },
  "2271 N FRONTAGE RD W C, VAIL, CO 81657": {
   "lat": 39.628769,
   "lon": -106.420589,
@@ -1989,6 +2031,12 @@
   "lat": 39.302871,
   "lon": -102.270755,
   "matched": "251 16TH ST, BURLINGTON, CO, 80807",
+  "method": "census-rooftop"
+ },
+ "2516 FORESIGHT CIRCLE, GRAND JUNCTION, CO 81505": {
+  "lat": 39.092078,
+  "lon": -108.58652,
+  "matched": "2516 FORESIGHT CIR, GRAND JUNCTION, CO, 81505",
   "method": "census-rooftop"
  },
  "2520 55TH STREET, BOULDER, CO 80301": {
@@ -2219,6 +2267,12 @@
   "matched": "300 4TH ST, FAIRPLAY, CO, 80440",
   "method": "census-rooftop"
  },
+ "300 E HAMPDEN AVENUE, ENGLEWOOD, CO 80113": {
+  "lat": 39.653108,
+  "lon": -104.983992,
+  "matched": "300 E HAMPDEN AVE, ENGLEWOOD, CO, 80113",
+  "method": "census-rooftop"
+ },
  "3000 S COLLEGE AVENUE, FORT COLLINS, CO 80525": {
   "lat": 40.5463,
   "lon": -105.0769,
@@ -2254,6 +2308,12 @@
   "lon": -105.423769,
   "matched": "APPROXIMATE - town center of San Luis (courthouse address did not geocode)",
   "method": "manual"
+ },
+ "3045 AEROTECH PARKWAY, MONTROSE, CO 81401": {
+  "lat": 38.510279,
+  "lon": -107.909997,
+  "matched": "3045 AEROTECH PKWY, MONTROSE, CO, 81401",
+  "method": "census-rooftop"
  },
  "305 MURPHY DRIVE, ALAMOSA, CO 81101": {
   "lat": 37.47541,
@@ -2295,6 +2355,12 @@
   "lat": 40.603433,
   "lon": -105.081852,
   "matched": "309 HICKORY ST, FORT COLLINS, CO, 80524",
+  "method": "census-rooftop"
+ },
+ "310 LASHLEY STREET, LONGMONT, CO 80501": {
+  "lat": 40.164387,
+  "lon": -105.088102,
+  "matched": "310 LASHLEY ST, LONGMONT, CO, 80504",
   "method": "census-rooftop"
  },
  "3131 W 14TH AVENUE, DENVER, CO 80204": {
@@ -2385,6 +2451,12 @@
   "lat": 40.583848,
   "lon": -105.075473,
   "matched": "324 REMINGTON ST, FORT COLLINS, CO, 80524",
+  "method": "census-rooftop"
+ },
+ "3257 W 20TH STREET, GREELEY, CO 80634": {
+  "lat": 40.406545,
+  "lon": -104.733361,
+  "matched": "3257 W 20TH ST, GREELEY, CO, 80634",
   "method": "census-rooftop"
  },
  "3260 AIRPORT RD, BOULDER, CO 80301": {
@@ -2854,6 +2926,12 @@
   "lon": -105.0068,
   "matched": "4101, North Pecos Street, Sunnyside, Denver, Colorado, 80211, United States",
   "method": "osm-nominatim"
+ },
+ "4109 N ELIZABETH STREET, PUEBLO, CO 81008": {
+  "lat": 38.311507,
+  "lon": -104.615481,
+  "matched": "4109 N ELIZABETH ST, PUEBLO, CO, 81008",
+  "method": "census-rooftop"
  },
  "412 STATE AVE, ALAMOSA, CO 81101": {
   "lat": 37.469104,
@@ -3459,6 +3537,12 @@
   "lat": 35.464502,
   "lon": -97.622558,
   "matched": "6101 W RENO AVE, OKLAHOMA CITY, OK, 73127",
+  "method": "census-rooftop"
+ },
+ "617 RATON, LA JUNTA, CO 81050": {
+  "lat": 37.982734,
+  "lon": -103.541623,
+  "matched": "617 RATON AVE, LA JUNTA, CO, 81050",
   "method": "census-rooftop"
  },
  "618 CLINTON ST, RIDEWAY, CO 81432": {
@@ -4091,6 +4175,12 @@
   "matched": "8781 S REDWOOD RD, WEST JORDAN, UT, 84088",
   "method": "census-rooftop"
  },
+ "8800 SHERIDAN BOULEVARD, WESTMINSTER, CO 80031": {
+  "lat": 39.856467,
+  "lon": -105.054622,
+  "matched": "8800 SHERIDAN BLVD, WESTMINSTER, CO, 80031",
+  "method": "census-rooftop"
+ },
  "8805 W 14TH AVE # 200, LAKEWOOD, CO 80215": {
   "lat": 39.738478,
   "lon": -105.095613,
@@ -4203,6 +4293,12 @@
   "lat": 40.423665,
   "lon": -104.690751,
   "matched": "912 8TH AVE, GREELEY, CO, 80631",
+  "method": "census-rooftop"
+ },
+ "915 4TH STREET, ALAMOSA, CO 81101": {
+  "lat": 37.469338,
+  "lon": -105.870417,
+  "matched": "915 4TH ST, ALAMOSA, CO, 81101",
   "method": "census-rooftop"
  },
  "915 WALNUT ST, LOUISVILLE, CO 80027": {

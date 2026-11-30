@@ -358,7 +358,7 @@ export const POPUP_LAYOUT = {
         // Workforce Centers: CDLE office number, original CDLE spelling, typo notes
         "office_id", "cdle_name", "corrections_note",
         // HIFLD record identifiers and dates (kept in the data and CSVs)
-        "hifld_name", "hifld_validated", "bha_name", "services_source"
+        "hifld_name", "hifld_validated", "bha_name", "services_source", "counties_served_source"
     ],
     // nicer labels for some attribute fields (others are made readable automatically)
     labels: {
@@ -413,9 +413,8 @@ export const LAYERS = [
     { file: "Jails.geojson",                                  label: "Jails (L6)",                                    group: "Referral Sources", color: "#795548", shape: "square", visible: false },
     { file: "Community_Corrections.geojson",                  label: "Community Corrections (L5)",                    group: "Referral Sources", color: "#8D6E63", shape: "diamond", visible: false },
     { file: "Probation_and_Parole_Offices.geojson",           label: "Probation & Parole Offices (L11)",              group: "Referral Sources", color: "#5D4037", shape: "triangle", visible: false },
-    { file: "Halfway_Houses_and_Transitional_Housing.geojson", label: "Halfway Houses & Transitional Housing (L12)",   group: "Referral Sources", color: "#A1887F", shape: "drop", visible: false },
     { file: "Substance_Use_and_Mental_Health_Treatment.geojson", label: "Treatment & Mental Health Centers (L4)",     group: "Referral Sources", color: "#C62828", shape: "cross", visible: false },
-    { file: "Recovery_Residences_by_City.geojson",            label: "Recovery Residences - by city (L14)",           group: "Referral Sources", color: "#EF6C00", shape: "drop", visible: false },
+    { file: "Recovery_Residences.geojson",                    label: "Recovery Residences & Transitional Housing (L14)", group: "Referral Sources", color: "#EF6C00", shape: "drop", visible: false },
 
     // ---- Community supports -------------------------------------------------
     { file: "Recovery_Community_Organizations.geojson",       label: "Recovery Community Organizations (L13)",        group: "Community Supports", color: "#D81B60", shape: "star", visible: false },

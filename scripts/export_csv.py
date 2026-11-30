@@ -106,6 +106,22 @@ for path in sorted(glob.glob(os.path.join(DATA, "*.geojson"))):
 
 changed = save("All_Layers.csv", to_csv(all_rows, ["layer"] + columns(all_rows)))
 print(f"  {'All_Layers.csv':52} {len(all_rows):4} rows  {'updated: ' + ', '.join(changed) if changed else 'unchanged'}")
+
+# Layers that were removed or renamed: stop retrying them, and list (never delete)
+# any old copies left in the shared SharePoint folder so staff can remove them.
+current = {l["layer"] for l in all_rows}
+current = {c + ".csv" for c in current} | {"All_Layers.csv"}
+PENDING &= current
+for old in sorted(set(os.listdir(OUT)) - current - {".sharepoint_pending.txt"}):
+    if old.endswith(".csv"):
+        print(f"  NOTE: data_csv/{old} has no matching layer any more - delete it")
+if os.path.isdir(SHAREPOINT):
+    try:
+        stale = sorted(f for f in os.listdir(SHAREPOINT) if f.endswith(".csv") and f not in current)
+    except OSError:
+        stale = []
+    for old in stale:
+        print(f"  NOTE: SharePoint Data_CSV/{old} is from a removed or renamed layer - delete it there if no one needs it")
 with open(PENDING_FILE, "w") as fh:
     fh.write("\n".join(sorted(PENDING)))
 if PENDING:

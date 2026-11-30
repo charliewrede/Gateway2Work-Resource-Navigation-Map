@@ -22,9 +22,9 @@ LAYERS = [
     (9, "DVR Offices", "DVR_Offices", "09_DVR.md"),
     (10, "Reentry and Transitional Services", "Reentry_and_Transitional_Services", "10_Reentry.md"),
     (11, "Probation and Parole Offices", "Probation_and_Parole_Offices", "11_Probation_and_Parole.md"),
-    (12, "Halfway Houses and Transitional Housing", "Halfway_Houses_and_Transitional_Housing", "12_Halfway_Houses.md"),
+    (12, "Halfway Houses and Transitional Housing (retired 2026-11-30, merged into 14)", None, "12_Halfway_Houses.md"),
     (13, "Recovery Community Organizations", "Recovery_Community_Organizations", "13_Recovery_Community_Organizations.md"),
-    (14, "Recovery Residences (by city)", "Recovery_Residences_by_City", "14_Recovery_Residences.md"),
+    (14, "Recovery Residences and Transitional Housing", "Recovery_Residences", "14_Recovery_Residences.md"),
     (15, "Homelessness and Housing Services", "Homelessness_and_Housing_Services", "15_Homelessness.md"),
     (16, "Community Colleges and Technical Schools", "Community_Colleges_and_Technical_Schools", "16_Community_Colleges_and_Technical_Schools.md"),
     (17, "Apprenticeship Programs", "Apprenticeship_Programs", "17_Apprenticeship.md"),
@@ -55,7 +55,8 @@ for num, title, layer, writeup in LAYERS:
     out.append(f"Write-up: [sources/{writeup}](sources/{writeup})")
     out.append("")
     if layer is None:
-        out += ["**Not built yet** - see the write-up for why and what is needed.", ""]
+        out += ["**Retired** - its sites are now in Layer 14 (see the write-up)." if "retired" in title
+                else "**Not built yet** - see the write-up for why and what is needed.", ""]
         continue
     feats = json.load(open(os.path.join(DATA, layer + ".geojson"), encoding="utf-8"))["features"]
     groups = collections.defaultdict(list)

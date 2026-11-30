@@ -1,21 +1,19 @@
 """
 Layer 10 - Reentry and Transitional Services
-Layer 12 - Halfway Houses and Transitional Housing
+(Layer 12, Halfway Houses, was retired 2026-11-30; its 3 sites moved to Layer 14,
+ scripts/build_14_recovery_residences.py.)
 
-PROVENANCE SUMMARY (full write-ups: Data/sources/10_Reentry.md, 12_Halfway_Houses.md)
+PROVENANCE SUMMARY (full write-up: Data/sources/10_Reentry.md)
   WAGEES network : official partner roster + each partner's page on wageesco.org
                    (Latino Coalition for Community Leadership, CDOC's WAGEES
                    grant intermediary). Raw: Data/raw/wagees_partners.html,
                    Data/raw/wagees/*.html. Addresses from the page text or the
                    page's embedded Google Maps link.
-  Named in PDF   : Center for Employment Opportunities, Second Chance Center,
-                   The Reentry Initiative, CCJRC (own sites / directories).
-  Halfway houses : BOP Residential Reentry Center feed
-                   https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json
-                   (Data/raw/bop_rrc.json) + Bridge House Ready-to-Work residences.
+  Layer 10 maps WAGEES partners only (project decision 2026-11-30). Center for
+                   Employment Opportunities (Denver, Colorado Springs) and CCJRC were
+                   removed; see git history before that date.
 """
-import json, os
-from common import geocoded_feature, make_feature, write_layer, RAW
+from common import geocoded_feature, write_layer
 
 W = "https://wageesco.org/community-partners/"
 WSRC = "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)"
@@ -26,12 +24,6 @@ REENTRY = [
   "Reentry case management, employment prep, housing (CREW transitional housing), record-sealing events; WAGEES partner (Aurora, Englewood, Westminster)", True),
  ("The Reentry Initiative", "402 Kimbark Street", "Longmont", "80501", "720-640-9513", "https://www.reentryinitiative.org/", W+"the-reentry-initiative/",
   "Reentry mentoring, employment and transitional support; WAGEES partner (Boulder, Longmont)", True),
- ("Center for Employment Opportunities (CEO) - Denver", "3532 N Franklin Street, Suite S", "Denver", "80205", "720-279-8489", "https://www.ceoworks.org/locations/denver", "https://www.ceoworks.org/locations/denver",
-  "Transitional paid employment, job coaching and placement, retention services for people recently released", False),
- ("Center for Employment Opportunities (CEO) - Colorado Springs", "888 Garden of the Gods Road, Suite 110", "Colorado Springs", "80907", "719-694-5450", "https://www.ceoworks.org/locations/colorado-springs", "https://remerg.com/resources/center-for-employment-opportunities-3/",
-  "Transitional paid employment, job coaching and placement, retention services", False),
- ("Colorado Criminal Justice Reform Coalition (CCJRC)", "821 22nd Street", "Denver", "80205", None, "https://www.ccjrc.org/", "https://www.ccjrc.org/wagees",
-  "Reentry resources, advocacy and justice-system connections; helped create WAGEES", False),
  ("The Empowerment Program (women only)", "1600 York Street", "Denver", "80206", "303-320-1989", "https://www.empowermentprogram.org/", W+"the-empowerment-program/",
   "Gender-responsive reentry, housing, employment and health services for women; WAGEES partner", True),
  ("Life-Line Colorado", "1240 W Bayaud Avenue", "Denver", "80223", "720-328-5650", "https://life-linecolorado.org/", W+"life-line-colorado/",
@@ -66,7 +58,8 @@ REENTRY = [
 
 feats, probs = [], []
 for name, a, city, z, ph, web, url, svc, wag in REENTRY:
-    src = WSRC if wag else "Organization website / directory listing (see source_url)"
+    assert wag, f"Layer 10 maps WAGEES partners only: {name}"
+    src = WSRC
     f, p = geocoded_feature(dict(name=name, address=a, city=city, zip=z, phone=ph, website=web, services=svc),
                             "Reentry and Transitional Services", src, url)
     if p: probs.append(p); continue
@@ -76,25 +69,3 @@ for name, a, city, z, ph, web, url, svc, wag in REENTRY:
     feats.append(f)
 write_layer("Reentry_and_Transitional_Services.geojson", feats, probs)
 
-# ---------------- Layer 12: Halfway houses & transitional housing -------------
-rrc = json.load(open(os.path.join(RAW, "bop_rrc.json"), encoding="latin1"))["RRC"]
-hh, probs = [], []
-for r in rrc:
-    if r["state"] != "CO":
-        continue
-    hh.append(make_feature(float(r["longitude"]), float(r["latitude"]), name=r["name"],
-        category="Halfway Houses and Transitional Housing", housing_type="Federal Residential Reentry Center (BOP halfway house)",
-        address=r["address"], city=r["city"].title(), zip=r["zipCode"], phone=r["phoneNum"], website=r.get("contractWebSite"),
-        beds=f"{r['totalBeds']} ({r['maleBeds']} male, {r['femaleBeds']} female)", contract_expires=r["expirationDate"],
-        source="Federal Bureau of Prisons RRC feed", source_url="https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json",
-        geocode="source (BOP)"))
-for name, a, city, z in [("Bridge House Ready to Work - Boulder", "4747 Table Mesa Drive", "Boulder", "80305"),
-                         ("Bridge House Ready to Work - Aurora", "3176 S Peoria Court", "Aurora", "80014")]:
-    f, p = geocoded_feature(dict(name=name, address=a, city=city, zip=z, phone="303-575-4962",
-                                 website="https://boulderbridgehouse.org/",
-                                 services="Paid work + transitional housing program; WAGEES partner (Boulder, Aurora, Englewood)"),
-                            "Halfway Houses and Transitional Housing", WSRC, W + "bridge-house-ready-to-work-boulder/")
-    if p: probs.append(p); continue
-    f["properties"]["housing_type"] = "Reentry transitional housing with employment (Ready to Work)"
-    hh.append(f)
-write_layer("Halfway_Houses_and_Transitional_Housing.geojson", hh, probs)

@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ORDER = ["build_07_prisons.py", "build_06_jails.py", "build_05_community_corrections.py",
          "build_04_treatment.py", "build_02_workforce_centers.py", "build_16_colleges.py",
          "build_24_veterans.py", "build_11_probation_parole.py", "build_22_legal_aid.py",
-         "build_10_12_reentry_and_transitional_housing.py", "build_18_adult_education.py",
+         "build_10_reentry.py", "build_18_adult_education.py",
          "build_23_community_mental_health.py", "build_09_dvr.py", "build_14_recovery_residences.py",
          "build_08_ips.py", "build_01_13_15.py"]
 extra = sorted(f for f in os.listdir(HERE) if f.startswith("build_") and f not in ORDER)

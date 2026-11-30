@@ -64,4 +64,4 @@ The old version is in git history.
 - **Embrave 3950 N Nevada:** Embrave's own site listed two residential buildings. HIFLD Prison_Points (FEMA, item updated 2022-10-28) also lists "3808 Residential Facility" (3808 N Nevada Ave, 135 beds, record dated 2020) and "Colorado Correction Inc 3905 Residential Facility" (3950 N Nevada Ave) as separate residential sites besides Roberts Road. Ask the 4th JD board (719-520-6987) whether 3950 N Nevada should be mapped as a second site of ComCor/EMBRAVE.
 - **Joe Pelle Center:** the only phone on the DCJ list is the director's (970-449-2781). For referrals, the list gives 303-441-4711, which appears as the board's referral line.
 - **Updating:** when the DCJ page changes, copy it into a new `Data/raw/dcj_occ_<date>/` folder with the same three file names, change `DIR` in the build script, and run `python3 scripts/run_all.py`.
-- Federal BOP Residential Reentry Centers (halfway houses under federal contract) are in Layer 12, not here.
+- Federal BOP Residential Reentry Centers (halfway houses under federal contract) are in Layer 14 (formerly Layer 12), not here.

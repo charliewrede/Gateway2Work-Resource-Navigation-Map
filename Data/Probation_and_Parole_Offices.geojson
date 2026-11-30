@@ -13,7 +13,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Adams, Broomfield"
    },
@@ -37,7 +37,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/alamosa-county/alamosa-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Alamosa"
    },
@@ -54,22 +54,29 @@
    "properties": {
     "name": "Alamosa Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "915 4th Street",
     "city": "Alamosa",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81101",
+    "phone": "719-589-1980",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "719-589-1981",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Brian Musso, Manager",
     "counties_served": "Alamosa, Conejos, Costilla, Mineral, Rio Grande, Saguache",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Alamosa",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Alamosa"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.867835,
-     37.468201
+     -105.870417,
+     37.469338
     ]
    }
   },
@@ -85,7 +92,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Arapahoe"
    },
@@ -109,7 +116,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/archuleta-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Archuleta"
    },
@@ -126,18 +133,23 @@
    "properties": {
     "name": "Aurora Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
-    "address": "14100 E Exposition Avenue",
+    "address": "14100 E Exposition Ave",
     "city": "Aurora",
     "zip": "80012",
-    "source": "WAGEES Adult Parole Locations list; street address: third-party reentry directory (possibly dated)",
-    "source_url": "https://wageesco.org/find-by-location/",
+    "phone": "303-366-3669",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "303-341-4505",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Connie Vaughan, Manager",
     "counties_served": "Aurora",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Arapahoe",
-    "location_accuracy": "Address unconfirmed - from an older third-party directory"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
@@ -159,7 +171,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/bent-county/bent-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Bent"
    },
@@ -183,7 +195,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/boulder-county/boulder-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Boulder"
    },
@@ -200,22 +212,30 @@
    "properties": {
     "name": "Canon City Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "110 Main Street",
     "city": "Canon City",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81212",
+    "phone": "719-269-5851",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "719-276-6941",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Brian Musso, Manager",
     "counties_served": "Fremont area",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Fremont",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "corrections_note": "CDOC Parole Offices page gives 110 Main St; a CDOC RESTORE page gives 121 Main St. Map uses 110.",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Fremont"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.23488,
-     38.442251
+     -105.245647,
+     38.438118
     ]
    }
   },
@@ -231,7 +251,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/chaffee-county/chaffee-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Chaffee"
    },
@@ -255,7 +275,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/clear-creek-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Clear Creek"
    },
@@ -272,23 +292,29 @@
    "properties": {
     "name": "Colorado Springs Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
-    "address": "888 Garden of the Gods Road",
+    "address": "1150 Academy Park Loop, Suite 212",
     "city": "Colorado Springs",
-    "zip": "80907",
-    "source": "WAGEES Adult Parole Locations list; street address: Waze/MapQuest listings 'Adult Parole Supervision Division'",
-    "source_url": "https://wageesco.org/find-by-location/",
+    "zip": "80910",
+    "phone": "719-280-1871",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "719-633-1844",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Wendy Kendall, Manager",
     "counties_served": "El Paso area",
-    "county": "El Paso",
-    "location_accuracy": "Address unconfirmed - from map listings, not CDOC"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.843944,
-     38.896729
+     -104.759845,
+     38.815115
     ]
    }
   },
@@ -304,7 +330,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/conejos-county-probation",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Conejos"
    },
@@ -328,7 +354,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/costilla-county/costilla-county-probation",
     "geocode": "manual",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Costilla",
     "location_accuracy": "Approximate - placed by hand (address did not geocode; see layer write-up)"
@@ -346,22 +372,29 @@
    "properties": {
     "name": "Craig Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "109 E Victory Way",
     "city": "Craig",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81625",
+    "phone": "970-824-6633",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "970-824-6075",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Connie Vaughan, Interim Manager",
     "counties_served": "Eagle, Moffat, Rio Blanco, Routt",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Moffat",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Moffat"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -107.546454,
-     40.515249
+     -107.545892,
+     40.514309
     ]
    }
   },
@@ -377,7 +410,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/crowley-county/crowley-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Crowley"
    },
@@ -401,7 +434,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/custer-county/custer-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Custer"
    },
@@ -425,7 +458,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/delta-county/delta-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Delta"
    },
@@ -434,6 +467,36 @@
     "coordinates": [
      -108.074881,
      38.73978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Denver (Broadway) Parole Office (CDOC Division of Adult Parole)",
+    "category": "Probation and Parole Offices",
+    "address": "940 Broadway",
+    "city": "Denver",
+    "zip": "80203",
+    "phone": "303-763-2420",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
+    "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "303-831-9015",
+    "manager": "Dana Sweeney, Manager",
+    "counties_served": "Denver",
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.987329,
+     39.731113
     ]
    }
   },
@@ -450,7 +513,7 @@
     "source": "Colorado Judicial Branch, Denver Adult Probation location listing",
     "source_url": "https://www.coloradojudicial.gov/location/denver-adult-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Denver (district court); Denver County Court probation: 720-913-8300"
    },
@@ -459,30 +522,6 @@
     "coordinates": [
      -104.991752,
      39.740182
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Denver Parole Office (CDOC Division of Adult Parole)",
-    "category": "Probation and Parole Offices",
-    "address": "940 Broadway",
-    "city": "Denver",
-    "zip": "80203",
-    "source": "WAGEES Adult Parole Locations list; street address: CDOC parole offices page (Adult Parole Headquarters, 303-763-2420)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
-    "office_type": "Parole (CDOC Division of Adult Parole)",
-    "counties_served": "Denver",
-    "county": "Denver"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.987329,
-     39.731113
     ]
    }
   },
@@ -498,7 +537,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/dolores-county/dolores-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Dolores"
    },
@@ -522,7 +561,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/douglas-county/douglas-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Douglas"
    },
@@ -539,22 +578,29 @@
    "properties": {
     "name": "Durango Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "1073 Main Avenue",
     "city": "Durango",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81301",
+    "phone": "970-259-1536",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "970-247-0151",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Connie Vaughan, Interim Manager",
     "counties_served": "Archuleta, Dolores, La Plata, Montezuma, San Juan",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "La Plata",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "La Plata"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -107.8766,
-     37.276948
+     -107.880161,
+     37.275248
     ]
    }
   },
@@ -570,7 +616,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/eagle-county/eagle-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Eagle"
    },
@@ -594,7 +640,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/el-paso-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "El Paso"
    },
@@ -618,7 +664,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/elbert-county/elbert-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Elbert"
    },
@@ -635,22 +681,29 @@
    "properties": {
     "name": "Englewood Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "300 E Hampden Avenue, Suite 100",
     "city": "Englewood",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "80113",
+    "phone": "303-761-2670",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "303-761-3703",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Dana Sweeney, Manager",
     "counties_served": "Arapahoe, Douglas, Elbert, south Jefferson",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Arapahoe",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.987964,
-     39.648206
+     -104.983992,
+     39.653108
     ]
    }
   },
@@ -659,17 +712,23 @@
    "properties": {
     "name": "Fort Collins Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
-    "address": "3000 S College Avenue",
+    "address": "3000 S College Avenue, Suite 110",
     "city": "Fort Collins",
     "zip": "80525",
-    "source": "WAGEES Adult Parole Locations list; street address: MapQuest listing 'Adult Parole Division'",
-    "source_url": "https://wageesco.org/find-by-location/",
+    "phone": "970-223-2232",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "970-226-1323",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Terry Benavidez, Manager",
     "counties_served": "Larimer, Jackson",
-    "county": "Larimer",
-    "location_accuracy": "Address unconfirmed - from map listings, not CDOC"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
@@ -691,7 +750,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/fremont-county/fremont-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Fremont"
    },
@@ -715,7 +774,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/garfield-county/garfield-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Garfield"
    },
@@ -739,7 +798,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/gilpin-county/gilpin-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Gilpin"
    },
@@ -763,7 +822,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/grand-county/grand-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Grand"
    },
@@ -780,22 +839,29 @@
    "properties": {
     "name": "Grand Junction Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "2516 Foresight Circle, Suite 3",
     "city": "Grand Junction",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81505",
+    "phone": "970-255-9126",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "970-255-9371",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Connie Vaughan, Interim Manager",
     "counties_served": "Delta, Garfield, Gunnison, Hinsdale, Mesa, Montrose, Ouray, Pitkin, San Miguel",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Mesa",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -108.56448,
-     39.067257
+     -108.58652,
+     39.092078
     ]
    }
   },
@@ -804,22 +870,29 @@
    "properties": {
     "name": "Greeley Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "3257 W 20th Street",
     "city": "Greeley",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "80634",
+    "phone": "970-356-0839",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "970-356-9553",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Terry Benavidez, Manager",
     "counties_served": "Northern and eastern Weld",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Weld",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Weld"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.709132,
-     40.423314
+     -104.733361,
+     40.406545
     ]
    }
   },
@@ -835,7 +908,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/gunnison-county/gunnison-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Gunnison"
    },
@@ -859,7 +932,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/huerfano-county/huerfano-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Huerfano"
    },
@@ -883,7 +956,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/jefferson-county/jefferson-county-probation",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Jefferson"
    },
@@ -907,7 +980,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/kit-carson-county/kit-carson-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Kit Carson"
    },
@@ -924,22 +997,29 @@
    "properties": {
     "name": "La Junta Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "617 Raton, Suite 2",
     "city": "La Junta",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81050",
+    "phone": "719-383-0404",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "719-383-0405",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Brian Musso, Manager",
     "counties_served": "Baca, Bent, Cheyenne, Crowley, Huerfano, Kiowa, Kit Carson, Las Animas, Lincoln, Otero, Prowers",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Otero",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Otero"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -103.543832,
-     37.985009
+     -103.541623,
+     37.982734
     ]
    }
   },
@@ -955,7 +1035,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/la-plata-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "La Plata"
    },
@@ -979,7 +1059,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/lake-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Lake"
    },
@@ -1003,7 +1083,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/larimer-county/larimer-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Larimer"
    },
@@ -1027,7 +1107,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/las-animas-county/las-animas-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Las Animas"
    },
@@ -1051,7 +1131,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/lincoln-county/lincoln-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Lincoln"
    },
@@ -1075,7 +1155,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/logan-county/logan-county-probation",
     "geocode": "osm-street-approx",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Logan",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
@@ -1093,22 +1173,29 @@
    "properties": {
     "name": "Longmont Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "310 Lashley Street, Suite 100",
     "city": "Longmont",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "80501",
+    "phone": "303-678-9941",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "303-678-9986",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Terry Benavidez, Manager",
     "counties_served": "Boulder, southern Weld",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Boulder",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.101928,
-     40.167212
+     -105.088102,
+     40.164387
     ]
    }
   },
@@ -1124,7 +1211,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/mesa-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Mesa"
    },
@@ -1148,7 +1235,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/moffat-county/moffat-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Moffat"
    },
@@ -1172,7 +1259,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/montezuma-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Montezuma"
    },
@@ -1196,7 +1283,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/montrose-county/montrose-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Montrose, Hinsdale, Ouray"
    },
@@ -1213,22 +1300,30 @@
    "properties": {
     "name": "Montrose Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "3045 Aerotech Parkway, Suite 5",
     "city": "Montrose",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81414",
+    "phone": "970-249-8627",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "970-249-5839",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Connie Vaughan, Interim Manager",
     "counties_served": "Montrose area",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Montrose",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "corrections_note": "CDOC page gives ZIP 81414 (Cory); Aerotech Parkway is in Montrose, 81401, used for locating it.",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Montrose"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -107.876277,
-     38.478193
+     -107.909997,
+     38.510279
     ]
    }
   },
@@ -1244,7 +1339,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/morgan-county/morgan-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Morgan"
    },
@@ -1268,7 +1363,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/park-county/park-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Park"
    },
@@ -1292,7 +1387,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/phillips-county/phillips-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Phillips"
    },
@@ -1316,7 +1411,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/pitkin-county/pitkin-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Pitkin"
    },
@@ -1340,7 +1435,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/prowers-county/prowers-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Prowers, Baca, Cheyenne, Kiowa"
    },
@@ -1364,7 +1459,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/pueblo-county/pueblo-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Pueblo"
    },
@@ -1381,22 +1476,29 @@
    "properties": {
     "name": "Pueblo Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "4109 N Elizabeth Street",
     "city": "Pueblo",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81008",
+    "phone": "719-546-0009",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "719-545-0340",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Brian Musso, Manager",
     "counties_served": "Pueblo area",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Pueblo",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.614187,
-     38.263995
+     -104.615481,
+     38.311507
     ]
    }
   },
@@ -1405,22 +1507,29 @@
    "properties": {
     "name": "Rifle Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "1417 Airport Road",
     "city": "Rifle",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "81650",
+    "phone": "970-625-6156",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "970-625-1223",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Connie Vaughan, Interim Manager",
     "counties_served": "Eagle, Garfield",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Garfield",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Garfield"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -107.78312,
-     39.534702
+     -107.776312,
+     39.522594
     ]
    }
   },
@@ -1436,7 +1545,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/rio-blanco-county/rio-blanco-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Rio Blanco"
    },
@@ -1460,7 +1569,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/rio-grande-county/rio-grande-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Rio Grande"
    },
@@ -1484,7 +1593,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/routt-county/routt-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Routt"
    },
@@ -1508,7 +1617,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/san-miguel-county/san-miguel-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "San Miguel"
    },
@@ -1525,22 +1634,29 @@
    "properties": {
     "name": "Sterling Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "226 N 3rd Street",
     "city": "Sterling",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "80751",
+    "phone": "970-522-7815",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "970-522-7840",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Terry Benavidez, Manager",
     "counties_served": "Morgan, Logan, Sedgwick, Phillips, Washington, Yuma",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Logan",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Logan"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -103.207709,
-     40.625541
+     -103.206929,
+     40.625734
     ]
    }
   },
@@ -1556,7 +1672,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/summit-county-probation",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Summit"
    },
@@ -1580,7 +1696,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/teller-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Teller"
    },
@@ -1604,7 +1720,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/washington-county/washington-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Washington"
    },
@@ -1628,7 +1744,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/weld-county/weld-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Weld"
    },
@@ -1645,22 +1761,29 @@
    "properties": {
     "name": "Westminster Parole Office (CDOC Division of Adult Parole)",
     "category": "Probation and Parole Offices",
+    "address": "8800 Sheridan Boulevard",
     "city": "Westminster",
-    "source": "WAGEES Adult Parole Locations list (office city only)",
-    "source_url": "https://wageesco.org/find-by-location/",
-    "geocode": "APPROXIMATE - city center (street address not available)",
-    "retrieved": "2026-11-13",
+    "zip": "80031",
+    "phone": "303-426-6198",
+    "source": "CDOC Division of Adult Parole, Parole Offices page",
+    "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
+    "geocode": "census-rooftop",
+    "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
+    "retrieved": "2026-11-29",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "fax": "303-426-1354",
+    "hours": "Monday - Friday 8:00 am - 5:00 pm",
+    "manager": "Megan Zimmerman, Manager",
     "counties_served": "Adams, Broomfield, Clear Creek, Gilpin, Grand, north Jefferson, Summit",
-    "status_note": "Street address not confirmed; parole 24-hr line 1-800-426-9143.",
-    "county": "Adams",
-    "location_accuracy": "Approximate - city center (street address not available)"
+    "counties_served_source": "WAGEES Adult Parole Locations page",
+    "status_note": "If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).",
+    "county": "Jefferson"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.037205,
-     39.836653
+     -105.054622,
+     39.856467
     ]
    }
   },
@@ -1676,7 +1799,7 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/yuma-county/yuma-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-29",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Yuma"
    },

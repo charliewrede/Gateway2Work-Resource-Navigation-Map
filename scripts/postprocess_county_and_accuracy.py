@@ -4,7 +4,7 @@ postprocess_county_and_accuracy.py - runs after all build scripts (run_all.py).
 Adds two popup fields to every layer in Data/:
 
   county             The county the point falls in (city-summary points in
-                     Recovery_Residences_by_City keep the source's county), from official U.S. Census
+                     Recovery_Residences (Oxford city summaries) keep the source's county), from official U.S. Census
                      TIGERweb county boundaries (point-in-polygon). Replaces
                      the mixed-source county values some layers had.
                      Boundaries saved to Data/raw/census_tiger_counties_CO.geojson
@@ -75,12 +75,6 @@ def from_geocode(g):
 UNSURE = {
  ("Recovery_Friendly_Employers.geojson", "Absolute Caulking and Waterproofing Inc."):
      "Address verified by project staff (2026-11-17)",
- ("Probation_and_Parole_Offices.geojson", "Aurora Parole Office (CDOC Division of Adult Parole)"):
-     "Address unconfirmed - from an older third-party directory",
- ("Probation_and_Parole_Offices.geojson", "Colorado Springs Parole Office (CDOC Division of Adult Parole)"):
-     "Address unconfirmed - from map listings, not CDOC",
- ("Probation_and_Parole_Offices.geojson", "Fort Collins Parole Office (CDOC Division of Adult Parole)"):
-     "Address unconfirmed - from map listings, not CDOC",
  ("Homelessness_and_Housing_Services.geojson", "Pueblo Rescue Mission"):
      "Address unconfirmed - from a third-party shelter directory",
  ("Community_and_Faith_Based_Organizations.geojson", "Pueblo Rescue Mission"):
@@ -108,7 +102,7 @@ for path in sorted(glob.glob(os.path.join(DATA, "*.geojson"))):
         c = county_of(x, y)
         # Recovery-residence points summarize a whole city (e.g. Aurora spans
         # 3 counties), so keep the county given by the Oxford House listings.
-        if c and not (fname == "Recovery_Residences_by_City.geojson" and p.get("county")):
+        if c and not (fname == "Recovery_Residences.geojson" and p.get("county")):
             p["county"] = c
         flag = from_geocode(p.get("geocode"))
         flag = UNSURE.get((fname, p.get("name")), flag) if not flag else flag

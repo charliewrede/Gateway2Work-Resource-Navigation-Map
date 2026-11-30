@@ -1,9 +1,11 @@
-# Layer 12 — Halfway Houses and Transitional Housing
+# Layer 12 — Halfway Houses and Transitional Housing (RETIRED 2026-11-30)
 
-**Output:** `Data/Halfway_Houses_and_Transitional_Housing.geojson` (3 sites) · **Build script:** `scripts/build_10_12_reentry_and_transitional_housing.py` · **Built:** 2026-11-13
+> **This layer was retired on 2026-11-30 (project decision).** Its 3 sites were moved, unchanged, into **Layer 14, Recovery Residences and Transitional Housing** (`Data/Recovery_Residences.geojson`, built by `scripts/build_14_recovery_residences.py`). The file `Halfway_Houses_and_Transitional_Housing.geojson` no longer exists. The write-up below is kept as the record of where those 3 sites came from.
+
+**Former output:** `Data/Halfway_Houses_and_Transitional_Housing.geojson` (3 sites) · **Former build script:** `scripts/build_10_12_reentry_and_transitional_housing.py` (now `build_10_reentry.py`; the 3 sites are built in `build_14_recovery_residences.py`) · **Built:** 2026-11-13
 
 ## 1. How this layer relates to others
-In Colorado, most "halfway houses" are **state community corrections** facilities. Those 28 facilities are in **Layer 5**. Recovery residences and sober living are **Layer 14**, and homeless shelters and supportive housing are **Layer 15**. This layer holds what's left:
+In Colorado, most "halfway houses" are **state community corrections** facilities. Those 25 programs are in **Layer 5** (rebuilt 2026-11-24 from the DCJ list). Recovery residences and sober living are **Layer 14**, and homeless shelters and supportive housing are **Layer 15**. This layer holds what's left:
 1. **Federal halfway houses** (BOP Residential Reentry Centers).
 2. **Reentry transitional housing programs** that aren't community corrections.
 

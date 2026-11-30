@@ -3,7 +3,7 @@
 Every source and link behind the map points, in framework order (layers 1-25).
 Generated from the GeoJSON by `scripts/make_source_links.py`; do not edit by hand.
 For how each source was found, checked and corrected, open the layer's write-up.
-**Totals:** 1096 points, 143 distinct source/link pairs across 23 built layers.
+**Totals:** 1093 points, 136 distinct source/link pairs across 23 built layers.
 
 
 ## 1. Recovery-Friendly Employers
@@ -100,7 +100,7 @@ Write-up: [sources/09_DVR.md](sources/09_DVR.md)
 ## 10. Reentry and Transitional Services
 Write-up: [sources/10_Reentry.md](sources/10_Reentry.md)
 
-`Reentry_and_Transitional_Services.geojson` - 20 points, 20 source(s)
+`Reentry_and_Transitional_Services.geojson` - 17 points, 17 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
@@ -121,18 +121,15 @@ Write-up: [sources/10_Reentry.md](sources/10_Reentry.md)
 | 15 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/community-partners/the-reentry-initiative/](https://wageesco.org/community-partners/the-reentry-initiative/) | 1 | The Reentry Initiative |
 | 16 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/community-partners/the-rock-found/](https://wageesco.org/community-partners/the-rock-found/) | 1 | The Rock Found |
 | 17 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/valley-wide](https://wageesco.org/valley-wide) | 1 | Valley-Wide Health Systems (WAGEES reentry) |
-| 18 | Organization website / directory listing (see source_url) | [https://remerg.com/resources/center-for-employment-opportunities-3/](https://remerg.com/resources/center-for-employment-opportunities-3/) | 1 | Center for Employment Opportunities (CEO) - Colorado Springs |
-| 19 | Organization website / directory listing (see source_url) | [https://www.ceoworks.org/locations/denver](https://www.ceoworks.org/locations/denver) | 1 | Center for Employment Opportunities (CEO) - Denver |
-| 20 | Organization website / directory listing (see source_url) | [https://www.ccjrc.org/wagees](https://www.ccjrc.org/wagees) | 1 | Colorado Criminal Justice Reform Coalition (CCJRC) |
 
 ## 11. Probation and Parole Offices
 Write-up: [sources/11_Probation_and_Parole.md](sources/11_Probation_and_Parole.md)
 
-`Probation_and_Parole_Offices.geojson` - 70 points, 57 source(s)
+`Probation_and_Parole_Offices.geojson` - 70 points, 53 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | WAGEES Adult Parole Locations list (office city only) | [https://wageesco.org/find-by-location/](https://wageesco.org/find-by-location/) | 14 | (all points in this group) |
+| 1 | CDOC Division of Adult Parole, Parole Offices page | [https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices](https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices) | 18 | (all points in this group) |
 | 2 | Colorado Judicial Branch, Denver Adult Probation location listing | [https://www.coloradojudicial.gov/location/denver-adult-probation](https://www.coloradojudicial.gov/location/denver-adult-probation) | 1 | Denver Adult Probation |
 | 3 | Colorado Judicial Branch, county probation location page | [https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation](https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation) | 1 | Adams County Probation |
 | 4 | Colorado Judicial Branch, county probation location page | [https://www.coloradojudicial.gov/courts/trial-courts/alamosa-county/alamosa-county-probation](https://www.coloradojudicial.gov/courts/trial-courts/alamosa-county/alamosa-county-probation) | 1 | Alamosa County Probation |
@@ -185,20 +182,11 @@ Write-up: [sources/11_Probation_and_Parole.md](sources/11_Probation_and_Parole.m
 | 51 | Colorado Judicial Branch, county probation location page | [https://www.coloradojudicial.gov/courts/trial-courts/washington-county/washington-county-probation](https://www.coloradojudicial.gov/courts/trial-courts/washington-county/washington-county-probation) | 1 | Washington County Probation |
 | 52 | Colorado Judicial Branch, county probation location page | [https://www.coloradojudicial.gov/courts/trial-courts/weld-county/weld-county-probation](https://www.coloradojudicial.gov/courts/trial-courts/weld-county/weld-county-probation) | 1 | Weld County Probation |
 | 53 | Colorado Judicial Branch, county probation location page | [https://www.coloradojudicial.gov/courts/trial-courts/yuma-county/yuma-county-probation](https://www.coloradojudicial.gov/courts/trial-courts/yuma-county/yuma-county-probation) | 1 | Yuma County Probation |
-| 54 | WAGEES Adult Parole Locations list; street address: CDOC parole offices page (Adult Parole Headquarters, 303-763-2420) | [https://wageesco.org/find-by-location/](https://wageesco.org/find-by-location/) | 1 | Denver Parole Office (CDOC Division of Adult Parole) |
-| 55 | WAGEES Adult Parole Locations list; street address: MapQuest listing 'Adult Parole Division' | [https://wageesco.org/find-by-location/](https://wageesco.org/find-by-location/) | 1 | Fort Collins Parole Office (CDOC Division of Adult Parole) |
-| 56 | WAGEES Adult Parole Locations list; street address: Waze/MapQuest listings 'Adult Parole Supervision Division' | [https://wageesco.org/find-by-location/](https://wageesco.org/find-by-location/) | 1 | Colorado Springs Parole Office (CDOC Division of Adult Parole) |
-| 57 | WAGEES Adult Parole Locations list; street address: third-party reentry directory (possibly dated) | [https://wageesco.org/find-by-location/](https://wageesco.org/find-by-location/) | 1 | Aurora Parole Office (CDOC Division of Adult Parole) |
 
-## 12. Halfway Houses and Transitional Housing
+## 12. Halfway Houses and Transitional Housing (retired 2026-11-30, merged into 14)
 Write-up: [sources/12_Halfway_Houses.md](sources/12_Halfway_Houses.md)
 
-`Halfway_Houses_and_Transitional_Housing.geojson` - 3 points, 2 source(s)
-
-| # | Source | Link | Points | Used for |
-|---|---|---|---|---|
-| 1 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/](https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/) | 2 | Bridge House Ready to Work - Aurora; Bridge House Ready to Work - Boulder |
-| 2 | Federal Bureau of Prisons RRC feed | [https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json](https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json) | 1 | RRK Enterprise dba Independence House |
+**Retired** - its sites are now in Layer 14 (see the write-up).
 
 ## 13. Recovery Community Organizations
 Write-up: [sources/13_Recovery_Community_Organizations.md](sources/13_Recovery_Community_Organizations.md)
@@ -211,14 +199,16 @@ Write-up: [sources/13_Recovery_Community_Organizations.md](sources/13_Recovery_C
 | 2 | Organization website; ARCO / CAPRSS / CARS directories | [https://freerecoverycommunity.org/](https://freerecoverycommunity.org/) | 1 | Free Recovery Community (Free Cafe) |
 | 3 | Organization website; ARCO / CAPRSS / CARS directories | [https://caprss.org/accredited-organizations/](https://caprss.org/accredited-organizations/) | 1 | Serenity Recovery Connection |
 
-## 14. Recovery Residences (by city)
+## 14. Recovery Residences and Transitional Housing
 Write-up: [sources/14_Recovery_Residences.md](sources/14_Recovery_Residences.md)
 
-`Recovery_Residences_by_City.geojson` - 22 points, 1 source(s)
+`Recovery_Residences.geojson` - 25 points, 3 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
 | 1 | Oxford House vacancy directory (aggregated to city) | [https://www.oxfordvacancies.com/?state=CO (queried per county)](https://www.oxfordvacancies.com/?state=CO (queried per county)) | 22 | (all points in this group) |
+| 2 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/](https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/) | 2 | Bridge House Ready to Work - Aurora; Bridge House Ready to Work - Boulder |
+| 3 | Federal Bureau of Prisons RRC feed | [https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json](https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json) | 1 | RRK Enterprise dba Independence House |
 
 ## 15. Homelessness and Housing Services
 Write-up: [sources/15_Homelessness.md](sources/15_Homelessness.md)

@@ -4,8 +4,60 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Bridge House Ready to Work - Aurora",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "3176 S Peoria Court",
+    "city": "Aurora",
+    "zip": "80014",
+    "phone": "303-575-4962",
+    "website": "https://boulderbridgehouse.org/",
+    "services": "Paid work + transitional housing program; WAGEES partner (Boulder, Aurora, Englewood)",
+    "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
+    "source_url": "https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-11-30",
+    "housing_type": "Reentry transitional housing with employment (Ready to Work)",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.847178,
+     39.661122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bridge House Ready to Work - Boulder",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "4747 Table Mesa Drive",
+    "city": "Boulder",
+    "zip": "80305",
+    "phone": "303-575-4962",
+    "website": "https://boulderbridgehouse.org/",
+    "services": "Paid work + transitional housing program; WAGEES partner (Boulder, Aurora, Englewood)",
+    "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
+    "source_url": "https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/",
+    "geocode": "osm-nominatim",
+    "retrieved": "2026-11-30",
+    "housing_type": "Reentry transitional housing with employment (Ready to Work)",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.237223,
+     39.986175
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Oxford Houses - Arvada (4 houses, 36 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Arvada",
     "county": "Jefferson",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -13,10 +65,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 4,
     "beds": 36,
     "house_types": "Unknown: 4",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -31,7 +84,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Aurora (6 houses, 49 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Aurora",
     "county": "Adams",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -39,10 +92,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 6,
     "beds": 49,
     "house_types": "Unknown: 6",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -57,7 +111,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Broomfield (3 houses, 25 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Broomfield",
     "county": "Broomfield",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -65,10 +119,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 3,
     "beds": 25,
     "house_types": "Unknown: 3",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -83,7 +138,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Castle Rock (1 houses, 9 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Castle Rock",
     "county": "Douglas",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -91,10 +146,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 1,
     "beds": 9,
     "house_types": "Men: 1",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -109,7 +165,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Centennial (3 houses, 24 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Centennial",
     "county": "Arapahoe",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -117,10 +173,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 3,
     "beds": 24,
     "house_types": "Unknown: 3",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -135,7 +192,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Colorado Springs (15 houses, 117 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Colorado Springs",
     "county": "El Paso",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -143,10 +200,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 15,
     "beds": 117,
     "house_types": "Unknown: 15",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -161,7 +219,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Craig (2 houses, 20 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Craig",
     "county": "Moffat",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -169,10 +227,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 2,
     "beds": 20,
     "house_types": "Unknown: 2",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -187,7 +246,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Denver (4 houses, 30 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Denver",
     "county": "Denver",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -195,10 +254,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 4,
     "beds": 30,
     "house_types": "Unknown: 4",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -213,7 +273,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Firestone (1 houses, 8 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Firestone",
     "county": "Weld",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -221,10 +281,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 1,
     "beds": 8,
     "house_types": "Unknown: 1",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -239,7 +300,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Fort Collins (4 houses, 32 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Fort Collins",
     "county": "Larimer",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -247,10 +308,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 4,
     "beds": 32,
     "house_types": "Unknown: 4",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -265,7 +327,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Grand Junction (7 houses, 61 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Grand Junction",
     "county": "Mesa",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -273,10 +335,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 7,
     "beds": 61,
     "house_types": "Unknown: 7",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -291,7 +354,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Greeley (4 houses, 31 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Greeley",
     "county": "Weld",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -299,10 +362,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 4,
     "beds": 31,
     "house_types": "Unknown: 4",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -317,7 +381,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Gunnison (2 houses, 14 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Gunnison",
     "county": "Gunnison",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -325,10 +389,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 2,
     "beds": 14,
     "house_types": "Unknown: 2",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -343,7 +408,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Lakewood (1 houses, 10 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Lakewood",
     "county": "Jefferson",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -351,10 +416,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 1,
     "beds": 10,
     "house_types": "Unknown: 1",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -369,7 +435,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Littleton (1 houses, 8 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Littleton",
     "county": "Arapahoe",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -377,10 +443,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 1,
     "beds": 8,
     "house_types": "Unknown: 1",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -395,7 +462,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Longmont (3 houses, 24 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Longmont",
     "county": "Boulder",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -403,10 +470,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 3,
     "beds": 24,
     "house_types": "Unknown: 3",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -421,7 +489,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Loveland (4 houses, 32 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Loveland",
     "county": "Larimer",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -429,10 +497,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 4,
     "beds": 32,
     "house_types": "Unknown: 4",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -447,7 +516,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Manitou Springs (1 houses, 8 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Manitou Springs",
     "county": "El Paso",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -455,10 +524,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 1,
     "beds": 8,
     "house_types": "Unknown: 1",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -473,7 +543,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Montrose (2 houses, 16 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Montrose",
     "county": "Montrose",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -481,10 +551,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 2,
     "beds": 16,
     "house_types": "Unknown: 2",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -499,7 +570,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Pueblo (7 houses, 60 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Pueblo",
     "county": "Pueblo",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -507,10 +578,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 7,
     "beds": 60,
     "house_types": "Unknown: 7",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -525,7 +597,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Thornton (4 houses, 32 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Thornton",
     "county": "Adams",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -533,10 +605,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 4,
     "beds": 32,
     "house_types": "Unknown: 4",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -551,7 +624,7 @@
    "type": "Feature",
    "properties": {
     "name": "Oxford Houses - Wheat Ridge (1 houses, 9 beds)",
-    "category": "Recovery Residences / Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
     "city": "Wheat Ridge",
     "county": "Jefferson",
     "website": "https://www.oxfordvacancies.com/?state=CO",
@@ -559,10 +632,11 @@
     "source": "Oxford House vacancy directory (aggregated to city)",
     "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
     "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
+    "housing_type": "Oxford House recovery homes (city summary)",
     "oxford_houses": 1,
     "beds": 9,
     "house_types": "Unknown: 1",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-11-30",
     "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
    },
    "geometry": {
@@ -570,6 +644,33 @@
     "coordinates": [
      -105.077206,
      39.766098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "RRK Enterprise dba Independence House",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "2765 South Federal Blvd",
+    "city": "Denver",
+    "zip": "80236",
+    "phone": "303-919-7231",
+    "website": "https://ind-house.com/",
+    "source": "Federal Bureau of Prisons RRC feed",
+    "source_url": "https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json",
+    "geocode": "source (BOP)",
+    "housing_type": "Federal Residential Reentry Center (BOP halfway house)",
+    "beds": "25 (20 male, 5 female)",
+    "contract_expires": "05-31-2030",
+    "retrieved": "2026-11-30",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.025623,
+     39.666271
     ]
    }
   }

@@ -6,10 +6,10 @@ PROVENANCE SUMMARY (full write-up: Data/sources/11_Probation_and_Parole.md)
               64 counties (coloradojudicial.gov), downloaded 2026-11-13 to
               Data/raw/judicial/*.html; list of URLs in Data/raw/judicial/found.json.
               Address parsed from each page's "Address ... CO 8xxxx" block.
-  Parole    : CDOC Division of Adult Parole - 19 offices (cdoc.colorado.gov
-              parole-offices page, Dec 2025; page blocks automated access, office
-              cities taken from search-engine copy). Street addresses only where
-              an independent listing gave one; otherwise city-level (flagged).
+  Parole    : CDOC Division of Adult Parole "Parole Offices" page (19 offices;
+              18 with addresses - West Denver has none listed). Copied by
+              project staff 2026-11-30: Data/raw/cdoc_parole_offices_2026-11-30.txt.
+              Counties each office covers: WAGEES Adult Parole Locations page.
   Coords    : Census geocoder (OpenStreetMap fallback).
 """
 import glob, html, json, os, re
@@ -79,23 +79,20 @@ print("probation offices:", len(feats))
 print("counties with no office page address:", no_office)
 
 # ---- CDOC Adult Parole -------------------------------------------------------
+# Office list, addresses, phones and hours: CDOC Division of Adult Parole,
+# "Parole Offices" page. cdoc.colorado.gov blocks automated tools, so project
+# staff copied the page on 2026-11-30: Data/raw/cdoc_parole_offices_2026-11-30.txt
 PAROLE_URL = "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices"
-# Parole office cities + coverage counties: WAGEES "Adult Parole Locations" page
-# (wageesco.org/find-by-location, (c) 2025 Latino Coalition for Community
-# Leadership, CDOC's WAGEES intermediary). 18 locations; CDOC says 19 offices
-# (Denver has headquarters + field office). Street addresses only where an
-# independent listing provides one.
+PAROLE_SRC = "CDOC Division of Adult Parole, Parole Offices page"
+PAROLE_VERIFIED = "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30"
+PAROLE_RAW = os.path.join(RAW, "cdoc_parole_offices_2026-11-30.txt")
+# Counties each office covers: not on the CDOC page; from the WAGEES "Adult
+# Parole Locations" page (wageesco.org/find-by-location, LCCL, 2025).
 WAGEES_URL = "https://wageesco.org/find-by-location/"
-STREET = {
- "Denver": ("940 Broadway", "80203", "CDOC parole offices page (Adult Parole Headquarters, 303-763-2420)"),
- "Colorado Springs": ("888 Garden of the Gods Road", "80907", "Waze/MapQuest listings 'Adult Parole Supervision Division'"),
- "Fort Collins": ("3000 S College Avenue", "80525", "MapQuest listing 'Adult Parole Division'"),
- "Aurora": ("14100 E Exposition Avenue", "80012", "third-party reentry directory (possibly dated)"),
-}
 COVER = {
  "Alamosa": "Alamosa, Conejos, Costilla, Mineral, Rio Grande, Saguache", "Aurora": "Aurora",
  "Canon City": "Fremont area", "Colorado Springs": "El Paso area", "Craig": "Eagle, Moffat, Rio Blanco, Routt",
- "Denver": "Denver", "Durango": "Archuleta, Dolores, La Plata, Montezuma, San Juan",
+ "Denver (Broadway)": "Denver", "Durango": "Archuleta, Dolores, La Plata, Montezuma, San Juan",
  "Englewood": "Arapahoe, Douglas, Elbert, south Jefferson", "Fort Collins": "Larimer, Jackson",
  "Grand Junction": "Delta, Garfield, Gunnison, Hinsdale, Mesa, Montrose, Ouray, Pitkin, San Miguel",
  "Greeley": "Northern and eastern Weld", "La Junta": "Baca, Bent, Cheyenne, Crowley, Huerfano, Kiowa, Kit Carson, Las Animas, Lincoln, Otero, Prowers",
@@ -103,23 +100,68 @@ COVER = {
  "Rifle": "Eagle, Garfield", "Sterling": "Morgan, Logan, Sedgwick, Phillips, Washington, Yuma",
  "Westminster": "Adams, Broomfield, Clear Creek, Gilpin, Grand, north Jefferson, Summit",
 }
-for city, cover in COVER.items():
-    name = f"{city} Parole Office (CDOC Division of Adult Parole)"
-    if city in STREET:
-        street, z, ssrc = STREET[city]
-        f, p = geocoded_feature(dict(name=name, address=street, city=city, zip=z), CAT,
-                                "WAGEES Adult Parole Locations list; street address: " + ssrc, WAGEES_URL)
-        if p: probs.append(p); continue
-    else:
-        ssrc = None
-        lon, lat, gm, _ = geocode(f"{city}, Colorado")
-        f = make_feature(lon, lat, name=name, category=CAT, city=city,
-                         source="WAGEES Adult Parole Locations list (office city only)", source_url=WAGEES_URL,
-                         geocode="APPROXIMATE - city center (street address not available)")
-    f["properties"]["office_type"] = "Parole (CDOC Division of Adult Parole)"
-    f["properties"]["counties_served"] = cover
-    if not ssrc or "dated" in ssrc:
-        f["properties"]["status_note"] = "Street address not confirmed; parole 24-hr line 1-800-426-9143."
+PAROLE_NOTES = {
+ "Montrose": ("81401", "CDOC page gives ZIP 81414 (Cory); Aerotech Parkway is in Montrose, 81401, used for locating it."),
+ "Canon City": (None, "CDOC Parole Offices page gives 110 Main St; a CDOC RESTORE page gives 121 Main St. Map uses 110."),
+}
+
+
+def phone10(s):
+    d = re.sub(r"\D", "", s or "")
+    return f"{d[:3]}-{d[3:6]}-{d[6:10]}" if len(d) >= 10 else None
+
+
+def parse_parole(text):
+    lines = [l.strip() for l in text.splitlines()]
+    offices = []
+    for i, l in enumerate(lines):
+        m = re.match(r"^([A-Z][A-Za-z ]+) Parole Office$", l)
+        if not m:
+            continue
+        o = dict(city=m.group(1), addr=[])
+        for nxt in lines[i + 1:]:
+            if not nxt:
+                continue
+            if nxt.startswith("Phone"):
+                ph = re.search(r"Phone:?\s*([^|]+)", nxt); fx = re.search(r"Fax:\s*(.+)$", nxt)
+                o["phone"], o["fax"] = phone10(ph.group(1)), phone10(fx.group(1)) if fx else None
+            elif nxt.startswith("Office Hours:"):
+                o["hours"] = nxt.split(":", 1)[1].strip()
+            elif re.search(r"Manager\s*$", nxt):
+                o["manager"] = re.sub(r"\s+", " ", nxt.replace(" - ", ", ")); break
+            elif "phone" not in o:
+                o["addr"].append(nxt)
+        offices.append(o)
+    return offices
+
+
+ptext = open(PAROLE_RAW, encoding="utf-8").read()
+parole = parse_parole(ptext)
+# Broadway (downtown Denver) office: at the Adult Parole Headquarters address,
+# 940 Broadway (the page's Housing and Stabilization Unit lists its manager).
+parole.append(dict(city="Denver (Broadway)", addr=["940 Broadway, Denver, CO 80203"], phone="303-763-2420",
+                   fax="303-831-9015", manager="Dana Sweeney, Manager"))
+print("parole offices on CDOC page:", len(parole), "(West Denver is named on the page but has no address listed)")
+
+for o in parole:
+    full = ", ".join(o["addr"])
+    m = re.match(r"^(.*),\s*([A-Za-z ]+),\s*CO\s+(\d{5})$", full)
+    if not m:
+        probs.append(f"PAROLE ADDRESS NOT PARSED: {o['city']} | {full}"); continue
+    street, city, z = m.group(1).strip(" ,").replace(".", ""), m.group(2).strip(), m.group(3)
+    gzip, note = PAROLE_NOTES.get(o["city"], (None, None))
+    name = f"{o['city']} Parole Office (CDOC Division of Adult Parole)"
+    f, p = geocoded_feature(dict(name=name, address=street, city=city, zip=gzip or z, phone=o.get("phone"),
+                                 verified=PAROLE_VERIFIED), CAT, PAROLE_SRC, PAROLE_URL)
+    if p:
+        probs.append(p); continue
+    f["properties"]["zip"] = z                        # show the ZIP as CDOC lists it
+    f["properties"].update({k: v for k, v in dict(
+        office_type="Parole (CDOC Division of Adult Parole)", fax=o.get("fax"), hours=o.get("hours"),
+        manager=o.get("manager"),
+        counties_served=COVER.get(o["city"]), counties_served_source="WAGEES Adult Parole Locations page" if o["city"] in COVER else None,
+        corrections_note=note,
+        status_note="If your parole agreement doesn't name an office, call CWISE at 1-800-426-9143 (CDOC).").items() if v})
     feats.append(f)
 
 write_layer("Probation_and_Parole_Offices.geojson", feats, probs)
