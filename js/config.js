@@ -336,7 +336,8 @@ export const POPUP_LAYOUT = {
     // only exists on points whose location/address is uncertain.
     afterAddress: [
         { key: "location_accuracy", label: "Location Accuracy" },
-        { key: "county",            label: "County" }
+        { key: "county",            label: "County" },
+        { key: "waitlist",          label: "Waitlist" }            // DVR offices
     ],
     // shown after the layer-specific attributes, in this order
     endFields: [
@@ -355,7 +356,9 @@ export const POPUP_LAYOUT = {
         // not requested
         "capacity", "address_note",
         // Workforce Centers: CDLE office number, original CDLE spelling, typo notes
-        "office_id", "cdle_name", "corrections_note"
+        "office_id", "cdle_name", "corrections_note",
+        // HIFLD record identifiers and dates (kept in the data and CSVs)
+        "hifld_name", "hifld_validated", "bha_name", "services_source"
     ],
     // nicer labels for some attribute fields (others are made readable automatically)
     labels: {
@@ -375,6 +378,9 @@ export const POPUP_LAYOUT = {
         population: "Population Served", director: "Director", district_counties: "Counties in District",
         specialized_programs: "Specialized Programs", irt: "Intensive Residential Treatment (IRT)",
         sostcc: "Sex Offender Supervision and Treatment (SOSTCC)", rddt: "Residential Dual Diagnosis Treatment (RDDT)",
+        security_level: "Security Level", facility_type: "Facility Type",
+        waitlist: "Waitlist", eligibility: "Who Is Eligible", youth_services: "Youth Services (Pre-ETS)",
+        blind_low_vision_services: "Blind and Low Vision Services",
         board_contact: "Community Corrections Board", board_phone: "Board Phone", board_email: "Board Email"
     }
 };

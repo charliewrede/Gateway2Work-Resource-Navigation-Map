@@ -7,9 +7,9 @@
 |---|---|
 | data.colorado.gov "jail" | No location dataset. |
 | DCJ Office of Research & Statistics jail dashboard (HB19-1297) | Lists which counties report and which have **no jail**, but no addresses. The dcj.colorado.gov pages return HTTP 403 to automated requests, so the list was read from search-engine snippets plus the 2020 report PDF on the reachable cdpsdocs.state.co.us server. |
-| HIFLD Prison Boundaries (TYPE = COUNTY / LOCAL) | **Yes**, 66 Colorado records with addresses, phones and footprints, but dated 2015–2018. |
+| **HIFLD Prison Boundaries, "Prison_Points"** (TYPE = COUNTY / LOCAL) | **Yes, and authoritative.** Published by FEMA HQ Preparedness (REPP); item updated 2022-10-28; https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0. It has 65 Colorado county and city records with addresses, phones, security level and footprint points. Record dates are 2016–2019 (`SOURCEDATE`), validated 2019-12-20, and are kept on each feature. Confirmed as the authoritative base by project staff (2026-11-25). |
 
-**Decision:** HIFLD provides the records and coordinates. **Whether each county still operates a jail** was checked against DCJ's official county list and then updated for later changes.
+**Decision:** HIFLD is the authoritative base and provides the records and coordinates. **Whether each county still operates a jail** was checked against DCJ's official county list and then updated for later changes.
 
 ## 2. Verification of which counties have a jail
 1. **DCJ 2020 report** (`Data/raw/dcj_2020_HB19-1297_jail_data_report.pdf`, p. 6, footnote 3): *"There are 64 counties in Colorado. Of those, 53 operate a county jail. Counties not operating a jail: Archuleta, Cheyenne, Dolores, Hinsdale, Kiowa, Lake, Mineral, Ouray, Phillips, San Juan, Sedgwick."* Appendix C lists each reporting county's jail management system. It includes Bent, Custer, Jackson, Rio Blanco, Saguache and Yuma.
@@ -37,6 +37,7 @@
 - 3 additions were geocoded by the Census geocoder (exact address match).
 
 ## 5. Caveats
-- HIFLD phone numbers and capacities date from 2015–2018 (the `hifld_source_date` property). Confirm before publishing.
+- HIFLD phone numbers and capacities date from each record's `hifld_source_date` (2016–2019). Confirm before publishing. Security level is from HIFLD `SECURELVL`; 33 jails have none.
+- **Open question:** HIFLD also lists the Southern Ute Tribal Detention Center (Ignacio, TYPE FEDERAL). It isn't mapped yet; add it here?
 - Several third-party "inmate lookup" sites give conflicting phone numbers and capacities. They were **not** used as sources.
 - Counties without a jail send detainees to a neighboring county. That is noted here, not mapped.

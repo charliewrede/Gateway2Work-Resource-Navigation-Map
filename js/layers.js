@@ -471,7 +471,7 @@ function layoutPopup(properties, layout) {
         if (!has(properties[f.key])) return;
         const value = escapeText(properties[f.key]);
         // make the accuracy warning stand out
-        html += row(f.label, f.key === "location_accuracy"
+        html += row(f.label, (f.key === "location_accuracy" || f.key === "waitlist")
             ? '<span style="color:#B45309;">' + value + "</span>" : value);
     });
 
@@ -489,7 +489,12 @@ function layoutPopup(properties, layout) {
         const value = properties[f.key];
         if (!has(value)) return;
         html += row(f.label,
-            f.mailto ? '<a href="mailto:' + escapeText(value) + '">' + escapeText(value) + "</a>"
+            // several addresses ("a@x.gov (Larimer County); b@x.gov") -> one link each
+            f.mailto ? String(value).split(/;\s*/).map(part => {
+                const addr = part.split(" ")[0];
+                return '<a href="mailto:' + escapeText(addr) + '">' + escapeText(addr) + "</a>" +
+                       escapeText(part.slice(addr.length));
+            }).join("; ")
           : f.linkText ? linkHtml(String(value), f.linkText) : escapeText(value));
     });
 

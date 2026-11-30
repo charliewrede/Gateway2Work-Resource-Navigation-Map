@@ -326,3 +326,25 @@ def find_onedrive(name, want_dir=False, prefer="Gateway2Work Map"):
             hits += [os.path.join(dirpath, n) for n in pool if n == name]
     hits.sort(key=lambda p: (prefer not in p, len(p)))
     return hits[0] if hits else None
+
+
+# ---------------------------------------------------------------- HIFLD
+# Authoritative base layer for correctional facilities (Layers 5-7).
+# "Prison_Points": HIFLD Prison Boundaries converted to points (Feature to
+# Point, polygon centers). Published on ArcGIS Online by FEMA HQ Preparedness
+# (REPP); item updated 2022-10-28. Colorado records carry SOURCEDATE 2015-2019
+# and VAL_DATE 2019-12-20, so changes after 2019 come from newer official sources.
+HIFLD_URL = ("https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/"
+             "Prison_Points/FeatureServer/0")
+HIFLD_SRC = "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28)"
+
+
+def hifld_date(ms):
+    """HIFLD dates are epoch milliseconds -> 'YYYY-MM-DD'."""
+    import datetime
+    return datetime.datetime.utcfromtimestamp(ms / 1000).strftime("%Y-%m-%d") if ms and ms > 0 else None
+
+
+def hifld_value(v):
+    """HIFLD uses 'NOT AVAILABLE' and -999 for missing values."""
+    return None if v in (None, "", "NOT AVAILABLE", -999) else v

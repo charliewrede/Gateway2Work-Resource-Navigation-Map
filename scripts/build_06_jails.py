@@ -2,7 +2,8 @@
 Layer 6 - Jails (county and municipal detention facilities)
 
 PROVENANCE SUMMARY (full write-up: Data/sources/06_Jails.md)
-  Base records : HIFLD Prison Boundaries, Colorado records with TYPE COUNTY or
+  Base records : HIFLD Prison Boundaries - "Prison_Points" (FEMA, item updated
+                 2022-10-28; authoritative base), Colorado records with TYPE COUNTY or
                  LOCAL (Data/raw/hifld_prison_points_CO.geojson, built by
                  build_07_prisons.py).
   Which counties operate a jail : Colorado Division of Criminal Justice,
@@ -15,11 +16,11 @@ PROVENANCE SUMMARY (full write-up: Data/sources/06_Jails.md)
                  geocoder; new records geocoded with the Census geocoder.
 """
 import json, math, os
-from common import geocode, make_feature, write_layer, RAW, RETRIEVED
+import re
+from common import (geocode, make_feature, write_layer, RAW, RETRIEVED,
+                    HIFLD_URL, HIFLD_SRC, hifld_date, hifld_value)
 
 CAT = "Jails"
-HIFLD_SRC = "HIFLD Prison Boundaries (DHS), via public ArcGIS mirror 'Prison_Points'"
-HIFLD_URL = "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0"
 DCJ_URL = "https://cdpsdocs.state.co.us/ORS/Docs/Reports/2020_HB19-1297_Jail_Data_Rpt.pdf"
 
 hifld = json.load(open(os.path.join(RAW, "hifld_prison_points_CO.geojson")))["features"]
@@ -53,6 +54,11 @@ FIX = {
     "GILPIN COUNTY JUSTICE CENTER": {"city": "Black Hawk"},
 }
 
+def phone(s):
+    d = re.sub(r"\D", "", s or "")
+    return f"{d[:3]}-{d[3:6]}-{d[6:10]}" if len(d) == 10 else s
+
+
 def km(a, b):
     return math.hypot((a[0]-b[0])*111.32*math.cos(math.radians(a[1])), (a[1]-b[1])*110.57)
 
@@ -82,12 +88,15 @@ for f in hifld:
     feats.append(make_feature(x, y, name=name, category=CAT,
         operator=("Municipal" if p["TYPE"] == "LOCAL" else "County Sheriff"),
         address=addr, city=city, zip=p["ZIP"], county=p["COUNTY"].title(),
-        phone=None if p["TELEPHONE"] == "NOT AVAILABLE" else p["TELEPHONE"],
-        capacity=p["CAPACITY"] if p["CAPACITY"] and p["CAPACITY"] > 0 else None,
+        phone=phone(hifld_value(p["TELEPHONE"])),
+        capacity=hifld_value(p["CAPACITY"]),
+        facility_type=p["TYPE"].title(),
+        security_level=hifld_value(p["SECURELVL"]).title() if hifld_value(p["SECURELVL"]) else None,
         source=HIFLD_SRC + "; operating status checked against DCJ jail-data county list",
         source_url=HIFLD_URL, geocode="HIFLD Prison Boundaries footprint centroid",
         verified=check, status_note=fx.get("note"),
-        hifld_source_date="2015-2018 (phone/capacity may be outdated)"))
+        hifld_name=p["NAME"], hifld_source_date=hifld_date(p["SOURCEDATE"]),
+        hifld_validated=hifld_date(p["VAL_DATE"])))
 
 # Jails missing from HIFLD ------------------------------------------------------
 ADD = [

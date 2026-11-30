@@ -3,7 +3,7 @@
 Every source and link behind the map points, in framework order (layers 1-25).
 Generated from the GeoJSON by `scripts/make_source_links.py`; do not edit by hand.
 For how each source was found, checked and corrected, open the layer's write-up.
-**Totals:** 1080 points, 151 distinct source/link pairs across 23 built layers.
+**Totals:** 1096 points, 143 distinct source/link pairs across 23 built layers.
 
 
 ## 1. Recovery-Friendly Employers
@@ -58,7 +58,7 @@ Write-up: [sources/06_Jails.md](sources/06_Jails.md)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | HIFLD Prison Boundaries (DHS), via public ArcGIS mirror 'Prison_Points'; operating status checked against DCJ jail-data county list | [https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0](https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0) | 51 | (all points in this group) |
+| 1 | HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); operating status checked against DCJ jail-data county list | [https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0](https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0) | 51 | (all points in this group) |
 | 2 | Bent County Sheriff's Office official site (contact page); DCJ 2020 report Appendix C lists Bent as reporting jail | [https://bentsheriff.gov/contact-us/](https://bentsheriff.gov/contact-us/) | 1 | Bent County Jail (Sheriff's Office) |
 | 3 | Jackson County official site, Sheriff - Jail page; DCJ 2020 report Appendix C lists Jackson as reporting jail | [https://jacksoncounty.colorado.gov/sheriff-jail](https://jacksoncounty.colorado.gov/sheriff-jail) | 1 | Jackson County Jail (Sheriff's Office) |
 | 4 | Pagosa Springs SUN, 'Archuleta County jail now operating' (2020-11-25); address from county jail-site resolution (Pagosa SUN) | [https://www.pagosasun.com/stories/archuleta-county-jail-now-operating,14769](https://www.pagosasun.com/stories/archuleta-county-jail-now-operating,14769) | 1 | Archuleta County Detention Center |
@@ -66,44 +66,36 @@ Write-up: [sources/06_Jails.md](sources/06_Jails.md)
 ## 7. Prisons
 Write-up: [sources/07_Prisons.md](sources/07_Prisons.md)
 
-`Prisons.geojson` - 26 points, 6 source(s)
+`Prisons.geojson` - 28 points, 4 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | Colorado Department of Corrections, Facility Address List (Mar 2025) | [https://seams.org/wp-content/uploads/2025/03/Attachment-A-Facilty-Address-List.pdf](https://seams.org/wp-content/uploads/2025/03/Attachment-A-Facilty-Address-List.pdf) | 18 | (all points in this group) |
-| 2 | Federal Bureau of Prisons locations feed | [https://www.bop.gov/PublicInfo/execute/locations?todo=query&output=json](https://www.bop.gov/PublicInfo/execute/locations?todo=query&output=json) | 4 | (all points in this group) |
-| 3 | CoreCivic facility page; CDOC private prisons page | [https://www.corecivic.com/facilities/bent-county-correctional-facility](https://www.corecivic.com/facilities/bent-county-correctional-facility) | 1 | Bent County Correctional Facility |
-| 4 | CoreCivic facility page; CDOC private prisons page | [https://www.corecivic.com/facilities/crowley-county-correctional-facility](https://www.corecivic.com/facilities/crowley-county-correctional-facility) | 1 | Crowley County Correctional Facility |
-| 5 | HIFLD Prison Boundaries; BOP FCI Florence page | [https://www.bop.gov/locations/institutions/flf/](https://www.bop.gov/locations/institutions/flf/) | 1 | FPC Florence (minimum-security camp) |
-| 6 | Wikipedia 'Skyline Correctional Center'; Denver7 news report (2025) | [https://en.wikipedia.org/wiki/Skyline_Correctional_Center](https://en.wikipedia.org/wiki/Skyline_Correctional_Center) | 1 | The Beacon at Skyline Correctional Center |
+| 1 | HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025) | [https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0](https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0) | 18 | (all points in this group) |
+| 2 | HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name, phone and web page from BOP locations feed | [https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0](https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0) | 7 | (all points in this group) |
+| 3 | HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); operator from CoreCivic facility page | [https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0](https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0) | 2 | Bent County Correctional Facility; Crowley County Correctional Facility |
+| 4 | HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); current name from Wikipedia / Denver7 (2025) | [https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0](https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0) | 1 | The Beacon at Skyline Correctional Center |
 
 ## 8. IPS Agencies
 Write-up: [sources/08_IPS.md](sources/08_IPS.md)
 
-`IPS_Agencies.geojson` - 10 points, 8 source(s)
+`IPS_Agencies.geojson` - 11 points, 5 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | Colorado IPS rosters: older state list only; address: main office (Layer 23) | [https://www.colorado.gov/pacific/cdhs/individual-placement-and-support-ips-supported-employment](https://www.colorado.gov/pacific/cdhs/individual-placement-and-support-ips-supported-employment) | 3 | Community Reach Center - IPS; Jefferson Center for Mental Health - IPS; North Range Behavioral Health - IPS |
-| 2 | Colorado IPS rosters: BHA IPS page (current); SOR IPS report 2022-23; address: SAMHSA FindTreatment record | [https://bha.colorado.gov/individual-placement-and-support-ips-supported-employment](https://bha.colorado.gov/individual-placement-and-support-ips-supported-employment) | 1 | AllHealth Network - IPS (Littleton) |
-| 3 | Colorado IPS rosters: BHA IPS page (current); SOR IPS report 2022-23; address: SAMHSA FindTreatment record (BHG Longmont Treatment Center) | [https://bha.colorado.gov/individual-placement-and-support-ips-supported-employment](https://bha.colorado.gov/individual-placement-and-support-ips-supported-employment) | 1 | Behavioral Health Group (BHG) Longmont - IPS |
-| 4 | Colorado IPS rosters: BHA IPS page (current); address: main office (Layer 23; confirm) | [https://bha.colorado.gov/individual-placement-and-support-ips-supported-employment](https://bha.colorado.gov/individual-placement-and-support-ips-supported-employment) | 1 | Axis Health System - IPS |
-| 5 | Colorado IPS rosters: BHA IPS page (current); older state list; address: main office (Layer 23) | [https://bha.colorado.gov/individual-placement-and-support-ips-supported-employment](https://bha.colorado.gov/individual-placement-and-support-ips-supported-employment) | 1 | Diversus Health - IPS (SUD) |
-| 6 | Colorado IPS rosters: SOR IPS report 2022-23; older state list; address: SAMHSA FindTreatment record | [https://www.sorcolorado.org/wp-content/uploads/2024/03/SOR_IPS-Annual-Report-22-23_Final_for-BHA.pdf](https://www.sorcolorado.org/wp-content/uploads/2024/03/SOR_IPS-Annual-Report-22-23_Final_for-BHA.pdf) | 1 | Crossroads Turning Points - IPS (Pueblo) |
-| 7 | Colorado IPS rosters: SOR IPS report 2022-23; older state list; address: main office (Layer 23) | [https://www.sorcolorado.org/wp-content/uploads/2024/03/SOR_IPS-Annual-Report-22-23_Final_for-BHA.pdf](https://www.sorcolorado.org/wp-content/uploads/2024/03/SOR_IPS-Annual-Report-22-23_Final_for-BHA.pdf) | 1 | SummitStone Health Partners - IPS |
-| 8 | Colorado IPS rosters: older state list only; address: organization headquarters (GuideStar profile: 2111 Champa St, 80205) | [https://www.colorado.gov/pacific/cdhs/individual-placement-and-support-ips-supported-employment](https://www.colorado.gov/pacific/cdhs/individual-placement-and-support-ips-supported-employment) | 1 | Colorado Coalition for the Homeless - IPS |
+| 1 | Colorado Behavioral Health Administration (BHA), Individual Placement and Support page - Colorado IPS Providers; address: main office (Layer 23) | [https://bha.colorado.gov/behavioral-health/ips](https://bha.colorado.gov/behavioral-health/ips) | 6 | (all points in this group) |
+| 2 | Colorado Behavioral Health Administration (BHA), Individual Placement and Support page - Colorado IPS Providers; address: SAMHSA FindTreatment record | [https://bha.colorado.gov/behavioral-health/ips](https://bha.colorado.gov/behavioral-health/ips) | 2 | AllHealth Network (AHN) - IPS; Crossroads' Turning Points - IPS |
+| 3 | Colorado Behavioral Health Administration (BHA), Individual Placement and Support page - Colorado IPS Providers; address: SAMHSA FindTreatment record (BHG Longmont Treatment Center) | [https://bha.colorado.gov/behavioral-health/ips](https://bha.colorado.gov/behavioral-health/ips) | 1 | Behavioral Health Group (BHG) Longmont - IPS |
+| 4 | Colorado Behavioral Health Administration (BHA), Individual Placement and Support page - Colorado IPS Providers; address: main office (Layer 23; centennialmhc.org) | [https://bha.colorado.gov/behavioral-health/ips](https://bha.colorado.gov/behavioral-health/ips) | 1 | Centennial Mental Health Center - IPS |
+| 5 | Colorado Behavioral Health Administration (BHA), Individual Placement and Support page - Colorado IPS Providers; address: organization headquarters (GuideStar profile) | [https://bha.colorado.gov/behavioral-health/ips](https://bha.colorado.gov/behavioral-health/ips) | 1 | Colorado Coalition for the Homeless - IPS |
 
 ## 9. DVR Offices
 Write-up: [sources/09_DVR.md](sources/09_DVR.md)
 
-`DVR_Offices.geojson` - 14 points, 4 source(s)
+`DVR_Offices.geojson` - 27 points, 1 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | Colorado Division of Vocational Rehabilitation office list | [https://dvr.colorado.gov/dvr-programs-services/dvr-questionnaire/dvr-phone-numbers](https://dvr.colorado.gov/dvr-programs-services/dvr-questionnaire/dvr-phone-numbers) | 10 | (all points in this group) |
-| 2 | Colorado Division of Vocational Rehabilitation office list | [https://dvr.colorado.gov/contact-us](https://dvr.colorado.gov/contact-us) | 2 | DVR Administrative Office (CDLE); DVR Englewood Office |
-| 3 | Colorado Division of Vocational Rehabilitation office list | [https://aging.networkofcare.org/denverregion-co/services/agency?pid=ColoradoDivisionofVocationalRehabilitation_965_1_0](https://aging.networkofcare.org/denverregion-co/services/agency?pid=ColoradoDivisionofVocationalRehabilitation_965_1_0) | 1 | DVR Aurora Office |
-| 4 | Colorado Division of Vocational Rehabilitation office list | [https://askjan.org/organizations/Colorado-Division-of-Vocational-Rehabilitation.cfm](https://askjan.org/organizations/Colorado-Division-of-Vocational-Rehabilitation.cfm) | 1 | DVR Montrose Office |
+| 1 | Colorado Division of Vocational Rehabilitation (DVR), Contact Us page - Field Office Locations | [https://dvr.colorado.gov/contact-us](https://dvr.colorado.gov/contact-us) | 27 | (all points in this group) |
 
 ## 10. Reentry and Transitional Services
 Write-up: [sources/10_Reentry.md](sources/10_Reentry.md)

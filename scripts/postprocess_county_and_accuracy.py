@@ -91,10 +91,8 @@ UNSURE = {
      "Address unconfirmed - sources list three different main offices",
  ("IPS_Agencies.geojson", "Axis Health System - IPS"):
      "Address unconfirmed - sources list three different main offices",
- ("DVR_Offices.geojson", "DVR Aurora Office"):
-     "Address unconfirmed - from a regional directory, not DVR",
- ("DVR_Offices.geojson", "DVR Montrose Office"):
-     "Address unconfirmed - from an older listing",
+ ("DVR_Offices.geojson", "DVR Cortez Office"):
+     "Street number unconfirmed - DVR's lists give both 20 and 22 W North St (same block)",
 }
 
 stats = {}

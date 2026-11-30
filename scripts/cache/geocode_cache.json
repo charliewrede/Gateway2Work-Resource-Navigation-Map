@@ -35,6 +35,12 @@
   "matched": "10 W MAIN ST, CORTEZ, CO, 81321",
   "method": "census-rooftop"
  },
+ "100 COLLEGE AVE, WALKER HALL, STERLING, CO 80751": {
+  "lat": 40.63685,
+  "lon": -103.197466,
+  "matched": "100 COLLEGE AVE, STERLING, CO, 80751",
+  "method": "census-rooftop"
+ },
  "100 COLLEGE AVE., STERLING, CO 80751": {
   "lat": 40.63685,
   "lon": -103.197466,
@@ -461,6 +467,12 @@
   "matched": "1155 CHEROKEE ST, DENVER, CO, 80204",
   "method": "census-rooftop"
  },
+ "11560 ROAD FF.75, LAS ANIMAS, CO 81054": {
+  "lat": 38.066263,
+  "lon": -103.205012,
+  "matched": "11560 CO RD FF .75, LAS ANIMAS, CO, 81054",
+  "method": "census-rooftop"
+ },
  "116 INVERNESS DRIVE E, ENGLEWOOD, CO 80112": {
   "lat": 39.579122,
   "lon": -104.865292,
@@ -677,6 +689,12 @@
   "matched": "12510 E ILIFF AVE, AURORA, CO, 80014",
   "method": "census-rooftop"
  },
+ "12510 EAST ILIFF AVENUE, AURORA, CO 80014": {
+  "lat": 39.674847,
+  "lon": -104.842322,
+  "matched": "12510 E ILIFF AVE, AURORA, CO, 80014",
+  "method": "census-rooftop"
+ },
  "1270 W CALEY AVE, LITTLETON, CO 80120": {
   "lat": 39.602323,
   "lon": -105.003046,
@@ -819,6 +837,12 @@
   "lat": 39.73792,
   "lon": -104.880029,
   "matched": "1365 BOSTON ST, AURORA, CO, 80010",
+  "method": "census-rooftop"
+ },
+ "1365 GARDEN OF THE GODS RD, COLORADO SPRINGS, CO 80907": {
+  "lat": 38.896423,
+  "lon": -104.853838,
+  "matched": "1365 W GARDEN OF THE GODS RD, COLORADO SPRINGS, CO, 80907",
   "method": "census-rooftop"
  },
  "1365 GARDEN OF THE GODS ROAD, COLORADO SPRINGS, CO 80907": {
@@ -1071,6 +1095,12 @@
   "lat": 39.717072,
   "lon": -105.135819,
   "matched": "155 VAN GORDON ST, LAKEWOOD, CO, 80228",
+  "method": "census-rooftop"
+ },
+ "1551 OGDEN RD, MONTROSE, CO 81401": {
+  "lat": 38.450909,
+  "lon": -107.864527,
+  "matched": "1551 OGDEN RD, MONTROSE, CO, 81401",
   "method": "census-rooftop"
  },
  "1551 OGDEN ROAD, MONTROSE, CO 81401": {
@@ -1401,6 +1431,12 @@
   "lat": 37.348676,
   "lon": -108.585488,
   "matched": "20 W MAIN ST, CORTEZ, CO, 81321",
+  "method": "census-rooftop"
+ },
+ "20 W. NORTH STREET, CORTEZ, CO 81321": {
+  "lat": 37.349753,
+  "lon": -108.585503,
+  "matched": "20 W NORTH ST, CORTEZ, CO, 81321",
   "method": "census-rooftop"
  },
  "200 COUNTY ROAD 219, RIFLE, CO 81650": {
@@ -1764,6 +1800,12 @@
   "method": "census-rooftop"
  },
  "222 S 6TH STREET, GRAND JUNCTION, CO 81501": {
+  "lat": 39.066081,
+  "lon": -108.562669,
+  "matched": "222 S 6TH ST, GRAND JUNCTION, CO, 81501",
+  "method": "census-rooftop"
+ },
+ "222 SOUTH 6TH STREET, GRAND JUNCTION, CO 81501": {
   "lat": 39.066081,
   "lon": -108.562669,
   "matched": "222 S 6TH ST, GRAND JUNCTION, CO, 81501",
@@ -2537,6 +2579,12 @@
   "matched": "36 S 18TH AVE, BRIGHTON, CO, 80601",
   "method": "census-rooftop"
  },
+ "360 PEAK ONE DR, FRISCO, CO 80443": {
+  "lat": 39.570224,
+  "lon": -106.076024,
+  "matched": "Elevated Community Health \u2013 Frisco Dental Office, 360, Peak One Drive, Frisco, Summit County, Colorado, 80443, United States",
+  "method": "osm-nominatim"
+ },
  "360 PEAK ONE DRIVE, FRISCO, CO 80443": {
   "lat": 39.570224,
   "lon": -106.076024,
@@ -2639,6 +2687,12 @@
   "matched": "3890 US HWY 85, COLORADO SPRINGS, CO, 80906",
   "method": "census-rooftop"
  },
+ "3930 RIDGE DRIVE, PUEBLO, CO 81008": {
+  "lat": 38.31032,
+  "lon": -104.632966,
+  "matched": "3930 RIDGE DR, PUEBLO, CO, 81008",
+  "method": "census-rooftop"
+ },
  "3936 HEATHERWOOD CIR, JOHNSTOWN, CO 80534": {
   "lat": 40.391916,
   "lon": -104.985952,
@@ -2691,6 +2745,12 @@
   "lat": 39.404293,
   "lon": -104.866075,
   "matched": "4000 JUSTICE WAY, CASTLE ROCK, CO, 80109",
+  "method": "census-rooftop"
+ },
+ "401 23RD ST., GLENWOOD SPRINGS, CO 81601": {
+  "lat": 39.529646,
+  "lon": -107.32406,
+  "matched": "401 23RD ST, GLENWOOD SPRINGS, CO, 81601",
   "method": "census-rooftop"
  },
  "401 23RD STREET, GLENWOOD SPRINGS, CO 81601": {
@@ -2748,6 +2808,12 @@
   "method": "census-rooftop"
  },
  "405 E OLIVE STREET, LAMAR, CO 81052": {
+  "lat": 38.088459,
+  "lon": -102.61444,
+  "matched": "405 E OLIVE ST, LAMAR, CO, 81052",
+  "method": "census-rooftop"
+ },
+ "405 E. OLIVE ST., LAMAR, CO 81052": {
   "lat": 38.088459,
   "lon": -102.61444,
   "matched": "405 E OLIVE ST, LAMAR, CO, 81052",
@@ -2999,6 +3065,12 @@
   "matched": "48 E BEAVER CREEK BLVD, AVON, CO, 81620",
   "method": "census-rooftop"
  },
+ "480 BARCLAY ST., CRAIG, CO 81625": {
+  "lat": 40.513637,
+  "lon": -107.550895,
+  "matched": "480 BARCLAY ST, CRAIG, CO, 81625",
+  "method": "census-rooftop"
+ },
  "480 BARCLAY STREET, CRAIG, CO 81625": {
   "lat": 40.513637,
   "lon": -107.550895,
@@ -3185,6 +3257,12 @@
   "matched": "525 SANTA FE DR, DENVER, CO, 80204",
   "method": "census-rooftop"
  },
+ "5250 HAHNS PEAK DRIVE, LOVELAND, CO 80538": {
+  "lat": 40.412418,
+  "lon": -105.004887,
+  "matched": "5250, Hahns Peak Drive, Loveland, Larimer County, Colorado, 80538, United States",
+  "method": "osm-nominatim"
+ },
  "529 N ALBANY STREET, SUITE 1210, YUMA, CO 80759": {
   "lat": 40.130365,
   "lon": -102.722205,
@@ -3329,6 +3407,12 @@
   "matched": "585 N SALIDA WAY, AURORA, CO, 80011",
   "method": "census-rooftop"
  },
+ "5880 STATE HIGHWAY 67 SOUTH, FLORENCE, CO 81226": {
+  "lat": 38.364526,
+  "lon": -105.107079,
+  "matched": "5880 STATE HWY 67, FLORENCE, CO, 81226",
+  "method": "census-rooftop"
+ },
  "5933 S FAIRFIELD ST, LITTLETON, CO 80120": {
   "lat": 39.608774,
   "lon": -104.99043,
@@ -3461,6 +3545,12 @@
   "matched": "655 ASPEN RIDGE DR, LAFAYETTE, CO, 80026",
   "method": "census-rooftop"
  },
+ "6564 HIGHWAY 96, OLNEY SPRINGS, CO 81062": {
+  "lat": 38.162375,
+  "lon": -103.95772,
+  "matched": "6564 STATE HWY 96, OLNEY SPRINGS, CO, 81062",
+  "method": "census-rooftop"
+ },
  "667 BANNOCK STREET, PAVILION K, DENVER, CO 80204": {
   "lat": 39.72675,
   "lon": -104.99035,
@@ -3537,6 +3627,12 @@
   "lat": 38.927561,
   "lon": -94.665301,
   "matched": "6900 COLLEGE BLVD, OVERLAND PARK, KS, 66211",
+  "method": "census-rooftop"
+ },
+ "6900 W JEFFERSON AVE, LAKEWOOD, CO 80235": {
+  "lat": 39.650267,
+  "lon": -105.073819,
+  "matched": "6900 W JEFFERSON AVE, LAKEWOOD, CO, 80235",
   "method": "census-rooftop"
  },
  "6974 S LIMA STREET, CENTENNIAL, CO 80112": {
@@ -3719,6 +3815,12 @@
   "matched": "7405 W US HWY 50, SALIDA, CO, 81201",
   "method": "census-rooftop"
  },
+ "7405 W. US HWY 50, SALIDA, CO 81201": {
+  "lat": 38.524338,
+  "lon": -106.013978,
+  "matched": "7405 W US HWY 50, SALIDA, CO, 81201",
+  "method": "census-rooftop"
+ },
  "742 TURNER DR, DURANGO, CO 81303": {
   "lat": 37.246713,
   "lon": -107.878404,
@@ -3737,6 +3839,12 @@
   "matched": "750 W HAMPDEN AVE, ENGLEWOOD, CO, 80110",
   "method": "census-rooftop"
  },
+ "750 W. HAMPDEN AVE, ENGLEWOOD, CO 80110": {
+  "lat": 39.653153,
+  "lon": -104.996448,
+  "matched": "750 W HAMPDEN AVE, ENGLEWOOD, CO, 80110",
+  "method": "census-rooftop"
+ },
  "751 UTE AVENUE, KIOWA, CO 80117": {
   "lat": 39.34615,
   "lon": -104.463522,
@@ -3750,6 +3858,12 @@
   "method": "census-rooftop"
  },
  "7535 E HAMPDEN AVENUE, DENVER, CO 80231": {
+  "lat": 39.653172,
+  "lon": -104.9034,
+  "matched": "7535 E HAMPDEN AVE, DENVER, CO, 80231",
+  "method": "census-rooftop"
+ },
+ "7535 E. HAMPDEN AVE, DENVER, CO 80231": {
   "lat": 39.653172,
   "lon": -104.9034,
   "matched": "7535 E HAMPDEN AVE, DENVER, CO, 80231",
@@ -3903,6 +4017,12 @@
   "lat": 40.425785,
   "lon": -104.691249,
   "matched": "822 7TH ST, GREELEY, CO, 80631",
+  "method": "census-rooftop"
+ },
+ "825 DELAWARE AVE., LONGMONT, CO 80501": {
+  "lat": 40.154772,
+  "lon": -105.105774,
+  "matched": "825 DELAWARE AVE, LONGMONT, CO, 80501",
   "method": "census-rooftop"
  },
  "825 SECOND STREET, LIMON, CO 80828": {
@@ -4161,6 +4281,18 @@
   "lat": 39.543117,
   "lon": -104.861171,
   "matched": "9563 KINGSTON CT, CENTENNIAL, CO, 80112",
+  "method": "census-rooftop"
+ },
+ "9595 WEST QUINCY AVE, LITTLETON, CO 80123": {
+  "lat": 39.638784,
+  "lon": -105.091487,
+  "matched": "9595 W QUINCY AVE, LITTLETON, CO, 80123",
+  "method": "census-rooftop"
+ },
+ "9595 WEST QUINCY AVENUE, LITTLETON, CO 80123": {
+  "lat": 39.638784,
+  "lon": -105.091487,
+  "matched": "9595 W QUINCY AVE, LITTLETON, CO, 80123",
   "method": "census-rooftop"
  },
  "9661 HAVANA STREET, HENDERSON, CO 80640": {

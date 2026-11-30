@@ -5,7 +5,7 @@
 
 Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Development Ecosystem: Proposed statewide GIS categories* (Gateway2Work). Built 2026-11-13.
 
-**Totals:** 23 layers built, **1,080 mapped locations**. 2 layers are documented but not yet built (L19, L21).
+**Totals:** 23 layers built, **1,096 mapped locations**. 2 layers are documented but not yet built (L19, L21).
 
 > **The framework's own caveat applies:** *"This is a proposed classification framework, not a verified statewide inventory. Organization participation, service areas, and current program status should be confirmed before GIS publication."* Every record carries its source so it can be checked.
 
@@ -22,10 +22,10 @@ Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Dev
 | 3 | Workforce Development Providers | Workforce_Development_Training_Providers.geojson | 96 | **Yes** | US DOL TrainingProviderResults.gov, Colorado WIOA ETPL (2024) | [03](sources/03_Workforce_Development_Providers.md) |
 | 4 | Substance Use Treatment & Mental Health | Substance_Use_and_Mental_Health_Treatment.geojson | 350 | **Yes** | SAMHSA FindTreatment.gov export API | [04](sources/04_Treatment_and_Mental_Health.md) |
 | 5 | Community Corrections | Community_Corrections.geojson | 25 | **Yes** (official DCJ OCC list, copied by project staff 2026-11-24) | DCJ OCC Community Corrections Boards, Program & Specialized Programs page | [05](sources/05_Community_Corrections.md) |
-| 6 | Jails | Jails.geojson | 54 | **Yes** (dated) | HIFLD Prison Boundaries + DCJ HB19-1297 county jail list + closure news | [06](sources/06_Jails.md) |
-| 7 | Prisons | Prisons.geojson | 26 | **Yes** (dated) | CDOC facility list (Mar 2025), CoreCivic, BOP feed; HIFLD footprints | [07](sources/07_Prisons.md) |
-| 8 | IPS Agencies | IPS_Agencies.geojson | 10 | No | BHA IPS page, SOR IPS evaluation report (2022–23), older state list | [08](sources/08_IPS.md) |
-| 9 | DVR Offices | DVR_Offices.geojson | 14 | No (blocked) | Colorado DVR office list | [09](sources/09_DVR.md) |
+| 6 | Jails | Jails.geojson | 54 | **Yes** (authoritative base, records 2016–19) | HIFLD Prison_Points (FEMA, 2022) + DCJ HB19-1297 county jail list + closure news | [06](sources/06_Jails.md) |
+| 7 | Prisons | Prisons.geojson | 28 | **Yes** (authoritative base, records 2016–19) | HIFLD Prison_Points (FEMA, 2022), updated with CDOC list (Mar 2025), BOP feed, CoreCivic | [07](sources/07_Prisons.md) |
+| 8 | IPS Agencies | IPS_Agencies.geojson | 11 | **Yes** (official BHA provider list, copied by project staff 2026-11-29) | BHA Individual Placement and Support page; addresses from provider sites and SAMHSA | [08](sources/08_IPS.md) |
+| 9 | DVR Offices | DVR_Offices.geojson | 27 | **Yes** (official DVR field office list, copied by project staff 2026-11-29) | DVR Contact Us page, cross-checked with two other DVR office lists | [09](sources/09_DVR.md) |
 | 10 | Reentry & Transitional Services | Reentry_and_Transitional_Services.geojson | 20 | Roster | WAGEES Community Partners (LCCL, CDOC intermediary) + CEO, CCJRC | [10](sources/10_Reentry.md) |
 | 11 | Probation & Parole Offices | Probation_and_Parole_Offices.geojson | 70 | Roster | Colorado Judicial Branch (64 county pages); WAGEES parole locations | [11](sources/11_Probation_and_Parole.md) |
 | 12 | Halfway Houses & Transitional Housing | Halfway_Houses_and_Transitional_Housing.geojson | 3 | **Yes** (federal) | BOP RRC feed; Bridge House Ready to Work. State halfway houses are in L5 | [12](sources/12_Halfway_Houses.md) |
@@ -65,11 +65,11 @@ Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Dev
 - CDE's adult education map has **two street typos** ("Caminio", "Illif") (L18).
 - The Judicial Branch has a "Las Amimas" typo (L11). The WAGEES page has a "80150" ZIP typo for La Junta (L10).
 - The ETPL file marks **out-of-state providers as Colorado**; they were excluded (L3).
-- HIFLD's jail/prison records date from 2015–2018: 4 county jails have since closed, 1 opened, and 2 counties never operated jails (L6/L7).
+- HIFLD Prison_Points (FEMA, item updated 2022-10-28) is the authoritative base for jails and prisons (L6/L7). Its Colorado records were validated 2019-12-20, so later changes come from newer official sources and are recorded on each point: 4 county jails closed, 1 opened, 3 prisons closed, 2 counties never operated jails.
 - The 2017 community corrections list had **12+ changed or closed programs** (L5).
 
 ## Sources that couldn't be read automatically
-Many colorado.gov sites (CDOC, DCJ, BHA, CDHS, CDLE, DVR, CWDC) and careeronestop.org return HTTP 403 to scripts. They were **not** circumvented: no browser impersonation, no staging copies, no API keys taken from web pages. Where a blocked page was the authoritative source, its content was read from search-engine copies and cited as such, or the gap is documented with a manual step to fill it. See [FOLLOW_UP.md](sources/FOLLOW_UP.md).
+Many colorado.gov sites (CDOC, DCJ, BHA, CDHS, CDLE, DVR, CWDC) and careeronestop.org return HTTP 403 to scripts. They were **not** circumvented: no browser impersonation, no staging copies, no API keys taken from web pages. Where a blocked page was the authoritative source, its content was read from search-engine copies and cited as such, or the gap is documented with a manual step to fill it. Since 2026-11-24, project staff have copied the official lists from several blocked pages by hand (CDLE workforce centers, DCJ community corrections, BHA IPS, DVR offices). Each copy is saved unchanged in `Data/raw/` and parsed by the layer's build script. See [FOLLOW_UP.md](sources/FOLLOW_UP.md).
 
 ## Privacy choices
 - **Recovery residences** are mapped only as counts per city, and no house addresses or resident contacts were stored.
