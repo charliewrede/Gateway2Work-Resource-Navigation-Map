@@ -1,6 +1,6 @@
 # Layer 14 — Recovery Residences and Transitional Housing
 
-**Output:** `Data/Recovery_Residences.geojson` (22 points: 19 certified recovery residence operators at their office, plus 3 reentry transitional housing sites) · **Full operator list:** `Data/Recovery_Residence_Operators.csv` (all 100 certified operators) · **Build script:** `scripts/build_14_recovery_residences.py` · **Rebuilt:** 2026-12-01
+**Output:** `Data/Recovery_Residences.geojson` (24 points: 19 certified recovery residence operators at their office, plus 5 transitional housing sites) · **Full operator list:** `Data/Recovery_Residence_Operators.csv` (all 100 certified operators) · **Build script:** `scripts/build_14_recovery_residences.py` · **Rebuilt:** 2026-12-01
 
 ## 1. Approach (project decision, 2026-12-01)
 The map shows the **companies** that run certified recovery residences, placed at their **office or headquarters**, with their website so people can find a home themselves. **Individual recovery homes are never mapped**, because they are people's homes.
@@ -66,6 +66,13 @@ These are programs and facilities with published addresses, not private homes, s
 | Bridge House Ready to Work, Aurora (3176 S Peoria Ct) | Same WAGEES page | OpenStreetMap |
 
 "The Bridge House" (The BridgeHouse LLC, Aurora) on the certifier list is a different organization from Bridge House Ready to Work.
+
+## 4b. Sober transitional housing from 2-1-1 Colorado (added 2026-12-01)
+Two program facilities listed in 2-1-1 Colorado (see [15_Homelessness.md](15_Homelessness.md) for the source files) are mapped here, not in Layer 15, because they are sober transitional housing:
+- **RecoveryWorks**, 14825 W Colfax Ave, Lakewood: transitional housing program and sober transitional housing (MAT, peer support, case management).
+- **Providence Network**, 357 N Broadway, Denver: sober transitional housing for young men aged 18–25 leaving homelessness.
+
+Murff's Coaching Corner (sober living for men, Colorado Springs) is listed in 2-1-1 at a residential house address, so it isn't mapped (privacy rule).
 
 ## 5. Removed
 **Oxford House city summaries** (22 points, 2026-11-13) were removed on 2026-12-01, because Oxford House isn't on the certified list. The raw counts are kept in `Data/raw/oxford_house_CO_by_city.json`, and the directory is https://www.oxfordvacancies.com/?state=CO.

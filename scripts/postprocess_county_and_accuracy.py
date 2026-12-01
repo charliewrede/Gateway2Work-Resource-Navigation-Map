@@ -76,7 +76,7 @@ UNSURE = {
  ("Recovery_Friendly_Employers.geojson", "Absolute Caulking and Waterproofing Inc."):
      "Address verified by project staff (2026-11-17)",
  ("Homelessness_and_Housing_Services.geojson", "Pueblo Rescue Mission"):
-     "Address unconfirmed - from a third-party shelter directory",
+     "Address unconfirmed - from a third-party shelter directory; 2-1-1 Colorado (2026-12-01) lists SafeSide Recovery's shelter at this address",
  ("Community_and_Faith_Based_Organizations.geojson", "Pueblo Rescue Mission"):
      "Address unconfirmed - from a third-party shelter directory",
  ("Adult_Education_and_GED_Programs.geojson", "Community Educational Outreach"):

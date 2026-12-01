@@ -4,18 +4,54 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Boulder Shelter for the Homeless",
+    "name": "Advance Pathways",
     "category": "Homelessness and Housing Service Providers",
-    "address": "4869 Broadway",
+    "address": "15500 E 40th Ave",
+    "city": "Aurora",
+    "zip": "80011",
+    "phone": "970-299-5960",
+    "services": "Day Shelter: Offers drop-in day shelter for unhoused adults. Services include: Clothing distribution; Hygiene items; Showers; Laundry Lunch; Mail and document retention; Peer support; Housing assistance; Recovery and employment assistance; Computer la... | Emergency Overnight Shelter for Adults: Offers emergency overnight shelter for unhoused adults in need. Service includes meal.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Advance Pathways",
+    "programs": "Day Shelter / Emergency Overnight Shelter for Adults",
+    "eligibility": "Adults aged 18 and older",
+    "area_served": "City of Aurora; Adams, Arapahoe, Douglas counties",
+    "hours": "24 hours/7 days a week"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.807853,
+     39.773048
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "All Roads Shelter",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "4869 N Broadway",
     "city": "Boulder",
     "zip": "80304",
+    "phone": "303-442-4646",
     "website": "https://www.bouldershelter.org/",
-    "services": "Shelter and housing-focused case management",
-    "source": "Address source: provider website",
-    "source_url": "https://www.bouldershelter.org/",
+    "services": "Overnight Shelter: Offers a overnight shelter for adults experiencing homelessness. Services include: Showers; Meals; Housing assistance; Coordinated entry assessment... | Day Shelter: Provides daytime shelter and housing-focused support for adults experiencing homelessness. Services may include: Bathrooms and showers; Laundry; Meals; Lockers; Mail and phone access; Case management; Help obtaining identification and vital documents; Medical and mental health services; Community court; Reentry support; Peer support; Benefits assistance; Employment suppor... | Emergency Severe Weather Shelter: Provides emergency overnight shelter for people experiencing homelessness during designated critical weather conditions. Beds are limited and availability is not guaranteed...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-17",
-    "county": "Boulder"
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "All Roads Shelter",
+    "programs": "Overnight Shelter / Day Shelter / Emergency Severe Weather Shelter",
+    "eligibility": "Individuals aged 18 and older experiencing homelessness",
+    "area_served": "Boulder County",
+    "hours": "Monday - Friday, 9 a.m. - 2 p.m. (Day Shelter); M...",
+    "corrections_note": "Same address as 'Boulder Shelter for the Homeless' in the 2026-11-13 version of this layer"
    },
    "geometry": {
     "type": "Point",
@@ -28,24 +64,493 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Almost Home - Coordinated Entry Assessment",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "22 S 4th Ave, Ste 106",
+    "city": "Brighton",
+    "zip": "80601",
+    "phone": "303-659-6199; 720-618-7372",
+    "services": "Coordinated Entry Assessment: Offers the coordinated entry assessment to connect households experiencing homelessness with access to the coordinated entry system... | Severe Weather Activation Program Enrollment: Enrolls individuals and families experiencing unsheltered homelessness in the Severe Weather Activation Program (SWAP) to receive motel vouchers during severe summer and winter weather conditions... | Family Shelter: Provides an emergency shelter for families with children for up to 60 days. Families are chosen to stay at this shelter on a lottery-based system...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Almost Home",
+    "programs": "Coordinated Entry Assessment / Severe Weather Activation Program Enrollment / Family Shelter",
+    "eligibility": "No restrictions applied",
+    "area_served": "Adams, Broomfield, Weld Counties",
+    "hours": "Monday, Tuesday, Thursday, 9 a.m. - 12 p.m., 1 p...."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.818065,
+     39.986463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Almost Home - Severe Weather Activation Program Enrollment (11600 Quay St)",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "11600 Quay St, #200",
+    "city": "Broomfield",
+    "zip": "80020",
+    "phone": "720-618-7372",
+    "services": "Severe Weather Activation Program Enrollment: Enrolls individuals and families experiencing unsheltered homelessness in the Severe Weather Activation Program (SWAP) to receive motel vouchers during severe summer and winter weather conditions...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Almost Home",
+    "programs": "Severe Weather Activation Program Enrollment",
+    "eligibility": "Individuals and families experiencing homelessness in the service area",
+    "area_served": "Adams, Broomfield counties",
+    "hours": "Thursday, 10 a.m. - 2 p.m. (Enrollment Hours)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.072624,
+     39.907631
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Almost Home - Severe Weather Activation Program Enrollment (3 Community Park Rd)",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "3 Community Park Rd",
+    "city": "Broomfield",
+    "zip": "80020",
+    "phone": "720-618-7372",
+    "services": "Severe Weather Activation Program Enrollment: Enrolls individuals and families experiencing unsheltered homelessness in the Severe Weather Activation Program (SWAP) to receive motel vouchers during severe summer and winter weather conditions...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Almost Home",
+    "programs": "Severe Weather Activation Program Enrollment",
+    "eligibility": "Individuals and families experiencing homelessness in the service area",
+    "area_served": "Adams, Broomfield counties",
+    "hours": "Thursday, 10 a.m. - 2 p.m. (Enrollment Hours)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.071742,
+     39.918437
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bridge Emergency Shelter",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "735 N Park St",
+    "city": "Cortez",
+    "zip": "81321",
+    "phone": "970-565-9808",
+    "services": "Winter Shelter for Homeless Individuals: Provides a seasonal overnight shelter for homeless adults from mid October to mid April. This shelter also provides: Hot meals; Laundry facility; Personal hygiene supplies; Shower...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Bridge Emergency Shelter",
+    "programs": "Winter Shelter for Homeless Individuals",
+    "eligibility": "Individuals aged 18 and older who are experiencing homelessness",
+    "area_served": "Montezuma County",
+    "hours": "Monday - Thursday, 10 a.m. - 5 p.m. (Administrati..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.575071,
+     37.356528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "CASA of the 7th Judicial District",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "147 N Townsend Ave",
+    "city": "Montrose",
+    "zip": "81401",
+    "phone": "970-249-0337",
+    "services": "Supportive Housing: Provides supportive housing for young adults.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "CASA of the 7th Judicial District",
+    "programs": "Supportive Housing",
+    "eligibility": "Youth aged 18-24 years who are emancipating from foster care or are at immediate risk of homelessness",
+    "area_served": "Delta...",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.879046,
+     38.479845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Catholic Charities Larimer County",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "460 Linden Center Dr",
+    "city": "Fort Collins",
+    "zip": "80524",
+    "phone": "970-493-0141 (Shelter)",
+    "services": "Emergency Overnight Shelter for Single Women and Families with Children: Provides emergency overnight shelter for single women and families with children. Services include: Hot meal; Showers; Hygiene products; Resource navigation... | Extended Stay Shelter: Provides a year-round, extended stay transitional housing program. Services include: Daily meals; Laundry facilities; Personal care items; Shower facilities; Case management services; Employment navigation services; Public benefits application assistance; Referrals to community resource...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Catholic Charities Larimer County",
+    "programs": "Emergency Overnight Shelter for Single Women and Families with Children / Extended Stay Shelter",
+    "eligibility": "Individuals who identify as women and families with children aged 21 and younger",
+    "area_served": "Larimer County",
+    "hours": "Monday - Friday, 8 a.m. - 12 p.m., 1 p.m. - 4:30 ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.069754,
+     40.594121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Catholic Charities Weld County",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1442 N 11th Ave",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-353-6433; 970-616-8615 (Assistance Hotline); 970-353-3720",
+    "services": "Transitional Shelter for Single Adults and Families: Provides a 150-day housing-focused shelter program for single adults and families. Services include: Specialized case management; Assistance securing benefits; Guidance securing employment; Referrals for physical and mental health services; Helps participants... | Emergency Utility Assistance: Provides emergency utility assistance to low-income households when funding is available. Utility companies served may include: Atmos Energy; United Power; Xcel Energy; Assistance is available once in a 12-month period from October 1st through September 30th... | Emergency Rent Assistance: Provides emergency rent payment assistance to low-income families and individuals in crisis when funding is available. | Overflow Shelter for Single Women and Families: Provides emergency overnight shelter for single women and families with children experiencing homelessness. Services include: Breakfast; Dinner; Showers; Laundry facilities; Resource navigatio...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Catholic Charities Weld County",
+    "programs": "Transitional Shelter for Single Adults and Families / Emergency Utility Assistance / Emergency Rent Assistance / Overflow Shelter for Single Women and Families",
+    "eligibility": "Single adults and families must: Maintain an alcohol- and drug-free environment; Participate in case management and follow...",
+    "hours": "Monday - Friday, 8:30 a.m. - 1 p.m., 1:30 p.m. - ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.696608,
+     40.450152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Catholic Charities of Central Colorado - Homeless Support Services",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "14 W Bijou St",
+    "city": "Colorado Springs",
+    "zip": "80903",
+    "phone": "719-866-6445; 719-866-6556",
+    "services": "Homeless Support Services: Provides: Medical services; Housing assessments, including VI-SPDATEmployment resources | Severe Cold Weather Hotel Assistance: Provides motel vouchers for families experiencing unsheltered homelessness when winter weather conditions reach 19°F and below during the night...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Catholic Charities of Central Colorado",
+    "programs": "Homeless Support Services / Severe Cold Weather Hotel Assistance",
+    "eligibility": "No restrictions applied",
+    "area_served": "El Paso County",
+    "hours": "Monday - Friday, 9 a.m. - 3 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.82712,
+     38.836966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Catholic Charities of Central Colorado - Transitional Housing Program",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "601 S Institute St",
+    "city": "Colorado Springs",
+    "zip": "80903",
+    "phone": "719-636-2345",
+    "services": "Transitional Housing Program: Offers transitional housing program for families.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Catholic Charities of Central Colorado",
+    "programs": "Transitional Housing Program",
+    "eligibility": "Applicants must: Have completed a VI-SPDAT assessment within last 90 days; Be aged 18 and older; Have custody of at least on...",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.808223,
+     38.824949
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Catholic Charities of Denver (shelter services, HQ)",
     "category": "Homelessness and Housing Service Providers",
-    "address": "6240 Smith Road",
+    "address": "6240 Smith Rd",
     "city": "Denver",
     "zip": "80216",
+    "phone": "303-742-0828 Ext 1116 (Smith)",
     "website": "https://ccdenver.org/",
-    "services": "Samaritan House and other shelters",
-    "source": "Address source: provider website",
-    "source_url": "https://ccdenver.org/",
+    "services": "Shelter for Single Women: Offers a shelter for single women on a first-come, first-served basis. Shelter provides: Nutritious meals, 3 times a day; Shower and laundry services; Case management support; Counseling; Employment support; Connection to housing referrals and community based resource...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-17",
-    "county": "Denver"
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Catholic Charities of Denver",
+    "programs": "Shelter for Single Women",
+    "eligibility": "Single women aged 18 and older",
+    "area_served": "Adams, Arapahoe, Broomfield, Boulder, Denver, Douglas, Jefferson counties",
+    "hours": "Monday - Thursday, 8 a.m. - 5 p.m.; Friday, 8:30 ..."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.915877,
      39.773503
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Catholic Charities of Denver - Emergency Overnight Shelters for Single Women",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2301 Lawrence St",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-294-0241 Ext 1314; 303-295-3366 (Connection Center)",
+    "website": "https://ccdenver.org/",
+    "services": "Emergency Overnight Shelters for Single Women: Provides emergency overnight shelter with 40 dorm-style beds and meals (dinner and breakfast) for single women. | Short Term Shelter for Families: Provides a short term shelter to single parents/guardians with minor children.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Catholic Charities of Denver",
+    "programs": "Emergency Overnight Shelters for Single Women / Short Term Shelter for Families",
+    "eligibility": "Individuals aged 18 years and older who identify as women",
+    "area_served": "Adams, Arapahoe, Boulder, Broomfield, Denver, Dou...",
+    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m. (Administrati..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.988099,
+     39.755157
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Catholic Charities of Denver - Shelter for Single Women (4330 E 48th Ave)",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "4330 E 48th Ave",
+    "city": "Denver",
+    "zip": "80216",
+    "phone": "720-799-9506 (Samaritan House at 48th); 303-742-0828 Ext 1116 (Smith)",
+    "website": "https://ccdenver.org/",
+    "services": "Shelter for Single Women: Offers a shelter for single women on a first-come, first-served basis. Shelter provides: Nutritious meals, 3 times a day; Shower and laundry services; Case management support; Counseling; Employment support; Connection to housing referrals and community based resource...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Catholic Charities of Denver",
+    "programs": "Shelter for Single Women",
+    "eligibility": "Single women aged 18 and older",
+    "area_served": "Adams, Arapahoe, Boulder, Broomfield, Denver, Douglas, Jefferson counties",
+    "hours": "24 hours/7 days a week"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.937669,
+     39.783341
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Christ's Body Ministries",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "850 Lincoln St",
+    "city": "Denver",
+    "zip": "80203",
+    "phone": "303-860-1272",
+    "services": "Mobile Community Services for Single Adults: Provides, through the usage of mobile trailers and vans, the following services to the community: Hot meals; Food assistance; Clothing; Showers; Personal hygiene items; Referrals to other agencies; Hair cut...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Christ's Body Ministries",
+    "programs": "Mobile Community Services for Single Adults",
+    "eligibility": "No restrictions applied",
+    "area_served": "Statewide",
+    "hours": "Hours Vary"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.986067,
+     39.72977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "City of Durango",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "254 E 5th Ave",
+    "city": "Durango",
+    "zip": "81301",
+    "phone": "970-903-0527",
+    "services": "Emergency Cold Weather Shelter: Offers emergency warming center on nights when temperatures are forecast to reach 15 degrees Fahrenheit or below. Service includes warm meals and sleeping cots...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "City of Durango",
+    "programs": "Emergency Cold Weather Shelter",
+    "eligibility": "No restrictions applied",
+    "area_served": "City of Durango",
+    "hours": "January 9th, 2026, Friday, 6 p.m. - 7 a.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.877447,
+     37.265273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "City of Greeley",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "501 8th Ave",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-351-5005",
+    "services": "Homeless Outreach Program: Offers support services to individuals experiencing homelessness. Services include: Basic necessities; Coordinated entry assessments; Vital documentation assistance; Case management; Resource navigation; Referrals to: Healthcare; Mental health services; Substance abuse treatment; Housing...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "City of Greeley",
+    "programs": "Homeless Outreach Program",
+    "eligibility": "Participants aged 18 and older experiencing literal homelessness defined as: Sleeping in a place not meant for human hab...",
+    "hours": "Wednesday, 12 p.m. - 2 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.690848,
+     40.42853
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "City of Thornton",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "9471 Dorothy Blvd",
+    "city": "Thornton",
+    "zip": "80229",
+    "phone": "720-977-5900",
+    "services": "Homeless Outreach: Builds relationships with unhoused populations and provides services such as: Clothing and hygiene items; Food; Shelter and service referrals; Assistance obtaining vital document...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "City of Thornton",
+    "programs": "Homeless Outreach",
+    "eligibility": "Individuals at risk or experiencing homelessness",
+    "area_served": "City of Thornton",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.971802,
+     39.868478
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "City of Wheat Ridge",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "7500 W 29th Ave",
+    "city": "Wheat Ridge",
+    "zip": "80033",
+    "phone": "303-235-7043",
+    "services": "Homeless Navigation Program: Offers various services and resources to community members in Edgewater and Wheat Ridge who are experiencing homelessness or a housing crisis...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "City of Wheat Ridge",
+    "programs": "Homeless Navigation Program",
+    "eligibility": "Must be experiencing homelessness within the Cities of Edgewater or Wheat Ridge",
+    "area_served": "Cities of Edgewater, Wheat ...",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m. (Administrative ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.079831,
+     39.758403
     ]
    }
   },
@@ -62,14 +567,41 @@
     "source": "Address source: provider website",
     "source_url": "https://www.coloradocoalition.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-17",
-    "county": "Denver"
+    "retrieved": "2026-12-01"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.987789,
      39.751353
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads Ministry of Estes Park",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1753 Wildfire Rd",
+    "city": "Estes Park",
+    "zip": "80517",
+    "phone": "970-577-0610",
+    "services": "Essential Needs Assistance: Provides case management and financial assistance services for those in need of: Clothing; Emergency short-term lodging; Household goods; Laundry; Medical care; Prescription medication; Showers Transportation to essential service...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "osm-nominatim",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Crossroads Ministry of Estes Park",
+    "programs": "Essential Needs Assistance",
+    "eligibility": "Residents of the following towns with an income at or below 50% of the area median income (AMI) level: Allenspark; Drake; Es...",
+    "hours": "Monday - Thursday, 10 a.m. - 4 p.m.; Friday, 10 a..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.490316,
+     40.387237
     ]
    }
   },
@@ -86,14 +618,330 @@
     "source": "Address source: provider website",
     "source_url": "https://denverrescuemission.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-17",
-    "county": "Denver"
+    "retrieved": "2026-12-01"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.917553,
      39.773752
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Denver Rescue Mission - Drop-In Day Shelter",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2222 Lawrence St",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-294-0157",
+    "website": "https://denverrescuemission.org/",
+    "services": "Drop-In Day Shelter: Offers drug- and alcohol-free environment as a temporary daytime solution for individuals experiencing homelessness. Services include: Breakfast; Lunch; Dinner; Socks; Underwear; Toiletries, such as: Toothbrushes; Toothpaste; Combs; Feminine hygiene product...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Denver Rescue Mission",
+    "programs": "Drop-In Day Shelter",
+    "eligibility": "No restrictions applied",
+    "area_served": "Statewide",
+    "hours": "Monday - Sunday, 6 a.m. - 7 p.m. (Intake Hours); ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.988947,
+     39.754333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Denver Rescue Mission - Emergency Shelter for Single Men",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1130 Park Ave W",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-294-0157",
+    "website": "https://denverrescuemission.org/",
+    "services": "Emergency Shelter for Single Men: Provides emergency overnight shelter for men who are experiencing homelessness or in need of shelter. Sex offenders and individuals who identify as transgender men or non-binary are welcome...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Denver Rescue Mission",
+    "programs": "Emergency Shelter for Single Men",
+    "eligibility": "Individuals who identify as men aged 18 and older",
+    "area_served": "Statewide",
+    "hours": "Monday - Sunday, 6 p.m. - 5:30 a.m. (Overnight Sh..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.987775,
+     39.754749
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Denver Rescue Mission - Transitional Housing",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "6090 Smith Rd",
+    "city": "Denver",
+    "zip": "80216",
+    "phone": "303-297-1815",
+    "website": "https://denverrescuemission.org/",
+    "services": "Transitional Housing: Offers 1-year drug and alcohol-free transitional housing for individuals and families in need to rebuild their lives and achieve self-sufficiency...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Denver Rescue Mission",
+    "programs": "Transitional Housing",
+    "eligibility": "Individuals and families must: Be low income; Have verifiable income of $770 for individuals and $900 for families is requ...",
+    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m. (Administrati..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.917774,
+     39.773801
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Don't Look Back Center",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "14261 E 4th Ave, Bldg 6, Ste 300",
+    "city": "Aurora",
+    "zip": "80011",
+    "phone": "303-522-7830",
+    "website": "https://thedontlookbackcenter.org/",
+    "services": "Transitional Housing for Women with Children: Provides transitional housing for pregnant women and women with children. Services include: 12-step relapse prevention programming; Basic life skills training; Health and wellness classes; Recovery coach service...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Don't Look Back Center",
+    "programs": "Transitional Housing for Women with Children",
+    "eligibility": "Must be: Aged 18 and olderA pregnant woman, orA woman with a child aged 1 or younger; Registered sex offenders are not eli...",
+    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.822907,
+     39.722063
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Douglas County Department of Human Services",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "11045 E Lansing Cir, 1st Fl",
+    "city": "Englewood",
+    "zip": "80112",
+    "phone": "303-660-7301",
+    "services": "Engagement and Resource Support for Unhoused Individuals: Provides outreach, engagement, and navigation services for individuals experiencing homelessness. Services may include: Behavioral and mental health support; Wrap-around case management; Outreach and engagement with individuals experiencing homelessness; Needs assessment and vulnerability screening using One; Home Assessment; Referrals to community services; Coordination with law enforcement to connect individuals to services instead of emergency rooms or jai...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Douglas County Department of Human Services",
+    "programs": "Engagement and Resource Support for Unhoused Individuals",
+    "eligibility": "No restrictions applied",
+    "area_served": "Douglas County",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.86037,
+     39.549873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Emergency Family Assistance Association",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1575 Yarmouth Ave",
+    "city": "Boulder",
+    "zip": "80304",
+    "phone": "303-442-3042",
+    "services": "Short-Term Housing for Families: Offers up to 4 months of short-term housing for families with minor children. | Emergency Financial Assistance: Provides direct financial assistance to qualifying households in the City of Boulder and Boulder County mountain communities in the form of direct payment to vendors...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Emergency Family Assistance Association",
+    "programs": "Short-Term Housing for Families / Emergency Financial Assistance",
+    "eligibility": "Must be single or two-parent families with child(ren) aged 0-17 who are residents of Boulder County",
+    "area_served": "Boulder...",
+    "hours": "Monday, Wednesday, Friday, 12 p.m. - 4:30 p.m.; T..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.277824,
+     40.058309
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Family HomeStead",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2520 E 37th Ave",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-623-6514",
+    "services": "Transitional Housing for Families: Provides transitional housing and case management services to 1 or 2 parent families with children who are experiencing homelessness...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Family HomeStead",
+    "programs": "Transitional Housing for Families",
+    "eligibility": "Families who: Are experiencing homelessness; Have children aged 0 - 17Have full custody of children; Have at least 1 adult i...",
+    "hours": "Monday - Friday, 8 a.m. - 4:30 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.957006,
+     39.76807
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Family Housing Network",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1606 S Lemay Ave, Ste 103",
+    "city": "Fort Collins",
+    "zip": "80525",
+    "phone": "970-484-3342",
+    "services": "Temporary Overnight Shelter: Provides a temporary overnight shelter for families for up to 3-4 months. Shelter locations rotate weekly among various faith communities in Fort Collins...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Family Housing Network",
+    "programs": "Temporary Overnight Shelter",
+    "eligibility": "Eligible adults must: Have at least one child aged 18 and younger or still in high school; Act in a parental role, and be ...",
+    "hours": "Monday - Friday, 9 a.m. - 5 p.m.; Saturday, 9 a.m..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.057858,
+     40.566886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Family Life Services",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1880 S Cascade Ave",
+    "city": "Colorado Springs",
+    "zip": "80905",
+    "phone": "719-632-4661",
+    "services": "Transitional Housing: Provides a two-year transitional housing program for working single mothers with minor children.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Family Life Services",
+    "programs": "Transitional Housing",
+    "eligibility": "Single mothers aged 18 and older who: Have children 17 and under; Are working or willing to work; Are experiencing homelessn...",
+    "hours": "Monday - Friday, 9:30 a.m. - 1:30 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.826743,
+     38.807146
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Family Tree - Shelter for Families with Children (14991 E Oxford Ave)",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "14991 E Oxford Ave",
+    "city": "Aurora",
+    "zip": "80014",
+    "phone": "303-693-1241",
+    "services": "Shelter for Families with Children: Provides housing for families experiencing homelessness. This shelter also provides: No-cost access to: Food and meals; Laundry facilities; Personal care itemsA dedicated case manager to work individually with client households; On-site and round-the-clock staffing; An early childhood education center for children and partnerships with Head Start and other early childhood programs; Postsecondary adult education support and other pathways to employment; Employment services, including: Soft skills training; Computer training; Career preparation; Access to professional clothing; Post-employment support to help sustain long-term employment; Services and assistance that encourages building social networks within and outside the program; On-site classes in parenting, finance and substance use peer groups; Referrals for: Health care; Specialty care; Dental care; Mental health care; Substance abuse treatment; Partnership connections for academic tutoring to help school-age children with schoolwork and other academic needs...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Family Tree",
+    "programs": "Shelter for Families with Children",
+    "eligibility": "Pregnant individuals and households with youth aged 17 and younger in the service area",
+    "area_served": "City of Aurora; Arap...",
+    "hours": "24 hours/7 days a week"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.81284,
+     39.642037
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Family Tree - Shelter for Families with Children (3301 S Grant St)",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "3301 S Grant St",
+    "city": "Englewood",
+    "zip": "80113",
+    "phone": "303-762-9525",
+    "services": "Shelter for Families with Children: Provides safe shelter, basic needs, and supportive services for families with children for up to 90 days. Also partners families with a case manager to create and complete goals to achieve economic independence, which can include: Assistance with: Navigating housing options; Programs; Applications; Employment, education, and job skills training; Connections to childcare and school for children; On-site health clinic staffed by volunteer doctors and nurses; Community referrals for other resources; Weekly resident meeting...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Family Tree",
+    "programs": "Shelter for Families with Children",
+    "eligibility": "Must be: Families with children aged 17 and younger in custody, including pregnant individuals; If a single parent shares ...",
+    "hours": "24 hours/7 days a week (Shelter Facility Hours)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.984174,
+     39.656767
     ]
    }
   },
@@ -110,8 +958,7 @@
     "source": "Address source: provider website",
     "source_url": "https://denverrescuemission.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-17",
-    "county": "Larimer"
+    "retrieved": "2026-12-01"
    },
    "geometry": {
     "type": "Point",
@@ -124,24 +971,1062 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Homeward Alliance (Murphy Center)",
+    "name": "Gathering Place",
     "category": "Homelessness and Housing Service Providers",
-    "address": "242 Conifer Street",
+    "address": "1535 High St",
+    "city": "Denver",
+    "zip": "80218",
+    "phone": "303-321-4198",
+    "services": "Essential Services: Offers a drop-in space where guests can access essential services and find pathways toward greater stability and well-being. Services include: Nap room; Showers and laundry; Hot meals; Mail access; Clothing bank; Computer la...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Gathering Place",
+    "programs": "Essential Services",
+    "eligibility": "Women, children, and gender diverse individuals, including their children aged 17 and younger. All minors must be accom...",
+    "hours": "Monday, Wednesday - Friday, 8 a.m. - 4 p.m.; Tues..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.964837,
+     39.740511
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Giving Heart Englewood",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "4358 S Broadway",
+    "city": "Englewood",
+    "zip": "80113",
+    "phone": "720-460-0953",
+    "services": "Drop-In Center for Individuals Experiencing Homelessness: Provides a drop-in resource center for individuals experiencing homelessness. Services include: Laundry; Showers; Mailing address; Computer and internet access; Clothing; Basic hygiene items; Certificate and forms assistance with items such as: IDs; Birth certificates; Death certificates; Social Security cards; Medicaid; Activities and classes; Job readiness; Referrals to community partner...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Giving Heart Englewood",
+    "programs": "Drop-In Center for Individuals Experiencing Homelessness",
+    "eligibility": "Individuals aged 16 years and older who are experiencing homelessness",
+    "area_served": "Arapahoe County; City of Englewood",
+    "hours": "Tuesday, Thursday, 10 a.m. - 3 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.987758,
+     39.637495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Grand Valley Catholic Outreach - Day Center for the Homeless",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "302 Pitkin Ave",
+    "city": "Grand Junction",
+    "zip": "81501",
+    "phone": "970-263-9445",
+    "services": "Day Center for the Homeless: Provides a day center for individuals experiencing homelessness. Additional services and amenities include: Shower and laundry services; Telephone servicesP...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Grand Valley Catholic Outreach",
+    "programs": "Day Center for the Homeless",
+    "eligibility": "Individuals aged 18 and older",
+    "area_served": "Mesa County",
+    "hours": "Monday - Friday, 7 a.m. - 11 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.567751,
+     39.06445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Grand Valley Catholic Outreach - Transitional Supportive Housing",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "245 S 1st St",
+    "city": "Grand Junction",
+    "zip": "81501",
+    "phone": "970-241-3658",
+    "services": "Transitional Supportive Housing: Provides individuals with the opportunity to end homelessness. Services include: Cooperative living; Case management; Training | Permanent Supportive Housing: Provides homes to those with mental or physical impairments who have been chronically homeless and are free from drug abuse.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Grand Valley Catholic Outreach",
+    "programs": "Transitional Supportive Housing / Permanent Supportive Housing",
+    "eligibility": "Individuals aged 21 and older experiencing homelessness in the service area",
+    "area_served": "Mesa County",
+    "hours": "Monday - Friday, 9 a.m. - 11:30 a.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.571072,
+     39.065746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Greeley Family House",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1206 10th St",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-352-3215",
+    "services": "Emergency Shelter for Families: Provides an emergency shelter program (up to 60 days) for families. While living at the shelter, families are required to look for employment and housing, and meet with a case manager on a weekly basis to develop a self-sufficiency plan...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Greeley Family House",
+    "programs": "Emergency Shelter for Families",
+    "eligibility": "Families with children must have at least one adult aged 18 or older who: Has verifiable legal working status; Can provide...",
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.698222,
+     40.422532
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "HOPE Homeless Outreach - Coordinated Entry Assessment",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "804 S Lincoln St",
+    "city": "Longmont",
+    "zip": "80501",
+    "phone": "720-453-6096",
+    "services": "Coordinated Entry Assessment: Offers the coordinated entry assessment and case management services to connect households experiencing homelessness with access to the coordinated entry system...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "HOPE Homeless Outreach",
+    "programs": "Coordinated Entry Assessment",
+    "eligibility": "Individuals aged 18 and older who are: Experiencing homelessness; On the verge of homelessness Fleeing domestic violence; Lo...",
+    "hours": "Monday - Thursday, 12 p.m. - 4 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.11312,
+     40.149921
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "HOPE Homeless Outreach - Severe Cold Weather Shelter",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2000 Pike Rd",
+    "city": "Longmont",
+    "zip": "80501",
+    "phone": "720-494-4673",
+    "services": "Severe Cold Weather Shelter: Offers severe cold weather overnight shelter when outside temperatures are 25 degrees or below, or there is significant precipitation...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "HOPE Homeless Outreach",
+    "programs": "Severe Cold Weather Shelter",
+    "eligibility": "Individuals must be: Aged 18 and older; Experiencing homelessness; Living in Boulder County",
+    "area_served": "Boulder County",
+    "hours": "Sunday - Wednesday, 5:30 p.m. - 7:30 a.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.126793,
+     40.137985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Haven House",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "4806 N River Rd",
+    "city": "Olathe",
+    "zip": "81425",
+    "phone": "970-323-5280",
+    "services": "Transitional Housing: Offers transitional housing with support services for families experiencing homelessness to achieve self-sufficiency. Services include: Anger management and conflict resolution; Budgeting classes; Nutrition and cooking classes; Parenting skill...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Haven House",
+    "programs": "Transitional Housing",
+    "eligibility": "Families experiencing homelessness in the service area",
+    "area_served": "Delta, Gunnison, Mesa, Montrose, Ouray, San Miguel c...",
+    "hours": "Monday - Friday, 9 a.m. - 5 p.m. (Administrative ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.987894,
+     38.623698
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Haven of Hope",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1101 W 7th Ave",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "303-607-0855",
+    "services": "Day Shelter: Offers a day shelter serving individuals experiencing homelessness or hardship. Services include: Meals Private showers; Laundry services; Clothing; Document and mail safekeeping; Therapeutic clinical counseling Free phone access; Free wireless internet; Travel hygiene packs; Food boxes for familie...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Haven of Hope",
+    "programs": "Day Shelter",
+    "eligibility": "Individuals aged 18 and older",
+    "area_served": "Adams, Arapahoe, Broomfield, Denver, Douglas, Jefferson counties",
+    "hours": "Monday - Friday, 7 a.m. - 9:30 a.m., 10:30 a.m. -..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.001671,
+     39.727383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Health Solutions",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2003 East 4th Street",
+    "city": "Pueblo",
+    "zip": "81001",
+    "phone": "719-545-2746",
+    "services": "Homeless Assessment Coordinated Entry: Homeless Assessment tool for Coordinated Entry for unhoused individuals can be assessed for appropriate referrals",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Health Solutions",
+    "programs": "Homeless Assessment Coordinated Entry",
+    "eligibility": "Unhoused individuals that are truly unhoused, can't be living staying with family or friends",
+    "area_served": "Pueblo County",
+    "hours": "Monday - Friday, 8 a.m. - 5 a.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.574772,
+     38.271591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Homeward Alliance",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "242 Conifer St",
     "city": "Fort Collins",
     "zip": "80524",
+    "phone": "970-494-4337",
     "website": "https://www.homewardalliance.org/",
-    "services": "Day center, housing navigation, reentry (WAGEES)",
-    "source": "Address source: WAGEES partner page",
-    "source_url": "https://www.homewardalliance.org/",
+    "services": "Coordinated Entry: Helps households experiencing homelessness complete the community housing assessment, known as the Vulnerability Index - Service Prioritization and Decision Assistance Tool (VI-SPDAT)...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-17",
-    "county": "Larimer"
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Homeward Alliance",
+    "programs": "Coordinated Entry",
+    "eligibility": "Individuals experiencing homelessness",
+    "area_served": "Larimer County",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -105.073933,
      40.602863
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Homeward Bound of the Grand Valley",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "562 29 Rd",
+    "city": "Grand Junction",
+    "zip": "81504",
+    "phone": "970-256-9424",
+    "services": "Family Shelter: Provides food and shelter for families experiencing homelessness. Other services include: Onsite healthcare professionals; Children's library and play area; Recovery living program for those seeking treatment for substance abuse; Comprehensive case management, which includes: Trainings and coaching; Navigation of resources such as employment applications and public assistance; Legal services; Program that works to ready guests for entry-level jobs in the communit...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Homeward Bound of the Grand Valley",
+    "programs": "Family Shelter",
+    "eligibility": "At-risk or vulnerable adults with a required community agency referral who must meet at least one of the following crit...",
+    "hours": "24 hours/7 days a week"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.515106,
+     39.086218
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Homeward Pikes Peak",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2010 E Bijou St",
+    "city": "Colorado Springs",
+    "zip": "80909",
+    "phone": "719-473-5557",
+    "website": "https://homewardpp.org/",
+    "services": "Housing Support: Provides housing and supportive services for people who suffer from: Mental illness; Substance abuse; Chronic homelessness; Also offers veteran-specific housing for homeless veterans and their families...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Homeward Pikes Peak",
+    "programs": "Housing Support",
+    "eligibility": "Individuals aged 18 older and families impacted by: Chronic homelessness; Substance abuse; Mental illness",
+    "area_served": "El Pas...",
+    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.791066,
+     38.835719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hope House Canon City",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2880 Central Avenue",
+    "city": "Cañon City",
+    "zip": "81212",
+    "phone": "719-371-6041",
+    "services": "Housing for Parenting Teen Mothers: Provides residential housing for pregnant and parenting teen mothers and their children. Program offers a structured living environment with support focused on parenting, education, and development of independent living skills...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Hope House Canon City",
+    "programs": "Housing for Parenting Teen Mothers",
+    "eligibility": "Pregnant or parenting mothers who had their first child before age 20 and apply before age 23.",
+    "area_served": "Fremont Coun...",
+    "hours": "Monday - Friday, 8:00 a.m. - 8:00 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.204947,
+     38.459373
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hope House Colorado",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "6475 Benton St, Bldg A",
+    "city": "Arvada",
+    "zip": "80003",
+    "phone": "303-429-1012",
+    "services": "Residential Program for Teen Mothers: Provides a safe, structured home for a young mothers as they work to earn their GED or educational certificate and care for their child...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Hope House Colorado",
+    "programs": "Residential Program for Teen Mothers",
+    "eligibility": "Individuals must: Be aged 15-21Have had a their first child between the ages of 15-19Be a United States or legally docum...",
+    "hours": "Monday, Thursday, 9 a.m. - 5 p.m.; Tuesday, Wedne..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.055691,
+     39.814091
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Housing Solutions for the Southwest",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "295 Girard St",
+    "city": "Durango",
+    "zip": "81303",
+    "phone": "970-259-1086",
+    "services": "Housing Counseling and Case Management: Provides individualized financial counseling and case management for individuals and families at risk of being homeless. Services provide: Money management; Tenant/Landlord conflict resolution; Fair housing practices; Homeless services referrals; Local subsidized housing programs information and referrals; Budget counseling; Housing related coordinated entry...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Housing Solutions for the Southwest",
+    "programs": "Housing Counseling and Case Management",
+    "eligibility": "No restrictions applied",
+    "area_served": "La Plata, San Juan counties",
+    "hours": "Monday, 8:30 a.m. - 11:30 a.m.; Tuesday, Thursday..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.877353,
+     37.238917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Inn Between of Longmont",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "515 Kimbark St, Ste 107",
+    "city": "Longmont",
+    "zip": "80501",
+    "phone": "303-684-0810 Ext 124 (Info Line)",
+    "services": "Transitional Housing Services: Provides a program that promotes stability for families and individuals experiencing homelessness through: Time-limited housing; Comprehensive case management; Life skills trainin...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Inn Between of Longmont",
+    "programs": "Transitional Housing Services",
+    "eligibility": "Must be: Living or attending school within the St. Vrain Valley School District for at least 30 days; Receiving some form ...",
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.101264,
+     40.16765
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ithaka Housing",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "321 Mesa Rd",
+    "city": "Colorado Springs",
+    "zip": "80905",
+    "phone": "719-578-1629",
+    "services": "Affordable Housing: Provides affordable housing and supportive housing to individuals formerly experiencing homelessness. | Transitional Housing for Single Men: Provides up to 18 months of stable, transitional housing, in a 12-bedroom group home to help individual men recover from addiction and move forward with their lives... | Transitional Housing for Families: Provides transitional housing for a period of 1 - 2 years as families work to overcome their individual barriers to secure housing...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "osm-nominatim",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Ithaka Housing",
+    "programs": "Affordable Housing / Transitional Housing for Single Men / Transitional Housing for Families",
+    "eligibility": "Individuals aged 18 and older",
+    "area_served": "El Paso",
+    "hours": "Monday - Thursday, 8 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.831625,
+     38.845795
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson Center for Mental Health",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "4851 Independence St",
+    "city": "Wheat Ridge",
+    "zip": "80033",
+    "phone": "303-432-5130",
+    "website": "https://www.jcmh.org/",
+    "services": "Coordinated Entry: Helps households experiencing homelessness complete the community housing assessment, known as the Vulnerability Index - Service Prioritization and Decision Assistance Tool (VI-SPDAT)...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Jefferson Center for Mental Health",
+    "programs": "Coordinated Entry",
+    "eligibility": "Individuals aged 18 and older who are experiencing homelessness and are highly vulnerable.Priority is given to: Seniors ...",
+    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.104949,
+     39.784983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jesus on Colfax",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "9360 E Colfax Ave",
+    "city": "Aurora",
+    "zip": "80010",
+    "phone": "720-638-1040",
+    "services": "Drop-In Support Services: Offers support services for individuals struggling with: Poverty; Homelessness; Exploitation; Services include: Community meal; Bible study; Clothing; Hygiene products; Addiction and recovery education; Educational/Occupational classes; Emotional and relational education; Legal/Finance literacy...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Jesus on Colfax",
+    "programs": "Drop-In Support Services",
+    "eligibility": "No restrictions applied on Monday or Thursday. Exclusively serves women on Wednesday.",
+    "area_served": "Adams, Arapahoe, Bro...",
+    "hours": "Monday - Thursday, 12 p.m. - 3 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.879222,
+     39.740152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Joseph Center",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2511 Belford Ave, Ste B",
+    "city": "Grand Junction",
+    "zip": "81501",
+    "phone": "970-245-4672",
+    "services": "Transitional Housing for Unhoused Women: Provides temporary shelter and wraparound services for unhoused older women.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Joseph Center",
+    "programs": "Transitional Housing for Unhoused Women",
+    "eligibility": "Clients must: Identify as a woman or transgender woman; Be aged 50 and older; Be experiencing homelessness; Be able to care fo...",
+    "hours": "Tuesday - Friday, 9 a.m. - 3 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.536166,
+     39.075454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "La Puente",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "913 State Ave",
+    "city": "Alamosa",
+    "zip": "81101",
+    "services": "Shelter: Provides emergency shelter services for families, migrant farm workers, and other individuals in need. Meals and showering facilities are available for shelter clients...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "La Puente",
+    "programs": "Shelter"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.86554,
+     37.463278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Loaves and Fishes Ministries of Fremont County",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "241 Justice Center Road",
+    "city": "Cañon City",
+    "zip": "81215",
+    "phone": "719-275-0593",
+    "website": "http://lfministries.org/",
+    "services": "Transitional Housing and Rapid Re-Housing: Provides: Housing Assessment completed for those experiencing homelessness Transitional housing for single adults Rapid Re-Housing for families with children experiencing homelessness Short-term intervention and on-going supports with short term rental assistance Case managemen... | Emergency Shelter: Emergency shelter with 38 beds is available at Chayah House and provided to families and individuals struggling with basic needs.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "osm-street-approx",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Loaves and Fishes Ministries of Fremont County",
+    "programs": "Transitional Housing and Rapid Re-Housing / Emergency Shelter",
+    "eligibility": "Low income individuals and families who were previously homeless",
+    "area_served": "Canon City",
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.183261,
+     38.44661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Manna",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1100 Avenida Del Sol",
+    "city": "Durango",
+    "zip": "81302",
+    "phone": "970-385-5095",
+    "website": "https://www.mannasoupkitchen.org/",
+    "services": "Support Services: Provides information and assistance to help meet basic needs. Services include: Housing resource referrals; Job seeking assistance; Food bank referrals; Eye exam referrals; Assistance filling non-narcotic medicine prescriptions; Assistance obtaining identification cards; Assistance ordering a government-issued phone; Shower facilities; Laundry facilities; Assistance with obtaining birth certificates and car registration forms; Minor car repai...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "osm-nominatim",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Manna",
+    "programs": "Support Services",
+    "eligibility": "No restrictions applied",
+    "area_served": "Archuleta, Dolores, La Plata, Montezuma, San Juan counties",
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.885504,
+     37.277064
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mater Filius Colorado Springs",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "8773 Scarborough Dr",
+    "city": "Colorado Springs",
+    "zip": "80920",
+    "phone": "719-900-2801",
+    "services": "Transitional Housing: Offers transitional housing and related services, including: Assistance with healthcare appointments; Transportation; Spiritual care; Nutritious self-prepared meals; Access to child enrichment activitie...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Mater Filius Colorado Springs",
+    "programs": "Transitional Housing",
+    "eligibility": "Pregnant teenagers and women with children aged 5 and younger",
+    "area_served": "El Paso County",
+    "hours": "24 hours/7 days a week"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.740448,
+     38.960219
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mercy Housing",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1600 Broadway, Ste 2000",
+    "city": "Denver",
+    "zip": "80202",
+    "phone": "303-830-3300",
+    "services": "Affordable Housing: Provides tax-credited and subsidized housing options for individuals with low income or who were formerly homeless. | Senior Housing: Provides supportive, subsidized housing options for older adults with low income or who were formerly homeless.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Mercy Housing",
+    "programs": "Affordable Housing / Senior Housing",
+    "eligibility": "Individuals who are one of the following: Experiencing homelessness; Aged 62 and olderA low-income family; Living with disab...",
+    "hours": "Monday - Thursday, 8:30 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.987337,
+     39.74201
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mile High Behavioral Healthcare",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2178 Victor St",
+    "city": "Aurora",
+    "zip": "80014",
+    "phone": "303-341-9160; 303-341-9160 (Family Lottery Line); 303-825-8113",
+    "services": "Extreme Weather Shelter for Families: Provides emergency day and overnight shelter during extreme hot or cold weather for families with children. | Shelter for Families: Offers up to one week of shelter for individuals with dependent children and their partners. | Veteran Transitional Housing Program: Provides long-term stays of up to two years for veterans experiencing homelessness.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Mile High Behavioral Healthcare",
+    "programs": "Extreme Weather Shelter for Families / Shelter for Families / Veteran Transitional Housing Program",
+    "eligibility": "Families must have at least one individual aged 18 and older and at least one child aged 17 and younger. No individuals...",
+    "hours": "Monday - Friday, 5 p.m. - 7 a.m. (Shelter Hours)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.8349,
+     39.677363
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mile High Ministries",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2330 W Mulberry Pl",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "720-377-1103",
+    "services": "Transitional Housing: Provides a two-year residential program for families with children who are experiencing homelessness. Program features include: On-site mental health counseling and therapy for children and adults; Youth education and enrichment programs; Adult education programs; Employment services; Life skills coaching; Community spaces for meals and events; Navigation and goal-setting services with a family advocat...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Mile High Ministries",
+    "programs": "Transitional Housing",
+    "eligibility": "Individuals must: Have children aged 18 years and younger; Pass a criminal report and drug test; Be sober for the past 90 da...",
+    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.013695,
+     39.731407
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Morgan County Interagency Oversight Group",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "815 W Platte Ave",
+    "city": "Fort Morgan",
+    "zip": "80701",
+    "phone": "970-467-4214",
+    "services": "Homeless & Runaway Youth Services: Provides services to unaccompanied homeless/runaway youth. Services include: Food; Clothing; Hygiene items",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Morgan County Interagency Oversight Group",
+    "programs": "Homeless & Runaway Youth Services",
+    "eligibility": "Unaccompanied youth aged 12-18",
+    "area_served": "Morgan County",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.812206,
+     40.254067
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Movement 5280",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "3190 S Grant St",
+    "city": "Englewood",
+    "zip": "80113",
+    "phone": "720-248-7075",
+    "services": "Coordinated Entry Assessment: Offers the coordinated entry assessment to connect households experiencing homelessness with access to the coordinated entry system...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Movement 5280",
+    "programs": "Coordinated Entry Assessment",
+    "eligibility": "No restrictions applied",
+    "area_served": "Adams, Arapahoe, Denver, Douglas, Jefferson counties",
+    "hours": "Tuesday, Wednesday, 10 a.m. - 2 p.m.; Thursday, 9..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.984027,
+     39.658813
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1300 N 17th Ave",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-347-2120",
+    "website": "https://northrange.org/",
+    "services": "Supportive Housing: Offers a continuum of clinical and residential options that serve a variety of needs arising from compounding mental health issues...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "North Range Behavioral Health",
+    "programs": "Supportive Housing",
+    "eligibility": "Individuals with substance use disorders or mental health concerns looking for recovery through stable housing Area Ser...",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.70039,
+     40.449907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Oak Tree Youth Resources",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1911 Main Ave, #103",
+    "city": "Durango",
+    "zip": "81301",
+    "phone": "970-335-9667",
+    "services": "Youth Support Services: Offers comprehensive wraparound support services for youth and young adults. Services include: Drop-in center; Food; Hygiene supplies; Clothing; Shower facilities; Laundry facilities; Mental health support; Education or job support; Housing assistanc...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Oak Tree Youth Resources",
+    "programs": "Youth Support Services",
+    "eligibility": "At-risk youth and young adults aged 12-24 years",
+    "area_served": "Archuleta, La Plata, Montezuma counties",
+    "hours": "Monday - Thursday, 11 a.m. - 5 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.877179,
+     37.28443
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Open Door Ministries",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1530 Marion St",
+    "city": "Denver",
+    "zip": "80218",
+    "phone": "303-830-2201",
+    "services": "Transitional Housing: Offers a transitional housing program and supports each individual to establish self-sufficiency through getting a job or enrolling in a school program...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Open Door Ministries",
+    "programs": "Transitional Housing",
+    "eligibility": "Individuals aged 19 and older that are in a crisis situation",
+    "area_served": "Statewide",
+    "hours": "Monday - Friday, 8:30 a.m. - 4 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.972068,
+     39.740543
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Partners In Housing",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "455 Gold Pass Hts",
+    "city": "Colorado Springs",
+    "zip": "80906",
+    "phone": "719-473-8890",
+    "services": "Transitional Housing for Families: Provides a 1-year transitional housing and supportive services program for pregnant women and families with minor children experiencing homelessness...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Partners In Housing",
+    "programs": "Transitional Housing for Families",
+    "eligibility": "Applicants must: Be aged 18 and older; Have have a minor child in custody; Be a legal resident (able to live and work in the...",
+    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.818625,
+     38.793733
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Posada of Pueblo",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "501 Belmont Avenue",
+    "city": "Pueblo",
+    "zip": "81004",
+    "phone": "719-545-8776",
+    "services": "Homeless Assessment Coordinated Entry: Homeless Assessment tool for Coordinated Entry: for unhoused individuals to be assessed for appropriate referrals. | Supportive Services for Homeless Families: Provides referrals for shelter and basic needs to homeless families with children.Review options for low-income housing Identify community resources and programs to obtain self-sufficiency; Provide assistance with: Housing counseling Life skills Education and employment assistance Legal services; Mental health and substance abuse counseling Affordable housing referrals to local agencies... | Homeless Youth Services: Provide transitional housing, basic needs support, and case management, such as: Housing counseling Life skills Education and employment assistance Legal services Mental health and substance abuse counseling; Affordable housing Referrals to local agencie...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Posada of Pueblo",
+    "programs": "Homeless Assessment Coordinated Entry / Supportive Services for Homeless Families / Homeless Youth Services",
+    "eligibility": "Individuals who are truly unhoused (can't be living/staying with family or friends)",
+    "area_served": "Pueblo County",
+    "hours": "Monday - Friday, 9 a.m. - 1 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.638276,
+     38.258516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pueblo Community Health Center Inc",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1008 North Grand Avenue",
+    "city": "Pueblo",
+    "zip": "81003",
+    "phone": "719-543-8711",
+    "services": "Homeless Assessment Coordinated Entry: Homeless Assessment tool for Coordinated Entry for unhoused individuals can be assessed for appropriate referrals",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Pueblo Community Health Center Inc",
+    "programs": "Homeless Assessment Coordinated Entry",
+    "eligibility": "Call to see if eligible",
+    "area_served": "Pueblo County",
+    "hours": "Monday, Tuesday, Thursday, Friday, 8:30 a.m. - 12..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.611618,
+     38.276243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pueblo Community Soup Kitchen",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "422 West 7th Street",
+    "city": "Pueblo",
+    "zip": "81003",
+    "phone": "719-545-6540",
+    "services": "Homeless Assessment Coordinated Entry: Homeless Assessment tool for Coordinated Entry for unhoused individuals can be assessed for appropriate referrals",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Pueblo Community Soup Kitchen",
+    "programs": "Homeless Assessment Coordinated Entry",
+    "eligibility": "Unhoused individuals that are truly unhoused, can't be living staying with family or friends",
+    "area_served": "Pueblo County",
+    "hours": "Monday - Saturday, 7 a.m. - 12 p.m.; 8:30 a.m. -..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.612013,
+     38.273321
     ]
    }
   },
@@ -157,10 +2042,8 @@
     "source": "Address source: third-party directory (shelterlist.com) - confirm",
     "source_url": "https://www.shelterlist.com/state/colorado",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-17",
-    "status_note": "Address from third-party directory only; confirm.",
-    "county": "Pueblo",
-    "location_accuracy": "Address unconfirmed - from a third-party shelter directory"
+    "retrieved": "2026-12-01",
+    "status_note": "Address from third-party directory only; confirm."
    },
    "geometry": {
     "type": "Point",
@@ -173,24 +2056,607 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Springs Rescue Mission",
+    "name": "Rising Up",
     "category": "Homelessness and Housing Service Providers",
-    "address": "5 W Las Vegas Street",
+    "address": "527 State St",
+    "city": "Fort Morgan",
+    "zip": "80701",
+    "phone": "970-370-8880",
+    "services": "Day Center: Offers a day center for individuals in need of respite throughout the day. Services include: Assistance with job and housing searches; Access to showers; English as a Second Language class; Advocacy services; Lunc... | Cold Weather Shelter for Single Adults: Offers overnight shelter for single adults during November - March. Provides the following additional services: Dinner and breakfast; Access to showers; Assistance with searching for: Jobs; Housing; Community resource...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Rising Up",
+    "programs": "Day Center / Cold Weather Shelter for Single Adults",
+    "eligibility": "Individuals and families experiencing homelessness in the service area",
+    "area_served": "Morgan County",
+    "hours": "Monday - Thursday, 9 a.m. - 4 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.800271,
+     40.253014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sacred Heart House of Denver",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2844 Lawrence St",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-296-6686",
+    "services": "Shelter for Single Women and Families: Provides short-term (30-day) emergency housing and supportive services for female identifying clients.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Sacred Heart House of Denver",
+    "programs": "Shelter for Single Women and Families",
+    "eligibility": "Individuals must: Be in one of the following categories: Be women who are experiencing homelessness with children; Single w...",
+    "hours": "Monday - Friday, 8 a.m. - 12 p.m. (Office Hours);..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.981451,
+     39.760132
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SafeSide Recovery - Emergency weather shelter",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "710 West 4th Street",
+    "city": "Pueblo",
+    "zip": "81003",
+    "phone": "719-924-8413",
+    "services": "Emergency weather shelter: Emergency weather shelter opened during extreme weather. Notices will be sent out prior to opening. Morning exit time to be determined by weather, pets permitted on first come first serve basis and must be crated by owner, Two small bags allowed per...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "SafeSide Recovery",
+    "programs": "Emergency weather shelter",
+    "area_served": "Pueblo County",
+    "hours": "Hours Vary",
+    "corrections_note": "2-1-1 lists SafeSide Recovery at 728 and 710 W 4th St, Pueblo - the address the Pueblo Rescue Mission point uses"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.616373,
+     38.270446
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SafeSide Recovery - Homeless Assessment Coordinated Entry",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "728 West 4th Street",
+    "city": "Pueblo",
+    "zip": "81003",
+    "phone": "719-924-8413",
+    "services": "Homeless Assessment Coordinated Entry: Homeless Assessment tool for Coordinated Entry for unhoused individuals can be assessed for appropriate referrals | Shelter for Single Men and Women: Open 7 days per week, Check-in as early as 4 p.m. Daily meal is at 4: 30 p.m.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "SafeSide Recovery",
+    "programs": "Homeless Assessment Coordinated Entry / Shelter for Single Men and Women",
+    "eligibility": "Unhoused individuals that are truly unhoused, can't be living staying with family or friends",
+    "area_served": "Pueblo County",
+    "hours": "Hours Vary",
+    "corrections_note": "2-1-1 lists SafeSide Recovery at 728 and 710 W 4th St, Pueblo - the address the Pueblo Rescue Mission point uses"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.616723,
+     38.270446
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Salvation Army Colorado Springs Corps",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "709 S Sierra Madre St",
     "city": "Colorado Springs",
     "zip": "80903",
-    "website": "https://springsrescuemission.org/",
-    "services": "Emergency shelter, recovery, workforce development",
-    "source": "Address source: provider website",
-    "source_url": "https://springsrescuemission.org/",
+    "phone": "719-578-9190",
+    "services": "Family Shelter: Provides a shelter for families experiencing homelessness.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-17",
-    "county": "El Paso"
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Salvation Army Colorado Springs Corps",
+    "programs": "Family Shelter",
+    "eligibility": "Families experiencing homelessness",
+    "area_served": "El Paso County",
+    "hours": "Monday - Sunday, 9 a.m. - 11 a.m., 1 p.m. - 3 p.m..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.829359,
+     38.8243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Salvation Army Denver Metro",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1901 29th St",
+    "city": "Denver",
+    "zip": "80216",
+    "phone": "720-305-4640",
+    "services": "Emergency Shelter for Single Men: Provides emergency overnight shelter for single men. Shelter offers: Dinner and breakfast; Showers; Laundry; Lockers; Kennels for dogs, based on availability; Weekly bed rental...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Salvation Army Denver Metro",
+    "programs": "Emergency Shelter for Single Men",
+    "eligibility": "Individuals must be aged 18 and older and self-identify as male",
+    "area_served": "City of Denver",
+    "hours": "24 hours/7 days a week (Shelter Hours); Monday - ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.987,
+     39.764815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sanctuary Church",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1930 W Colorado Ave",
+    "city": "Colorado Springs",
+    "zip": "80904",
+    "phone": "719-634-7232",
+    "services": "Extreme Cold Weather Warming Shelter: Offers a temporary warming shelter when the temperature drops below 20 degrees. Food is provided and pets are allowed.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Sanctuary Church",
+    "programs": "Extreme Cold Weather Warming Shelter",
+    "eligibility": "No restrictions applied",
+    "area_served": "El Paso County",
+    "hours": "Monday - Thursday, 10 a.m. - 2 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.854382,
+     38.8422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Senior Support Services",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "846 E 18th Ave",
+    "city": "Denver",
+    "zip": "80218",
+    "phone": "303-832-1622",
+    "services": "Daytime Shelter for Seniors: Provides a daytime shelter for seniors. Services include: Meals, as available; Telephone access; Computer access; Transportation assistance; Storage for personal items; Television room; Library access; Hygiene item...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Senior Support Services",
+    "programs": "Daytime Shelter for Seniors",
+    "eligibility": "Individuals aged 60 and older",
+    "area_served": "Denver County",
+    "hours": "Monday - Friday, 7 a.m. - 2 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.97688,
+     39.744787
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sox Place",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2017 Lawrence St",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-296-3412",
+    "services": "Drop-in Center for Youth: Provides a daytime drop-in center offering: A hot meal; Snacks; Recreation; Internet access; Clothing; Laundry; Showers; Personal hygiene items; Crisis intervention; Referrals to other resource...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Sox Place",
+    "programs": "Drop-in Center for Youth",
+    "eligibility": "Individuals aged 30 and younger who are experiencing homelessness",
+    "area_served": "Adams, Arapahoe, Denver, Douglas, Jeffers...",
+    "hours": "Tuesday - Friday, 11 a.m. - 4 p.m.; Saturday, 9 a..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.991515,
+     39.752506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Springs Rescue Mission",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "5 W Las Vegas St",
+    "city": "Colorado Springs",
+    "zip": "80903",
+    "phone": "719-632-1822",
+    "website": "https://springsrescuemission.org/",
+    "services": "Men's Shelter: Provides a shelter for men experiencing homelessness. Pets are allowed but have to be kenneled at the location. This service is on a first come first serve basis... | Women's Shelter: Provides a shelter for women experiencing homelessness. Pets are allowed but have to be kenneled at the location. This service is on a first come first serve basis...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Springs Rescue Mission",
+    "programs": "Men's Shelter / Women's Shelter",
+    "eligibility": "Men aged 18 and older who are experiencing homelessness",
+    "area_served": "El Paso County",
+    "hours": "Monday - Sunday, 8 a.m. - 4 p.m."
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.826237,
      38.818438
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "St Francis Center",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "2323 Curtis St",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-297-1577",
+    "services": "Day Shelter for Single Adults: Offers a drop-in day shelter for single adults. Shelter is open year-round.Services include: Phone charging stations; Message and mail service; Local and long-distance telephone calls; Showers (only available on select days); Clothing in exchange for chores; Storage for 1 bag; On-site benefits applications and support with Denver Human Services available on weekdays; Assistance with Colorado ID vouchers and birth certificate...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "St Francis Center",
+    "programs": "Day Shelter for Single Adults",
+    "eligibility": "Individuals must be aged 18 and older",
+    "area_served": "Statewide",
+    "hours": "Monday, Tuesday, Thursday, Friday, 7 a.m. - 3 p.m..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.986111,
+     39.753999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "United Way of Weld County",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "870 28th St",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-515-6281",
+    "services": "Emergency Overnight Shelter for Men: Provides emergency overnight shelter for men experiencing homelessness. Services include: Warm meal; Showers; Laundry machines",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "United Way of Weld County",
+    "programs": "Emergency Overnight Shelter for Men",
+    "eligibility": "Individuals who identify as men aged 18 years and older",
+    "area_served": "Weld County",
+    "hours": "Monday - Friday, 10:30 a.m. - 6:30 p.m. (Day Shel..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.694643,
+     40.391938
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Urban Peak",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1630 S Acoma St",
+    "city": "Denver",
+    "zip": "80223",
+    "phone": "303-974-2900",
+    "services": "Transitional Shelter for Young Adults: Provides transitional housing services for youth working toward self-sufficiency. Youth are placed in cohorts based on similar needs and experiences... | Day Services for Young Adults: Provides day services for youth working toward self-sufficiency. Services may include: Basic medical services; Case managementHIV and Hepatitis-C testing; Laundry; Life skills courses; Music studio space; Referrals to community resources; Recreational activities; Shelter; Showers; Storage lockers; Three meals a da... | Permanent Supportive Housing for Young Adults: Provides long-term supportive housing for youth transitioning to independent living. Services may include: Basic furnishings and household items; Case management and goal planning; Community activities and workshops; Education and employment support; Life skills and financial literacy training; Mental health and substance use counseling; On-site staff and peer mentorship; Transportation assistanc...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Urban Peak",
+    "programs": "Transitional Shelter for Young Adults / Day Services for Young Adults / Permanent Supportive Housing for Young Adults",
+    "eligibility": "Individuals aged 18 - 24",
+    "area_served": "Adams, Arapahoe, Boulder, Broomfield, Denver, Douglas, Jefferson counties",
+    "hours": "24 hours/7 days a week"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.988673,
+     39.687001
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Veterans Affairs Eastern Colorado Health Care System",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "3836 York St",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-294-5600",
+    "services": "Veterans Resource Center: Offers access to transitional housing and homeless services, such as: Laundry; Storage; Showers; Peer support specialistsVA eligibility assistanceVA benefits assistance; Social work walk-in clini...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Veterans Affairs Eastern Colorado Health Care System",
+    "programs": "Veterans Resource Center",
+    "eligibility": "Veterans at risk of or actively homeless",
+    "area_served": "Statewide",
+    "hours": "Monday - Friday, 6:30 a.m. - 3 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.959665,
+     39.770003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Volunteers of America Colorado - Family Shelter",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "4885 W Colfax Ave",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "303-295-3366",
+    "services": "Family Shelter: Offers a shelter designed to provide stability and support for families and veterans experiencing homelessness. Also offers: Wraparound services; Assistance with basic needs; Case management; Group and individual educatio...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Volunteers of America Colorado",
+    "programs": "Family Shelter",
+    "eligibility": "Unhoused families and veterans in the service area",
+    "area_served": "Adams, Arapahoe, Boulder, Broomfield, Clear Creek, Denve...",
+    "hours": "27 hours/7 days a week (Shelter Hours)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.049596,
+     39.740408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Volunteers of America Colorado - Temporary Housing for Women",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "601 S Irving St",
+    "city": "Denver",
+    "zip": "80219",
+    "phone": "303-934-9501",
+    "services": "Temporary Housing for Women: Offers temporary housing to single women who experience long time homelessness with mental health issues.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Volunteers of America Colorado",
+    "programs": "Temporary Housing for Women",
+    "eligibility": "Individuals must: Aged 18 and older; Be chronically homeless women (homeless for one continuous year or four times in thre...",
+    "hours": "24 hours/7 days a week (Operating Hours)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.029879,
+     39.705775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Volunteers of America Colorado - Women Veterans Program",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1247 Santa Fe Dr",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "720-501-3369; 720-234-5195",
+    "services": "Women Veterans Program: Provides supportive services for Veteran women experiencing homelessness or at-risk of experiencing homelessness to obtain the support and services they need to exit homelessness permanently... | Severe Weather Shelter: Provides temporary shelter for women experiencing homelessness when the City and County of Denver activates its severe weather shelter protocols...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Volunteers of America Colorado",
+    "programs": "Women Veterans Program / Severe Weather Shelter",
+    "eligibility": "Veterans who identify as women with or without children",
+    "area_served": "Statewide",
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m. (Administrative ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.998755,
+     39.736021
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Volunteers of America Southwest Colorado",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1055 Avenida del Sol",
+    "city": "Durango",
+    "zip": "81301",
+    "phone": "970-259-1255",
+    "services": "Community Shelter for Men, Women, and Children: Provides a community shelter for individuals in need. Services include: Clothing; Food; Medical respite bed program; Personal hygiene supplies; Referrals to employment and housing resources; Shower and laundry facilitie...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Volunteers of America Southwest Colorado",
+    "programs": "Community Shelter for Men, Women, and Children",
+    "eligibility": "Individuals aged 18 and older. Children aged 17 and under must be accompanied by a parent or guardian.",
+    "area_served": "Arch...",
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m. (Administrative ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.885928,
+     37.277484
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Warren Village - Supportive Living Facility for Families",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1390 W Alameda Ave",
+    "city": "Denver",
+    "zip": "80223",
+    "phone": "303-321-2345",
+    "services": "Supportive Living Facility for Families: Offers a supportive living facility with 89 units of housing. Also provides programming to empower families as they work to achieve economic mobility and disrupt systems of poverty...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Warren Village",
+    "programs": "Supportive Living Facility for Families",
+    "eligibility": "Low-income families in the service area. Additional eligibility requirements may apply.",
+    "area_served": "Adams, Arapahoe, Bo...",
+    "hours": "Monday - Friday, 9 a.m. - 5 p.m. (Administrative ..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.006015,
+     39.711126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Warren Village - Transitional Housing and Support Services for Single Parents",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "1323 Gilpin St",
+    "city": "Denver",
+    "zip": "80218",
+    "phone": "303-321-2345",
+    "services": "Transitional Housing and Support Services for Single Parents: Offers transitional housing to low-income, single-parent families for up to 4 years. Housing options consist of 1-3 bedroom apartments suitable for a parent and up to six children...",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "census-rooftop",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Warren Village",
+    "programs": "Transitional Housing and Support Services for Single Parents",
+    "eligibility": "Single parents/guardians must: Be aged 18 and older; Have custody of at least one child or multiple children aged 17 and y...",
+    "hours": "Monday - Friday, 9 a.m. - 7 p.m."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.967315,
+     39.737213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Woodland Park Community Church",
+    "category": "Homelessness and Housing Service Providers",
+    "address": "800 Valley View Dr, Ste D",
+    "city": "Woodland Park",
+    "zip": "80863",
+    "phone": "719-687-9444",
+    "services": "Transitional Housing: Provides transitional housing for people who need a temporary home while they get back on their feet.",
+    "source": "2-1-1 Colorado resource search (copied by project staff 2026-12-01)",
+    "source_url": "https://search.211colorado.org/",
+    "geocode": "osm-nominatim",
+    "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
+    "retrieved": "2026-12-01",
+    "agency": "Woodland Park Community Church",
+    "programs": "Transitional Housing",
+    "eligibility": "Applicants must: Be a resident of Teller County, defined as either: Employed in Teller County; Have children enrolled in Te...",
+    "hours": "Monday, Tuesday, Thursday, 9 a.m. - 12 p.m.; Wedn..."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.06099,
+     39.012478
     ]
    }
   }

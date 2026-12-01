@@ -5,7 +5,7 @@
 
 Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Development Ecosystem: Proposed statewide GIS categories* (Gateway2Work). Built 2026-11-13.
 
-**Totals:** 22 layers built, **1,090 mapped locations**. 2 layers are documented but not yet built (L19, L21). L12 was retired on 2026-11-30 and its 3 sites moved into L14.
+**Totals:** 22 layers built, **1,177 mapped locations**. 2 layers are documented but not yet built (L19, L21). L12 was retired on 2026-11-30 and its 3 sites moved into L14.
 
 > **The framework's own caveat applies:** *"This is a proposed classification framework, not a verified statewide inventory. Organization participation, service areas, and current program status should be confirmed before GIS publication."* Every record carries its source so it can be checked.
 
@@ -30,8 +30,8 @@ Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Dev
 | 11 | Probation & Parole Offices | Probation_and_Parole_Offices.geojson | 70 | Roster | Colorado Judicial Branch (64 county pages); CDOC Parole Offices page (copied by project staff 2026-11-30) | [11](sources/11_Probation_and_Parole.md) |
 | 12 | Halfway Houses & Transitional Housing | *retired 2026-11-30* | — | — | Its 3 sites (BOP RRC, Bridge House Ready to Work ×2) moved to L14. State halfway houses are in L5 | [12](sources/12_Halfway_Houses.md) |
 | 13 | Recovery Community Organizations | Recovery_Community_Organizations.geojson | 4 | No | Organization sites; CAPRSS; ARCO | [13](sources/13_Recovery_Community_Organizations.md) |
-| 14 | Recovery Residences & Transitional Housing | Recovery_Residences.geojson | 22 (19 certified operators' offices + 3 transitional sites) | **Yes** (official ORH-C certified operator list, copied by project staff 2026-12-01) | ORH-C Certified Recovery Residence List (100 operators); offices from each operator's website, **no individual homes mapped**; full list in `Recovery_Residence_Operators.csv`; BOP RRC feed; WAGEES (Bridge House) | [14](sources/14_Recovery_Residences.md) |
-| 15 | Homelessness & Housing Services | Homelessness_and_Housing_Services.geojson | 8 | No (211 needs a browser) | Provider websites | [15](sources/15_Homelessness.md) |
+| 14 | Recovery Residences & Transitional Housing | Recovery_Residences.geojson | 24 (19 certified operators' offices + 5 transitional housing sites) | **Yes** (official ORH-C certified operator list, copied by project staff 2026-12-01) | ORH-C Certified Recovery Residence List (100 operators); offices from each operator's website, **no individual homes mapped**; full list in `Recovery_Residence_Operators.csv`; BOP RRC feed; WAGEES (Bridge House); 2-1-1 Colorado (RecoveryWorks, Providence Network) | [14](sources/14_Recovery_Residences.md) |
+| 15 | Homelessness & Housing Services | Homelessness_and_Housing_Services.geojson | 93 | Directory (2-1-1 Colorado search results, copied by project staff 2026-12-01) | 2-1-1 Colorado (263 listings; DV, confidential and non-housing listings excluded); 4 regional anchors from provider websites | [15](sources/15_Homelessness.md) |
 | 16 | Community Colleges & Technical Schools | Community_Colleges_and_Technical_Schools.geojson | 52 | **Yes** | NCES IPEDS 2024 directory | [16](sources/16_Community_Colleges_and_Technical_Schools.md) |
 | 17 | Apprenticeship Programs | Apprenticeship_Programs.geojson | 9 | Partial | ETPL apprenticeship programs (WIOA-eligible subset) | [17](sources/17_Apprenticeship.md) |
 | 18 | Adult Education & GED | Adult_Education_and_GED_Programs.geojson | 36 | **Yes** | CDE Adult Education Initiatives "Find a Program" map | [18](sources/18_Adult_Education.md) |
@@ -47,10 +47,10 @@ Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Dev
 | Method | Count | Meaning |
 |---|---|---|
 | Source coordinates | 506 | Supplied by the dataset itself (SAMHSA, IPEDS, VA, BOP) or HIFLD facility-footprint centroids (prisons and jails, each checked against a Census geocode) |
-| `census-rooftop` | 538 | U.S. Census Bureau geocoder, exact address match |
+| `census-rooftop` | 620 | U.S. Census Bureau geocoder, exact address match |
 | `census-nonexact` | 1 | Census geocoder, best of several candidates |
-| `osm-nominatim` | 29 | OpenStreetMap, matched the house number (used only when Census failed) |
-| approximate | 14 | `osm-street-approx` (on the right street, no house number) and town or ZIP centers for places with no physical location |
+| `osm-nominatim` | 33 | OpenStreetMap, matched the house number (used only when Census failed) |
+| approximate | 15 | `osm-street-approx` (on the right street, no house number) and town or ZIP centers for places with no physical location |
 | `manual` | 2 | Hand-set and explained in the write-up |
 
 **Quality rules for OpenStreetMap results** (added after a spot-check found errors): city lookups must return a town, not the county of the same name; a match whose ZIP *and* city both disagree with the source is rejected; matches without a house number are labeled approximate.

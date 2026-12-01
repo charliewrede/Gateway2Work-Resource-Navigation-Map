@@ -8,6 +8,12 @@
 
 Other sources checked: data.colorado.gov had nothing usable; the Colorado Community College System site (cccs.edu) returned 403.
 
+**How to check a school yourself.** The API link above is a raw data feed (JSON), not a webpage. These pages all worked when tested on 2026-12-01:
+- **College Scorecard** (U.S. Dept. of Education), https://collegescorecard.ed.gov/: search the school by name and compare the address.
+- **IPEDS "Use the Data"**, https://nces.ed.gov/ipeds/use-the-data: look up an institution, filtered to Colorado.
+- **Urban Institute Data Explorer**, https://educationdata.urban.org/data-explorer: choose Colleges, then IPEDS Directory, 2024, Colorado. It downloads as a spreadsheet, the same data as `Data/raw/ipeds_dir_CO_2024.json`.
+- NCES College Navigator (https://nces.ed.gov/collegenavigator/) was timing out on 2026-12-01.
+
 ## 2. Selection rules
 | Included | How selected | Count |
 |---|---|---|

@@ -26,6 +26,11 @@ PROVENANCE SUMMARY (full write-up: Data/sources/14_Recovery_Residences.md)
     Bridge House Ready to Work (Boulder, Aurora) : WAGEES partner page
               https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/
 
+  Part C - Sober transitional housing listed in 2-1-1 Colorado (RecoveryWorks, Providence
+    Network), copied by project staff 2026-12-01 (Data/raw/211_housing_homeless_search*.txt),
+    parsed by two11.py / build_15_homelessness.py (TO_LAYER_14). Program facilities with a
+    published address, not private homes.
+
   Oxford House city summaries (2026-11-13 version) were removed 2026-12-01:
   Oxford House is not on the ORH-C certified list. Raw file kept:
   Data/raw/oxford_house_CO_by_city.json.
@@ -259,6 +264,14 @@ for name, a, city, z in [("Bridge House Ready to Work - Boulder", "4747 Table Me
     if p: probs.append(p); continue
     f["properties"]["housing_type"] = "Reentry transitional housing with employment (Ready to Work)"
     feats.append(f)
+
+# ---------------- Part C: sober transitional housing from 2-1-1 ----------------
+import two11
+from build_15_homelessness import TO_LAYER_14, build as build_211
+sites_211, _ = two11.sites(two11.listings())
+f211, p211 = build_211([g for g in sites_211 if g["agency"] in TO_LAYER_14], CAT,
+                       extra=dict(housing_type="Sober transitional housing (2-1-1 Colorado listing)"))
+feats += f211; probs += p211
 
 write_layer(OUT, feats, probs)
 

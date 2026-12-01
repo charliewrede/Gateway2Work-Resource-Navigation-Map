@@ -1,17 +1,16 @@
 """
 Layer 1  - Recovery-Friendly Employers (RFE)
 Layer 13 - Recovery Community Organizations (RCOs)
-Layer 15 - Homelessness and Housing Service Providers
+(Layer 15 moved to build_15_homelessness.py on 2026-12-01)
 
 PROVENANCE SUMMARY (write-ups: Data/sources/01_Recovery_Friendly_Employers.md,
-                    13_Recovery_Community_Organizations.md, 15_Homelessness.md)
+                    13_Recovery_Community_Organizations.md)
   L1  : Colorado Recovery Friendly Workplace Initiative (created by state law
         SB24-048, administered by CU Anschutz CHWE) - participating companies,
         published Google Sheet that feeds corecoveryfriendlyworkplace.org/participating-colorado-companies/
         Raw: Data/raw/rfwi_participating_companies.csv
   L13 : organizations named consistently by Faces & Voices of Recovery (ARCO map),
         CAPRSS accreditation list and CARS directory; addresses from own sites.
-  L15 : regional anchor shelter/housing providers; addresses from own sites.
 """
 import csv, os, re
 from common import fetch, geocoded_feature, write_layer, RAW
@@ -126,23 +125,3 @@ for name, a, city, z, web, svc, src in RCO:
     if p: probs.append(p); continue
     feats.append(f)
 write_layer("Recovery_Community_Organizations.geojson", feats, probs)
-
-# ---------------------------------------------------------------- Layer 15
-H = [
- ("Denver Rescue Mission (headquarters)", "6100 Smith Road", "Denver", "80216", "https://denverrescuemission.org/", "Emergency shelter, recovery & workforce programs", "provider website"),
- ("Colorado Coalition for the Homeless", "2111 Champa Street", "Denver", "80205", "https://www.coloradocoalition.org/", "Supportive housing, health care, housing navigation", "provider website"),
- ("Catholic Charities of Denver (shelter services, HQ)", "6240 Smith Road", "Denver", "80216", "https://ccdenver.org/", "Samaritan House and other shelters", "provider website"),
- ("Springs Rescue Mission", "5 W Las Vegas Street", "Colorado Springs", "80903", "https://springsrescuemission.org/", "Emergency shelter, recovery, workforce development", "provider website"),
- ("Boulder Shelter for the Homeless", "4869 Broadway", "Boulder", "80304", "https://www.bouldershelter.org/", "Shelter and housing-focused case management", "provider website"),
- ("Fort Collins Rescue Mission", "316 Jefferson Street", "Fort Collins", "80524", "https://denverrescuemission.org/", "Emergency shelter (Denver Rescue Mission affiliate)", "provider website"),
- ("Homeward Alliance (Murphy Center)", "242 Conifer Street", "Fort Collins", "80524", "https://www.homewardalliance.org/", "Day center, housing navigation, reentry (WAGEES)", "WAGEES partner page"),
- ("Pueblo Rescue Mission", "728 W 4th Street", "Pueblo", "81003", None, "Emergency shelter", "third-party directory (shelterlist.com) - confirm"),
-]
-feats, probs = [], []
-for name, a, city, z, web, svc, asrc in H:
-    f, p = geocoded_feature(dict(name=name, address=a, city=city, zip=z, website=web, services=svc),
-                            "Homelessness and Housing Service Providers", f"Address source: {asrc}", web or "https://www.shelterlist.com/state/colorado")
-    if p: probs.append(p); continue
-    if "confirm" in asrc: f["properties"]["status_note"] = "Address from third-party directory only; confirm."
-    feats.append(f)
-write_layer("Homelessness_and_Housing_Services.geojson", feats, probs)
