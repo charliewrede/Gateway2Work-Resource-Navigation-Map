@@ -1,5 +1,7 @@
 # Layers 19 and 21 — not built yet (and why)
 
+> **Update 2026-12-01: Layer 19 is now built** from the official CDHS county list. See [19_Human_Services.md](19_Human_Services.md). The Layer 19 section below records why it wasn't built on 2026-11-13. **Layer 21 is still not built.**
+
 Both layers were researched on 2026-11-13. **No GeoJSON was created**, because no verifiable source could be downloaded, and padding the layers with unverified records would undermine the rest of the map.
 
 ## Layer 19 — Human Services Departments (64 county departments)

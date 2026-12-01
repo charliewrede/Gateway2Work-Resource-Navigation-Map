@@ -57,6 +57,8 @@ def from_geocode(g):
     g = (g or "")
     if "ZIP" in g and "APPROX" in g.upper():
         return "Approximate - center of ZIP code (PO Box, no physical location)"
+    if "street address did not geocode" in g:
+        return "Approximate - town center (the street address could not be matched; the office is in this town)"
     if "no physical location" in g:
         return "Approximate - town center (no physical location)"
     if "individual homes intentionally not mapped" in g:

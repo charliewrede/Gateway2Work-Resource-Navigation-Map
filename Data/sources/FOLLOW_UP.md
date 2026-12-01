@@ -4,7 +4,7 @@ These steps would complete or strengthen the layers. Most only need a person wit
 
 | Priority | Layer | Task | Source |
 |---|---|---|---|
-| High | 19 Human Services | Save the CDHS county directory page as HTML to `Data/raw/cdhs_contact_your_county.html`, then have a parser written for it | https://cdhs.colorado.gov/contact-your-county-human-services-department |
+| Low | 19 Human Services | Confirm the 3 town-center offices (Alamosa 8900-C Independence Way, El Jebel, Southern Ute Ignacio) and add department websites (not in the copied text) | cdhs.colorado.gov/contact-your-county-human-services-department |
 | High | 14 Recovery Residences | 81 of 100 certified operators have no mappable office. Call or email them for an office address (not a house). Decide on the 3 held addresses (Lighthouse, Stride Sober Living, The Bridge House). From July 1, 2027 switch to BHA's recovery residence license list (SB26-113) | `Data/Recovery_Residence_Operators.csv`; corecoveryhousing.org/certified-recovery-residences |
 | Low | 11 Parole | Done 2026-11-30: all 18 listed parole offices at their CDOC addresses. Remaining: West Denver parole office (named on the CDOC page, no address); Canon City 110 vs 121 Main St | CDOC parole offices page; 1-800-426-9143 |
 | Low | 2 Workforce Centers | Done 2026-11-24: rebuilt from the official CDLE list. Remaining: confirm Adams County at Aurora (3155 N Chambers Rd), which news reports said was closing; re-copy the CDLE page when it changes | https://cdle.colorado.gov/jobs-training/workforce-centers |

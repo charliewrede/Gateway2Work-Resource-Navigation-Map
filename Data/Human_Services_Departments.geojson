@@ -1,0 +1,2230 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Adams County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "11860 Pecos St.",
+    "city": "Westminster",
+    "zip": "80234",
+    "phone": "720-523-2000",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Adams",
+    "hours": "Monday-Friday, 7:30 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.00603,
+     39.911436
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Alamosa County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "8900-C Independence Way",
+    "city": "Alamosa",
+    "zip": "81101",
+    "phone": "719-589-2581",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "APPROXIMATE - town center (street address did not geocode)",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Alamosa",
+    "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Alamosa",
+    "location_accuracy": "Approximate - town center (the street address could not be matched; the office is in this town)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.867835,
+     37.468201
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Arapahoe County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "14980 E. Alameda Drive",
+    "city": "Aurora",
+    "zip": "80012",
+    "phone": "303-636-1130",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Arapahoe",
+    "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.814986,
+     39.709407
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Archuleta County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "551 Hot Springs Blvd.",
+    "city": "Pagosa Springs",
+    "zip": "81147",
+    "phone": "970-264-2182",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Archuleta",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Archuleta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.009802,
+     37.259342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Baca County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "772 Colorado St., Suite No. 1",
+    "city": "Springfield",
+    "zip": "81073",
+    "phone": "719-523-4131",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Baca",
+    "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Baca"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.617796,
+     37.406407
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bent County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "138 6th St.",
+    "city": "Las Animas",
+    "zip": "81054",
+    "phone": "719-456-2620",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Bent",
+    "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Bent"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.217843,
+     38.066385
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Boulder County Department of Human Services - Boulder office",
+    "category": "Human Services Departments",
+    "address": "3460 North Broadway",
+    "city": "Boulder",
+    "zip": "80304",
+    "phone": "303-441-1000",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Boulder",
+    "hours": "Monday, Wednesday & Friday, 8 a.m.-4:30 PM",
+    "office_type": "County human services",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.282003,
+     40.037424
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Boulder County Department of Human Services - Lafayette office",
+    "category": "Human Services Departments",
+    "address": "1755 S. Public Road",
+    "city": "Lafayette",
+    "zip": "80026",
+    "phone": "303-441-1000",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Boulder",
+    "hours": "Tuesday & Thursday, 8 a.m.-1 p.m., 2 p.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.090579,
+     39.98287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Boulder County Department of Human Services - Longmont office",
+    "category": "Human Services Departments",
+    "address": "515 Coffman St.",
+    "city": "Longmont",
+    "zip": "80501",
+    "phone": "303-441-1000",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Boulder",
+    "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.103902,
+     40.167653
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Broomfield County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "100 Spader Way",
+    "city": "Broomfield",
+    "zip": "80020",
+    "phone": "720-887-2200",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "osm-nominatim",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Broomfield",
+    "hours": "Monday-Friday, 8:30 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Broomfield"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.066526,
+     39.9164
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chaffee County Department of Human Services - Buena Vista office",
+    "category": "Human Services Departments",
+    "address": "114 Linderman Ave.",
+    "city": "Buena Vista",
+    "zip": "81211",
+    "phone": "719-395-0344",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "osm-street-approx",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Chaffee",
+    "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Chaffee",
+    "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.132222,
+     38.840505
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chaffee County Department of Human Services - Salida office",
+    "category": "Human Services Departments",
+    "address": "448 East First St., Suite 166",
+    "city": "Salida",
+    "zip": "81201",
+    "phone": "719-530-2500",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Chaffee",
+    "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Chaffee"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.988001,
+     38.534071
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cheyenne County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "560 West 6th St.",
+    "city": "Cheyenne Wells",
+    "zip": "80810",
+    "phone": "719-767-5629",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Cheyenne",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Cheyenne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.355062,
+     38.82497
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Clear Creek County Department of Human Services - Georgetown office",
+    "category": "Human Services Departments",
+    "address": "405 Argentine St.",
+    "city": "Georgetown",
+    "zip": "80444",
+    "phone": "303-679-2366",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Clear Creek",
+    "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Clear Creek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.698352,
+     39.705249
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Clear Creek County Department of Human Services - Idaho Springs office",
+    "category": "Human Services Departments",
+    "address": "1969 Miner St., second floor",
+    "city": "Idaho Springs",
+    "zip": "80425",
+    "phone": "303-679-2366",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Clear Creek",
+    "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Clear Creek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.511806,
+     39.742098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Conejos County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "12989 County Road G.6",
+    "city": "Conejos",
+    "zip": "81129",
+    "phone": "719-376-5455",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Conejos",
+    "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Conejos"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.019607,
+     37.108394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Costilla County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "233 Main St., Suite A",
+    "city": "San Luis",
+    "zip": "81152",
+    "phone": "719-672-4131",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Costilla",
+    "hours": "Monday-Thursday, 7 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Costilla"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.427429,
+     37.197256
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crowley County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "631 Main St., Suite 100",
+    "city": "Ordway",
+    "zip": "81063",
+    "phone": "719-267-3546",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Crowley",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Crowley"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.756605,
+     38.22204
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Custer County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "205 South 6th St.",
+    "city": "Westcliffe",
+    "zip": "81252",
+    "phone": "719-783-2371",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Custer",
+    "hours": "Monday-Thursday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Custer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.463709,
+     38.134029
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Delta County Human Services",
+    "category": "Human Services Departments",
+    "address": "320 W. 5th St.",
+    "city": "Delta",
+    "zip": "81416",
+    "phone": "970-874-2030",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Delta",
+    "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Delta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.074324,
+     38.740267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Denver Human Services - 1200 Federal Blvd.",
+    "category": "Human Services Departments",
+    "address": "1200 Federal Blvd.",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "720-944-4347",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Denver",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.025088,
+     39.734813
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Denver Human Services - 2929 W. 10th Ave.",
+    "category": "Human Services Departments",
+    "address": "2929 W. 10th Ave.",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "720-944-4347",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Denver",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.023932,
+     39.733045
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Denver Human Services - 3815 Steele St.",
+    "category": "Human Services Departments",
+    "address": "3815 Steele St.",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "720-944-4347",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Denver",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.949967,
+     39.769505
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Denver Human Services - 4685 Peoria St.",
+    "category": "Human Services Departments",
+    "address": "4685 Peoria St.",
+    "city": "Denver",
+    "zip": "80239",
+    "phone": "720-944-4347",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Denver",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.847086,
+     39.781947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dolores County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "8560 Road 7.2",
+    "city": "Dove Creek",
+    "zip": "81324",
+    "phone": "970-677-2250",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Dolores",
+    "hours": "Monday-Thursday, 8 a.m.-4:30 p.m.; Friday, 8 a.m.-1:30 p.m.",
+    "office_type": "County human services",
+    "county": "Dolores"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.913021,
+     37.769948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Douglas County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "11045 E Lansing Circle, First Floor",
+    "city": "Englewood",
+    "zip": "80112",
+    "phone": "303-688-4825",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Douglas",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.86037,
+     39.549873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Eagle County Department of Human Services - Avon office",
+    "category": "Human Services Departments",
+    "address": "100 W. Beaver Creek Blvd.",
+    "city": "Avon",
+    "zip": "81620",
+    "phone": "970-328-8840",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Eagle",
+    "hours": "Monday-Wednesday & Friday, 8:30-11:30 a.m., 12:30-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Eagle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.523901,
+     39.635814
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Eagle County Department of Human Services - Eagle office",
+    "category": "Human Services Departments",
+    "address": "551 Broadway",
+    "city": "Eagle",
+    "zip": "81631",
+    "phone": "970-328-8840",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "osm-nominatim",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Eagle",
+    "hours": "Monday-Wednesday & Friday, 8:30-11:30 a.m., 12:30-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Eagle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.828297,
+     39.651613
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Eagle County Department of Human Services - El Jebel office",
+    "category": "Human Services Departments",
+    "address": "0020 Eagle County Dr. Suite E",
+    "city": "El Jebel",
+    "zip": "81623",
+    "phone": "970-328-8840",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "APPROXIMATE - town center (street address did not geocode)",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Eagle",
+    "hours": "Monday-Wednesday & Friday, 8:30-11:30 a.m., 12:30-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Eagle",
+    "location_accuracy": "Approximate - town center (the street address could not be matched; the office is in this town)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.089984,
+     39.395541
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "El Paso County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "1675 W. Garden of the Gods Road",
+    "city": "Colorado Springs",
+    "zip": "80907",
+    "phone": "719-636-0000",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "El Paso",
+    "hours": "Monday-Friday, 7:30 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.860922,
+     38.89643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Elbert County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "75 Ute Ave.",
+    "city": "Kiowa",
+    "zip": "80117",
+    "phone": "303-621-3149",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Elbert",
+    "hours": "Monday-Thursday, 7:30 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Elbert"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.463501,
+     39.354051
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Fremont County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "172 Justice Center Road",
+    "city": "Cañon City",
+    "zip": "81212",
+    "phone": "719-275-2318",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Fremont",
+    "hours": "Monday-Friday, 7:30 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Fremont"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.18317,
+     38.444847
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Garfield County Department of Human Services - Glenwood Springs office",
+    "category": "Human Services Departments",
+    "address": "108 8th St., Suite 200",
+    "city": "Glenwood Springs",
+    "zip": "81601",
+    "phone": "970-945-9191",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Garfield",
+    "hours": "Monday-Friday, 9 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Garfield"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.326422,
+     39.546667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Garfield County Department of Human Services - Rifle office",
+    "category": "Human Services Departments",
+    "address": "195 West 14th St.",
+    "city": "Rifle",
+    "zip": "81650",
+    "phone": "970-625-5282",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Garfield",
+    "hours": "Monday-Friday, 9 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Garfield"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.783572,
+     39.54216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gilpin County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "15193 Highway 119",
+    "city": "Black Hawk",
+    "zip": "80422",
+    "phone": "303-582-5444",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "osm-street-approx",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Gilpin",
+    "hours": "Monday-Thursday, 7:30 a.m-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Gilpin",
+    "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.493463,
+     39.802031
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Grand County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "129 E. Byers Ave.",
+    "city": "Hot Sulphur Springs",
+    "zip": "80451",
+    "phone": "970-725-3331",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Grand",
+    "hours": "Monday-Friday, 8:30 a.m.-12:30 p.m., 1:30-5 p.m.",
+    "office_type": "County human services",
+    "status_note": "Jackson and Grand counties share a human services department.",
+    "county": "Grand"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.101495,
+     40.072904
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gunnison County Department of Health and Human Services - Gunnison office",
+    "category": "Human Services Departments",
+    "address": "220 N. Spruce St.",
+    "city": "Gunnison",
+    "zip": "81230",
+    "phone": "970-641-3244",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Gunnison",
+    "hours": "Monday-Friday, 9 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "status_note": "Gunnison and Hinsdale counties share a human services department.",
+    "county": "Gunnison"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.930714,
+     38.545785
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hinsdale County office (Gunnison County Department of Health and Human Services)",
+    "category": "Human Services Departments",
+    "address": "304 W. Third St.",
+    "city": "Lake City",
+    "zip": "81235",
+    "phone": "970-944-0321",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Hinsdale",
+    "hours": "Monday-Friday, 9 a.m.-4 p.m.",
+    "building": "Hinsdale County Public Health & Community Services",
+    "office_type": "County human services",
+    "status_note": "Gunnison and Hinsdale counties share a human services department.",
+    "county": "Hinsdale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.318094,
+     38.02937
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Huerfano County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "121 W. 6th St.",
+    "city": "Walsenburg",
+    "zip": "81089",
+    "phone": "719-738-2810",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Huerfano",
+    "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Huerfano"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.781981,
+     37.623253
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jackson County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "350 McKinley St.",
+    "city": "Walden",
+    "zip": "80480",
+    "phone": "970-723-4750",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Jackson",
+    "hours": "Monday-Thursday: 8:30 a.m.-5 p.m. (Closed for lunch 12:30-1:30 p.m.) Fridays: Walk-ins 8:30 a.m.-12:30 p.m. By appointment only 1:30-5 p.m.",
+    "office_type": "County human services",
+    "status_note": "Jackson and Grand counties share a human services department.",
+    "county": "Jackson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.280897,
+     40.732338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "900 Jefferson County Parkway",
+    "city": "Golden",
+    "zip": "80401",
+    "phone": "303-271-1388",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Jefferson",
+    "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.208689,
+     39.7309
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kiowa County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "1307 Maine St.",
+    "city": "Eads",
+    "zip": "81036",
+    "phone": "719-438-5541",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Kiowa",
+    "hours": "Monday-Thursday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Kiowa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.781611,
+     38.479458
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kit Carson County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "252 South 14th St.",
+    "city": "Burlington",
+    "zip": "80807",
+    "phone": "719-346-7158",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Kit Carson",
+    "hours": "Monday-Thursday, 7:30 a.m.-4 p.m.; Friday, 7:30 a.m.-1 p.m.",
+    "office_type": "County human services",
+    "county": "Kit Carson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.267971,
+     39.302892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "La Plata County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "10 Burnett Court, First Floor",
+    "city": "Durango",
+    "zip": "81301",
+    "phone": "970-382-6150",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "La Plata",
+    "hours": "Monday - Friday, 8 a.m.-4:30 p.m.",
+    "building": "Tech Center Plaza",
+    "office_type": "County human services",
+    "county": "La Plata"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.892036,
+     37.272764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lake County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "735 Highway 24",
+    "city": "Leadville",
+    "zip": "80461",
+    "phone": "719-486-2088",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Lake",
+    "hours": "Monday-Friday, 8:30 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Lake"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.300138,
+     39.240607
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Larimer County Department of Human Services - Estes Park office",
+    "category": "Human Services Departments",
+    "address": "1605 Brodie Ave.",
+    "city": "Estes Park",
+    "zip": "80517",
+    "phone": "970-498-6300",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Larimer",
+    "hours": "Tuesday & Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.497453,
+     40.367682
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Larimer County Department of Human Services - Fort Collins office",
+    "category": "Human Services Departments",
+    "address": "1501 Blue Spruce Drive",
+    "city": "Fort Collins",
+    "zip": "80524",
+    "phone": "970-498-6300",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Larimer",
+    "hours": "Monday-Wednesday, Friday, 8:30 a.m.-4:30 p.m.; Thursday, 10 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.071827,
+     40.607003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Larimer County Department of Human Services - Loveland office",
+    "category": "Human Services Departments",
+    "address": "200 Peridot Ave.",
+    "city": "Loveland",
+    "zip": "80537",
+    "phone": "970-498-6300",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Larimer",
+    "hours": "Monday-Wednesday, Friday, 8:30 a.m.-4:30 p.m.; Thursday, 1 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.047294,
+     40.393721
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Las Animas County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "219 S. Chestnut St.",
+    "city": "Trinidad",
+    "zip": "81082",
+    "phone": "719-846-2276",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Las Animas",
+    "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Las Animas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.502751,
+     37.168584
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lincoln County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "103 3rd Ave.",
+    "city": "Hugo",
+    "zip": "80821",
+    "phone": "719-743-2404",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Lincoln",
+    "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Lincoln"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.472498,
+     39.132559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Logan County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "508 South 10th Ave., Suite 2",
+    "city": "Sterling",
+    "zip": "80751",
+    "phone": "970-522-2194",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Logan",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Logan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.227014,
+     40.621049
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mesa County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "510 29-1/2 Road",
+    "city": "Grand Junction",
+    "zip": "81504",
+    "phone": "970-241-8480",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Mesa",
+    "hours": "Monday-Thursday, 7:30 am-4:30 p.m.; Friday 7:30-11:30 a.m.",
+    "office_type": "County human services",
+    "county": "Mesa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.505809,
+     39.078818
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mineral and Rio Grande Counties Department of Social Services (shared)",
+    "category": "Human Services Departments",
+    "address": "1015 6th St.",
+    "city": "Del Norte",
+    "zip": "81132",
+    "phone": "719-657-3381",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Mineral, Rio Grande",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "status_note": "Mineral and Rio Grande counties share a human services department.",
+    "county": "Rio Grande"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.34906,
+     37.677276
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Moffat County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "1198 W. Victory Way, Suite 204",
+    "city": "Craig",
+    "zip": "81625",
+    "phone": "970-824-8282",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Moffat",
+    "hours": "Monday-Friday, 9 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Moffat"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.561595,
+     40.514123
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Montezuma County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "109 W. Main, Room 170",
+    "city": "Cortez",
+    "zip": "81321",
+    "phone": "970-565-3769",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Montezuma",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Montezuma"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.586688,
+     37.348542
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Montrose County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "1845 South Townsend",
+    "city": "Montrose",
+    "zip": "81401",
+    "phone": "970-252-5000",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Montrose",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Montrose"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.866227,
+     38.46636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Morgan County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "800 E. Beaver Ave.",
+    "city": "Fort Morgan",
+    "zip": "80701",
+    "phone": "970-542-3530",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Morgan",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Morgan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.790532,
+     40.251198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Otero County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "13 W. Third St.",
+    "city": "La Junta",
+    "zip": "81050",
+    "phone": "719-383-3100",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Otero",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Otero"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.543946,
+     37.985998
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ouray County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "177 Sherman St., Unit 104",
+    "city": "Ridgway",
+    "zip": "81432",
+    "phone": "970-626-2299",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Ouray",
+    "hours": "Monday-Thursday, 8:30 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Ouray"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.751056,
+     38.151477
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Park County Department of Human Services - Bailey office",
+    "category": "Human Services Departments",
+    "address": "59865 Highway 285, Second Floor",
+    "city": "Bailey",
+    "zip": "80421",
+    "phone": "303-816-5939",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Park",
+    "hours": "Monday-Thursday, 7 a.m.-12 p.m., 1-6 p.m.",
+    "office_type": "County human services",
+    "county": "Park"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.492778,
+     39.408909
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Park County Department of Human Services - Fairplay office",
+    "category": "Human Services Departments",
+    "address": "825 Clark St.",
+    "city": "Fairplay",
+    "zip": "80440",
+    "phone": "719-836-4139",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Park",
+    "hours": "Monday-Thursday, 7 a.m.-12 p.m., 1-6 p.m.",
+    "office_type": "County human services",
+    "county": "Park"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.995217,
+     39.224953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Phillips County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "127 E. Denver St., Suite A",
+    "city": "Holyoke",
+    "zip": "80734",
+    "phone": "970-854-2280",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Phillips",
+    "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Phillips"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.301473,
+     40.585636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pitkin County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "0405 Castle Creek Road, Suite 207",
+    "city": "Aspen",
+    "zip": "81611",
+    "phone": "970-920-5235",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Pitkin",
+    "hours": "Monday-Thursday, 9 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Pitkin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.838254,
+     39.190904
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Prowers County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "1001 South Main St.",
+    "city": "Lamar",
+    "zip": "81052",
+    "phone": "719-336-7486",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Prowers",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Prowers"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.618425,
+     38.079817
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pueblo County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "320 West 10th St.",
+    "city": "Pueblo",
+    "zip": "81003",
+    "phone": "719-583-6160",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Pueblo",
+    "hours": "Monday-Friday, 7:30 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Pueblo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.610549,
+     38.276108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rio Blanco County Department of Human Services - Meeker office",
+    "category": "Human Services Departments",
+    "address": "200 Main St. No. 200",
+    "city": "Meeker",
+    "zip": "81641",
+    "phone": "970-878-9640",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Rio Blanco",
+    "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Rio Blanco"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.908346,
+     40.038221
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rio Blanco County Department of Human Services - Rangely office",
+    "category": "Human Services Departments",
+    "address": "101 E. Main St.",
+    "city": "Rangely",
+    "zip": "81648",
+    "phone": "970-878-9640",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Rio Blanco",
+    "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
+    "office_type": "County human services",
+    "county": "Rio Blanco"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.803864,
+     40.087463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Routt County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "135 6th St.",
+    "city": "Steamboat Springs",
+    "zip": "80487",
+    "phone": "970-870-5533",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Routt",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Routt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.83192,
+     40.485501
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Saguache County Department of Social Services - Saguache office",
+    "category": "Human Services Departments",
+    "address": "605 Christy Ave.",
+    "city": "Saguache",
+    "zip": "81149",
+    "phone": "719-655-2537",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "osm-nominatim",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Saguache",
+    "hours": "Monday - Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Saguache"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.139694,
+     38.08571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "San Juan County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "1557 Greene St.",
+    "city": "Silverton",
+    "zip": "81433",
+    "phone": "970-387-5631",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "San Juan",
+    "hours": "Monday-Friday, 8 a.m.-12 p.m., 1-4 p.m.",
+    "office_type": "County human services",
+    "county": "San Juan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.661821,
+     37.814545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "San Miguel County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "333 West Colorado Ave., Third Floor",
+    "city": "Telluride",
+    "zip": "81435",
+    "phone": "970-728-4411",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "San Miguel",
+    "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "San Miguel"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.812375,
+     37.937626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sedgwick County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "118 W. 3rd St.",
+    "city": "Julesburg",
+    "zip": "80737",
+    "phone": "970-474-3397",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Sedgwick",
+    "hours": "Monday-Friday, 8 a.m.-4 p.m.",
+    "office_type": "County human services",
+    "county": "Sedgwick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.264228,
+     40.988096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Southern Ute Indian Tribe Social Services",
+    "category": "Human Services Departments",
+    "address": "116 Capote Drive",
+    "city": "Ignacio",
+    "zip": "81137",
+    "phone": "(970) 563-0100",
+    "services": "Tribal social services (serves tribal members; ask about eligibility)",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "APPROXIMATE - town center (street address did not geocode)",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Southern Ute Indian Tribe",
+    "building": "Mouache-Capote Building",
+    "office_type": "Tribal social services",
+    "county": "La Plata",
+    "location_accuracy": "Approximate - town center (the street address could not be matched; the office is in this town)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.633113,
+     37.115004
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Summit County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "360 Peak One Drive, Suite 230",
+    "city": "Frisco",
+    "zip": "80443",
+    "phone": "970-668-9160",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "osm-nominatim",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Summit",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Summit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.076024,
+     39.570224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Teller County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "800 Research Drive, Suite 100",
+    "city": "Woodland Park",
+    "zip": "80863",
+    "phone": "719-687-3335",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Teller",
+    "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Teller"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.063736,
+     39.013592
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ute Mountain Ute Tribe Social Services",
+    "category": "Human Services Departments",
+    "address": "309 Sunset Blvd.",
+    "city": "Towaoc",
+    "zip": "81334",
+    "phone": "970-564-5307",
+    "services": "Tribal social services (serves tribal members; ask about eligibility)",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "osm-street-approx",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Ute Mountain Ute Tribe",
+    "hours": "8 a.m.–4:30 p.m.",
+    "office_type": "Tribal social services",
+    "county": "Montezuma",
+    "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.731438,
+     37.200932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Washington County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "126 W. 5th",
+    "city": "Akron",
+    "zip": "80720",
+    "phone": "970-345-2238",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Washington",
+    "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Washington"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.213097,
+     40.163128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Weld County Department of Human Services",
+    "category": "Human Services Departments",
+    "address": "315 N. 11th Ave.",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-352-1551",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Weld",
+    "hours": "Monday-Friday, 8 a.m.-5 p.m.",
+    "office_type": "County human services",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.696696,
+     40.436315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Yuma County Department of Social Services",
+    "category": "Human Services Departments",
+    "address": "340 S. Birch St.",
+    "city": "Wray",
+    "zip": "80758",
+    "phone": "970-332-4877",
+    "services": "County human services: food assistance (SNAP), Health First Colorado (Medicaid) enrollment, cash assistance (Colorado Works/TANF), child care assistance (CCCAP), Old Age Pension and adult financial aid, child support, and child and adult protective services. Apply in person, by phone, or online at Colorado PEAK (co.gov/peak).",
+    "source": "Colorado Department of Human Services, Contact your county human services department",
+    "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
+    "geocode": "census-rooftop",
+    "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
+    "retrieved": "2026-12-01",
+    "counties_served": "Yuma",
+    "hours": "Monday-Friday, 8:30 AM-4:30 p.m.",
+    "office_type": "County human services",
+    "county": "Yuma"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.219302,
+     40.078535
+    ]
+   }
+  }
+ ]
+}

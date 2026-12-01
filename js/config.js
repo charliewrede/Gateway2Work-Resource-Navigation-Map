@@ -420,6 +420,7 @@ export const LAYERS = [
 
     // ---- Community supports -------------------------------------------------
     { file: "Recovery_Community_Organizations.geojson",       label: "Recovery Community Organizations (L13)",        group: "Community Supports", color: "#D81B60", shape: "star", visible: false },
+    { file: "Human_Services_Departments.geojson",             label: "County Human Services (L19)",                   group: "Community Supports", color: "#1565C0", shape: "square", visible: false },
     { file: "Homelessness_and_Housing_Services.geojson",      label: "Homelessness & Housing Services (L15)",         group: "Community Supports", color: "#6D4C41", shape: "hexagon", visible: false },
     { file: "Community_and_Faith_Based_Organizations.geojson", label: "Community & Faith-Based Organizations (L20)",   group: "Community Supports", color: "#7B1FA2", shape: "circle", visible: false },
     { file: "Legal_Aid_and_Record_Sealing.geojson",           label: "Legal Aid & Record Sealing (L22)",              group: "Community Supports", color: "#00838F", shape: "book", visible: false },

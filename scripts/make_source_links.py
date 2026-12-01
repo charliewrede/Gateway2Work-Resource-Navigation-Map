@@ -29,7 +29,7 @@ LAYERS = [
     (16, "Community Colleges and Technical Schools", "Community_Colleges_and_Technical_Schools", "16_Community_Colleges_and_Technical_Schools.md"),
     (17, "Apprenticeship Programs (removed 2026-12-01, to be rebuilt)", None, "17_Apprenticeship.md"),
     (18, "Adult Education and GED Programs", "Adult_Education_and_GED_Programs", "18_Adult_Education.md"),
-    (19, "Human Services (county)", None, "19_and_21_NOT_YET_BUILT.md"),
+    (19, "Human Services Departments", "Human_Services_Departments", "19_Human_Services.md"),
     (20, "Community and Faith-Based Organizations", "Community_and_Faith_Based_Organizations", "20_Community_and_Faith_Based.md"),
     (21, "Staffing Agencies / Second-Chance Employers", None, "19_and_21_NOT_YET_BUILT.md"),
     (22, "Legal Aid and Record Sealing", "Legal_Aid_and_Record_Sealing", "22_Legal_Aid.md"),

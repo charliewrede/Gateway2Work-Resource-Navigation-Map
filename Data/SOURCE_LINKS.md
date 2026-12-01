@@ -3,7 +3,7 @@
 Every source and link behind the map points, in framework order (layers 1-25).
 Generated from the GeoJSON by `scripts/make_source_links.py`; do not edit by hand.
 For how each source was found, checked and corrected, open the layer's write-up.
-**Totals:** 1168 points, 150 distinct source/link pairs across 23 built layers.
+**Totals:** 1247 points, 151 distinct source/link pairs across 23 built layers.
 
 
 ## 1. Recovery-Friendly Employers
@@ -269,10 +269,14 @@ Write-up: [sources/18_Adult_Education.md](sources/18_Adult_Education.md)
 | 3 | CDE 2024-28 AEFLA grantee list; address from CDE adult ed program directory (2015) | [https://www.cde.state.co.us/sites/default/files/docs/cdeadult/CO%20Adult%20Ed%20Programs_9%2025%2015%20(2).pdf](https://www.cde.state.co.us/sites/default/files/docs/cdeadult/CO%20Adult%20Ed%20Programs_9%2025%2015%20(2).pdf) | 1 | Community Educational Outreach |
 | 4 | CDE 2025-29 AELA grantee list; address from larimer.gov/ewd | [https://www.larimer.gov/ewd](https://www.larimer.gov/ewd) | 1 | Larimer County Economic & Workforce Development (adult education) |
 
-## 19. Human Services (county)
-Write-up: [sources/19_and_21_NOT_YET_BUILT.md](sources/19_and_21_NOT_YET_BUILT.md)
+## 19. Human Services Departments
+Write-up: [sources/19_Human_Services.md](sources/19_Human_Services.md)
 
-**Not built yet** - see the write-up for why and what is needed.
+`Human_Services_Departments.geojson` - 79 points, 1 source(s)
+
+| # | Source | Link | Points | Used for |
+|---|---|---|---|---|
+| 1 | Colorado Department of Human Services, Contact your county human services department | [https://cdhs.colorado.gov/contact-your-county-human-services-department](https://cdhs.colorado.gov/contact-your-county-human-services-department) | 79 | (all points in this group) |
 
 ## 20. Community and Faith-Based Organizations
 Write-up: [sources/20_Community_and_Faith_Based.md](sources/20_Community_and_Faith_Based.md)
