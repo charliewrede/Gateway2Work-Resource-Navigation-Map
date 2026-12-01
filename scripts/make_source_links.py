@@ -27,7 +27,7 @@ LAYERS = [
     (14, "Recovery Residences and Transitional Housing", "Recovery_Residences", "14_Recovery_Residences.md"),
     (15, "Homelessness and Housing Services", "Homelessness_and_Housing_Services", "15_Homelessness.md"),
     (16, "Community Colleges and Technical Schools", "Community_Colleges_and_Technical_Schools", "16_Community_Colleges_and_Technical_Schools.md"),
-    (17, "Apprenticeship Programs", "Apprenticeship_Programs", "17_Apprenticeship.md"),
+    (17, "Apprenticeship Programs (removed 2026-12-01, to be rebuilt)", None, "17_Apprenticeship.md"),
     (18, "Adult Education and GED Programs", "Adult_Education_and_GED_Programs", "18_Adult_Education.md"),
     (19, "Human Services (county)", None, "19_and_21_NOT_YET_BUILT.md"),
     (20, "Community and Faith-Based Organizations", "Community_and_Faith_Based_Organizations", "20_Community_and_Faith_Based.md"),
@@ -56,6 +56,7 @@ for num, title, layer, writeup in LAYERS:
     out.append("")
     if layer is None:
         out += ["**Retired** - its sites are now in Layer 14 (see the write-up)." if "retired" in title
+                else "**Removed** - to be rebuilt from a registered apprenticeship source (see the write-up)." if "removed" in title
                 else "**Not built yet** - see the write-up for why and what is needed.", ""]
         continue
     feats = json.load(open(os.path.join(DATA, layer + ".geojson"), encoding="utf-8"))["features"]

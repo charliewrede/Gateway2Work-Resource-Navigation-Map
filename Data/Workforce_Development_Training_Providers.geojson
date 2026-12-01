@@ -526,6 +526,7 @@
     "main_fields": "Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing, Interpersonal and Social Skills",
     "entity_type": "Private Non-Profit",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "Health Careers Pre-Apprentice Academy (HCPA)",
     "county": "Denver"
    },
    "geometry": {
@@ -606,6 +607,7 @@
     "main_fields": "Hospitality Administration/Management, Teacher Education and Professional Development, Specific Levels and Methods, Culinary Arts and Related Services",
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "(apprenticeship named in description)",
     "county": "Garfield"
    },
    "geometry": {
@@ -1784,6 +1786,7 @@
     "main_fields": "Vehicle Maintenance and Repair Technologies/Technicians, Liberal Arts and Sciences, General Studies and Humanities, Precision Metal Working",
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "(apprenticeship named in description)",
     "county": "El Paso"
    },
    "geometry": {
@@ -1864,6 +1867,7 @@
     "main_fields": "Allied Health Diagnostic, Intervention, and Treatment Professions, Environmental Control Technologies/Technicians, Drafting/Design Engineering Technologies/Technicians",
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "(apprenticeship named in description)",
     "county": "Jefferson",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
@@ -2187,6 +2191,7 @@
     "main_fields": "Construction Trades, General",
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "Pre-Apprenticeship for skilled trades 1; Pre-Apprenticeship for skilled trades 2; Pre-Apprenticeship for skilled trades 3; Pre-Apprenticeship for skilled trades 4",
     "county": "Denver"
    },
    "geometry": {
@@ -2240,6 +2245,7 @@
     "main_fields": "Business Administration, Management and Operations, Vehicle Maintenance and Repair Technologies/Technicians, Cosmetology and Related Personal Grooming Services",
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "(apprenticeship named in description)",
     "county": "Alamosa"
    },
    "geometry": {
@@ -2294,6 +2300,7 @@
     "main_fields": "Computer Systems Analysis",
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "Cybersecurity Analyst Registered Apprenticeship Program",
     "county": "El Paso"
    },
    "geometry": {
@@ -2506,6 +2513,7 @@
     "main_fields": "Business Administration, Management and Operations, Precision Metal Working, Allied Health Diagnostic, Intervention, and Treatment Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "(apprenticeship named in description)",
     "county": "Mesa"
    },
    "geometry": {
@@ -2532,6 +2540,7 @@
     "main_fields": "Plumbing and Related Water Supply Services",
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "(apprenticeship named in description)",
     "county": "Mesa"
    },
    "geometry": {

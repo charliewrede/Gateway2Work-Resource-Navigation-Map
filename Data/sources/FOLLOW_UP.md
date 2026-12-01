@@ -9,7 +9,7 @@ These steps would complete or strengthen the layers. Most only need a person wit
 | Low | 11 Parole | Done 2026-11-30: all 18 listed parole offices at their CDOC addresses. Remaining: West Denver parole office (named on the CDOC page, no address); Canon City 110 vs 121 Main St | CDOC parole offices page; 1-800-426-9143 |
 | Low | 2 Workforce Centers | Done 2026-11-24: rebuilt from the official CDLE list. Remaining: confirm Adams County at Aurora (3155 N Chambers Rd), which news reports said was closing; re-copy the CDLE page when it changes | https://cdle.colorado.gov/jobs-training/workforce-centers |
 | High | 15 Homelessness | Call to confirm whether Pueblo Rescue Mission still operates at 728 W 4th St (2-1-1 lists SafeSide Recovery there). Optionally copy more 2-1-1 categories (Permanent Supportive Housing, Runaway/Youth Shelters, Housing Authorities) and add websites | search.211colorado.org |
-| Medium | 17 Apprenticeship | Export Colorado sponsors from apprenticeship.gov Partner Finder, or request them from CDLE's State Apprenticeship Agency | apprenticeship.gov/partner-finder |
+| Medium | 17 Apprenticeship (removed 2026-12-01) | Rebuild from a registered apprenticeship list: copy CDLE State Apprenticeship Agency's list, or Colorado results from apprenticeship.gov Partner Finder | apprenticeship.gov/partner-finder |
 | Medium | 24 Veterans | Add the 64 County Veterans Service Officers | vets.colorado.gov/services/county-veterans-service-offices |
 | Medium | 16 Colleges | Add branch campuses (IPEDS lists main campuses only) | each college's locations page |
 | Medium | 13 RCOs | Get BHA's licensed Recovery Support Services Organization list; add The Phoenix locations | BHA LADDERS; thephoenix.org |

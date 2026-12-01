@@ -1,6 +1,10 @@
-# Layer 17 — Apprenticeship and Pre-Apprenticeship Programs
+# Layer 17 — Apprenticeship and Pre-Apprenticeship Programs (REMOVED 2026-12-01, to be rebuilt)
 
-**Output:** `Data/Apprenticeship_Programs.geojson` (9 providers) · **Build script:** `scripts/build_03_17_etpl.py` · **Built:** 2026-11-13
+> **Removed on 2026-12-01 (project decision).** All 9 points were copies of providers already on Layer 3 (same ETPL file), and 5 of them were colleges that only mention apprenticeship in a program description (also on Layer 16). The file `Apprenticeship_Programs.geojson` no longer exists. The 9 providers stay on **Layer 3**, which shows "Offers Apprenticeship: Yes" and their apprenticeship program names.
+>
+> **To rebuild:** use a registered apprenticeship source. Either copy Colorado's registered apprenticeship / recognized pre-apprenticeship list from **CDLE's State Apprenticeship Agency** (cdle.colorado.gov), or copy Colorado results from **apprenticeship.gov Partner Finder** (https://www.apprenticeship.gov/partner-finder). Map each sponsor at its office, with trades and contact. The write-up below records the removed version.
+
+**Former output:** `Data/Apprenticeship_Programs.geojson` (9 providers) · **Former build script:** `scripts/build_03_17_etpl.py` (now `build_03_etpl.py`, Layer 3 only) · **Built:** 2026-11-13
 
 ## 1. Is there a statewide dataset?
 | Searched | Result |

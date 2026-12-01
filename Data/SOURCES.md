@@ -5,7 +5,7 @@
 
 Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Development Ecosystem: Proposed statewide GIS categories* (Gateway2Work). Built 2026-11-13.
 
-**Totals:** 22 layers built, **1,177 mapped locations**. 2 layers are documented but not yet built (L19, L21). L12 was retired on 2026-11-30 and its 3 sites moved into L14.
+**Totals:** 21 layers built, **1,168 mapped locations**. 2 layers are documented but not yet built (L19, L21). L12 was retired on 2026-11-30 and its 3 sites moved into L14. L17 was removed on 2026-12-01, to be rebuilt.
 
 > **The framework's own caveat applies:** *"This is a proposed classification framework, not a verified statewide inventory. Organization participation, service areas, and current program status should be confirmed before GIS publication."* Every record carries its source so it can be checked.
 
@@ -33,7 +33,7 @@ Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Dev
 | 14 | Recovery Residences & Transitional Housing | Recovery_Residences.geojson | 24 (19 certified operators' offices + 5 transitional housing sites) | **Yes** (official ORH-C certified operator list, copied by project staff 2026-12-01) | ORH-C Certified Recovery Residence List (100 operators); offices from each operator's website, **no individual homes mapped**; full list in `Recovery_Residence_Operators.csv`; BOP RRC feed; WAGEES (Bridge House); 2-1-1 Colorado (RecoveryWorks, Providence Network) | [14](sources/14_Recovery_Residences.md) |
 | 15 | Homelessness & Housing Services | Homelessness_and_Housing_Services.geojson | 93 | Directory (2-1-1 Colorado search results, copied by project staff 2026-12-01) | 2-1-1 Colorado (263 listings; DV, confidential and non-housing listings excluded); 4 regional anchors from provider websites | [15](sources/15_Homelessness.md) |
 | 16 | Community Colleges & Technical Schools | Community_Colleges_and_Technical_Schools.geojson | 52 | **Yes** | NCES IPEDS 2024 directory | [16](sources/16_Community_Colleges_and_Technical_Schools.md) |
-| 17 | Apprenticeship Programs | Apprenticeship_Programs.geojson | 9 | Partial | ETPL apprenticeship programs (WIOA-eligible subset) | [17](sources/17_Apprenticeship.md) |
+| 17 | Apprenticeship Programs | *removed 2026-12-01, to be rebuilt* | — | — | Was a copy of Layer 3's 9 apprenticeship providers (still on L3). Rebuild from CDLE State Apprenticeship Agency or apprenticeship.gov | [17](sources/17_Apprenticeship.md) |
 | 18 | Adult Education & GED | Adult_Education_and_GED_Programs.geojson | 36 | **Yes** | CDE Adult Education Initiatives "Find a Program" map | [18](sources/18_Adult_Education.md) |
 | 19 | Human Services Departments | *not built* | — | Blocked | CDHS county directory, manual step needed | [19/21](sources/19_and_21_NOT_YET_BUILT.md) |
 | 20 | Community & Faith-Based Orgs | Community_and_Faith_Based_Organizations.geojson | 13 | No | Role-based selection from verified L10/L15 records | [20](sources/20_Community_and_Faith_Based.md) |

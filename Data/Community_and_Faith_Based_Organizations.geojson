@@ -242,7 +242,7 @@
     "retrieved": "2026-12-01",
     "status_note": "Address from third-party directory only; confirm.",
     "county": "Pueblo",
-    "location_accuracy": "Address unconfirmed - from a third-party shelter directory; 2-1-1 Colorado (2026-12-01) lists SafeSide Recovery's shelter at this address",
+    "location_accuracy": "Address unconfirmed - from a third-party shelter directory",
     "org_type": "Faith-based",
     "also_in_layer": "Homelessness and Housing Services"
    },

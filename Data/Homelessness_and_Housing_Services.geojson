@@ -20,7 +20,8 @@
     "programs": "Day Shelter / Emergency Overnight Shelter for Adults",
     "eligibility": "Adults aged 18 and older",
     "area_served": "City of Aurora; Adams, Arapahoe, Douglas counties",
-    "hours": "24 hours/7 days a week"
+    "hours": "24 hours/7 days a week",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -51,7 +52,8 @@
     "eligibility": "Individuals aged 18 and older experiencing homelessness",
     "area_served": "Boulder County",
     "hours": "Monday - Friday, 9 a.m. - 2 p.m. (Day Shelter); M...",
-    "corrections_note": "Same address as 'Boulder Shelter for the Homeless' in the 2026-11-13 version of this layer"
+    "corrections_note": "Same address as 'Boulder Shelter for the Homeless' in the 2026-11-13 version of this layer",
+    "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
@@ -80,7 +82,8 @@
     "programs": "Coordinated Entry Assessment / Severe Weather Activation Program Enrollment / Family Shelter",
     "eligibility": "No restrictions applied",
     "area_served": "Adams, Broomfield, Weld Counties",
-    "hours": "Monday, Tuesday, Thursday, 9 a.m. - 12 p.m., 1 p...."
+    "hours": "Monday, Tuesday, Thursday, 9 a.m. - 12 p.m., 1 p....",
+    "county": "Adams"
    },
    "geometry": {
     "type": "Point",
@@ -109,7 +112,8 @@
     "programs": "Severe Weather Activation Program Enrollment",
     "eligibility": "Individuals and families experiencing homelessness in the service area",
     "area_served": "Adams, Broomfield counties",
-    "hours": "Thursday, 10 a.m. - 2 p.m. (Enrollment Hours)"
+    "hours": "Thursday, 10 a.m. - 2 p.m. (Enrollment Hours)",
+    "county": "Broomfield"
    },
    "geometry": {
     "type": "Point",
@@ -138,7 +142,8 @@
     "programs": "Severe Weather Activation Program Enrollment",
     "eligibility": "Individuals and families experiencing homelessness in the service area",
     "area_served": "Adams, Broomfield counties",
-    "hours": "Thursday, 10 a.m. - 2 p.m. (Enrollment Hours)"
+    "hours": "Thursday, 10 a.m. - 2 p.m. (Enrollment Hours)",
+    "county": "Broomfield"
    },
    "geometry": {
     "type": "Point",
@@ -167,7 +172,8 @@
     "programs": "Winter Shelter for Homeless Individuals",
     "eligibility": "Individuals aged 18 and older who are experiencing homelessness",
     "area_served": "Montezuma County",
-    "hours": "Monday - Thursday, 10 a.m. - 5 p.m. (Administrati..."
+    "hours": "Monday - Thursday, 10 a.m. - 5 p.m. (Administrati...",
+    "county": "Montezuma"
    },
    "geometry": {
     "type": "Point",
@@ -196,7 +202,8 @@
     "programs": "Supportive Housing",
     "eligibility": "Youth aged 18-24 years who are emancipating from foster care or are at immediate risk of homelessness",
     "area_served": "Delta...",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m.",
+    "county": "Montrose"
    },
    "geometry": {
     "type": "Point",
@@ -225,7 +232,8 @@
     "programs": "Emergency Overnight Shelter for Single Women and Families with Children / Extended Stay Shelter",
     "eligibility": "Individuals who identify as women and families with children aged 21 and younger",
     "area_served": "Larimer County",
-    "hours": "Monday - Friday, 8 a.m. - 12 p.m., 1 p.m. - 4:30 ..."
+    "hours": "Monday - Friday, 8 a.m. - 12 p.m., 1 p.m. - 4:30 ...",
+    "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
@@ -253,7 +261,8 @@
     "agency": "Catholic Charities Weld County",
     "programs": "Transitional Shelter for Single Adults and Families / Emergency Utility Assistance / Emergency Rent Assistance / Overflow Shelter for Single Women and Families",
     "eligibility": "Single adults and families must: Maintain an alcohol- and drug-free environment; Participate in case management and follow...",
-    "hours": "Monday - Friday, 8:30 a.m. - 1 p.m., 1:30 p.m. - ..."
+    "hours": "Monday - Friday, 8:30 a.m. - 1 p.m., 1:30 p.m. - ...",
+    "county": "Weld"
    },
    "geometry": {
     "type": "Point",
@@ -282,7 +291,8 @@
     "programs": "Homeless Support Services / Severe Cold Weather Hotel Assistance",
     "eligibility": "No restrictions applied",
     "area_served": "El Paso County",
-    "hours": "Monday - Friday, 9 a.m. - 3 p.m."
+    "hours": "Monday - Friday, 9 a.m. - 3 p.m.",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -310,7 +320,8 @@
     "agency": "Catholic Charities of Central Colorado",
     "programs": "Transitional Housing Program",
     "eligibility": "Applicants must: Have completed a VI-SPDAT assessment within last 90 days; Be aged 18 and older; Have custody of at least on...",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m.",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -340,7 +351,8 @@
     "programs": "Shelter for Single Women",
     "eligibility": "Single women aged 18 and older",
     "area_served": "Adams, Arapahoe, Broomfield, Boulder, Denver, Douglas, Jefferson counties",
-    "hours": "Monday - Thursday, 8 a.m. - 5 p.m.; Friday, 8:30 ..."
+    "hours": "Monday - Thursday, 8 a.m. - 5 p.m.; Friday, 8:30 ...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -370,7 +382,8 @@
     "programs": "Emergency Overnight Shelters for Single Women / Short Term Shelter for Families",
     "eligibility": "Individuals aged 18 years and older who identify as women",
     "area_served": "Adams, Arapahoe, Boulder, Broomfield, Denver, Dou...",
-    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m. (Administrati..."
+    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m. (Administrati...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -400,7 +413,8 @@
     "programs": "Shelter for Single Women",
     "eligibility": "Single women aged 18 and older",
     "area_served": "Adams, Arapahoe, Boulder, Broomfield, Denver, Douglas, Jefferson counties",
-    "hours": "24 hours/7 days a week"
+    "hours": "24 hours/7 days a week",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -429,7 +443,8 @@
     "programs": "Mobile Community Services for Single Adults",
     "eligibility": "No restrictions applied",
     "area_served": "Statewide",
-    "hours": "Hours Vary"
+    "hours": "Hours Vary",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -458,7 +473,8 @@
     "programs": "Emergency Cold Weather Shelter",
     "eligibility": "No restrictions applied",
     "area_served": "City of Durango",
-    "hours": "January 9th, 2026, Friday, 6 p.m. - 7 a.m."
+    "hours": "January 9th, 2026, Friday, 6 p.m. - 7 a.m.",
+    "county": "La Plata"
    },
    "geometry": {
     "type": "Point",
@@ -486,7 +502,8 @@
     "agency": "City of Greeley",
     "programs": "Homeless Outreach Program",
     "eligibility": "Participants aged 18 and older experiencing literal homelessness defined as: Sleeping in a place not meant for human hab...",
-    "hours": "Wednesday, 12 p.m. - 2 p.m."
+    "hours": "Wednesday, 12 p.m. - 2 p.m.",
+    "county": "Weld"
    },
    "geometry": {
     "type": "Point",
@@ -515,7 +532,8 @@
     "programs": "Homeless Outreach",
     "eligibility": "Individuals at risk or experiencing homelessness",
     "area_served": "City of Thornton",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m.",
+    "county": "Adams"
    },
    "geometry": {
     "type": "Point",
@@ -544,7 +562,8 @@
     "programs": "Homeless Navigation Program",
     "eligibility": "Must be experiencing homelessness within the Cities of Edgewater or Wheat Ridge",
     "area_served": "Cities of Edgewater, Wheat ...",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m. (Administrative ..."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m. (Administrative ...",
+    "county": "Jefferson"
    },
    "geometry": {
     "type": "Point",
@@ -567,7 +586,8 @@
     "source": "Address source: provider website",
     "source_url": "https://www.coloradocoalition.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01"
+    "retrieved": "2026-12-01",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -595,7 +615,8 @@
     "agency": "Crossroads Ministry of Estes Park",
     "programs": "Essential Needs Assistance",
     "eligibility": "Residents of the following towns with an income at or below 50% of the area median income (AMI) level: Allenspark; Drake; Es...",
-    "hours": "Monday - Thursday, 10 a.m. - 4 p.m.; Friday, 10 a..."
+    "hours": "Monday - Thursday, 10 a.m. - 4 p.m.; Friday, 10 a...",
+    "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
@@ -618,7 +639,8 @@
     "source": "Address source: provider website",
     "source_url": "https://denverrescuemission.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01"
+    "retrieved": "2026-12-01",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -648,7 +670,8 @@
     "programs": "Drop-In Day Shelter",
     "eligibility": "No restrictions applied",
     "area_served": "Statewide",
-    "hours": "Monday - Sunday, 6 a.m. - 7 p.m. (Intake Hours); ..."
+    "hours": "Monday - Sunday, 6 a.m. - 7 p.m. (Intake Hours); ...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -678,7 +701,8 @@
     "programs": "Emergency Shelter for Single Men",
     "eligibility": "Individuals who identify as men aged 18 and older",
     "area_served": "Statewide",
-    "hours": "Monday - Sunday, 6 p.m. - 5:30 a.m. (Overnight Sh..."
+    "hours": "Monday - Sunday, 6 p.m. - 5:30 a.m. (Overnight Sh...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -707,7 +731,8 @@
     "agency": "Denver Rescue Mission",
     "programs": "Transitional Housing",
     "eligibility": "Individuals and families must: Be low income; Have verifiable income of $770 for individuals and $900 for families is requ...",
-    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m. (Administrati..."
+    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m. (Administrati...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -736,7 +761,8 @@
     "agency": "Don't Look Back Center",
     "programs": "Transitional Housing for Women with Children",
     "eligibility": "Must be: Aged 18 and olderA pregnant woman, orA woman with a child aged 1 or younger; Registered sex offenders are not eli...",
-    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m."
+    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m.",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
@@ -765,7 +791,8 @@
     "programs": "Engagement and Resource Support for Unhoused Individuals",
     "eligibility": "No restrictions applied",
     "area_served": "Douglas County",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m.",
+    "county": "Douglas"
    },
    "geometry": {
     "type": "Point",
@@ -794,7 +821,8 @@
     "programs": "Short-Term Housing for Families / Emergency Financial Assistance",
     "eligibility": "Must be single or two-parent families with child(ren) aged 0-17 who are residents of Boulder County",
     "area_served": "Boulder...",
-    "hours": "Monday, Wednesday, Friday, 12 p.m. - 4:30 p.m.; T..."
+    "hours": "Monday, Wednesday, Friday, 12 p.m. - 4:30 p.m.; T...",
+    "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
@@ -822,7 +850,8 @@
     "agency": "Family HomeStead",
     "programs": "Transitional Housing for Families",
     "eligibility": "Families who: Are experiencing homelessness; Have children aged 0 - 17Have full custody of children; Have at least 1 adult i...",
-    "hours": "Monday - Friday, 8 a.m. - 4:30 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 4:30 p.m.",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -850,7 +879,8 @@
     "agency": "Family Housing Network",
     "programs": "Temporary Overnight Shelter",
     "eligibility": "Eligible adults must: Have at least one child aged 18 and younger or still in high school; Act in a parental role, and be ...",
-    "hours": "Monday - Friday, 9 a.m. - 5 p.m.; Saturday, 9 a.m..."
+    "hours": "Monday - Friday, 9 a.m. - 5 p.m.; Saturday, 9 a.m...",
+    "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
@@ -878,7 +908,8 @@
     "agency": "Family Life Services",
     "programs": "Transitional Housing",
     "eligibility": "Single mothers aged 18 and older who: Have children 17 and under; Are working or willing to work; Are experiencing homelessn...",
-    "hours": "Monday - Friday, 9:30 a.m. - 1:30 p.m."
+    "hours": "Monday - Friday, 9:30 a.m. - 1:30 p.m.",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -907,7 +938,8 @@
     "programs": "Shelter for Families with Children",
     "eligibility": "Pregnant individuals and households with youth aged 17 and younger in the service area",
     "area_served": "City of Aurora; Arap...",
-    "hours": "24 hours/7 days a week"
+    "hours": "24 hours/7 days a week",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
@@ -935,7 +967,8 @@
     "agency": "Family Tree",
     "programs": "Shelter for Families with Children",
     "eligibility": "Must be: Families with children aged 17 and younger in custody, including pregnant individuals; If a single parent shares ...",
-    "hours": "24 hours/7 days a week (Shelter Facility Hours)"
+    "hours": "24 hours/7 days a week (Shelter Facility Hours)",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
@@ -958,7 +991,8 @@
     "source": "Address source: provider website",
     "source_url": "https://denverrescuemission.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01"
+    "retrieved": "2026-12-01",
+    "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
@@ -986,7 +1020,8 @@
     "agency": "Gathering Place",
     "programs": "Essential Services",
     "eligibility": "Women, children, and gender diverse individuals, including their children aged 17 and younger. All minors must be accom...",
-    "hours": "Monday, Wednesday - Friday, 8 a.m. - 4 p.m.; Tues..."
+    "hours": "Monday, Wednesday - Friday, 8 a.m. - 4 p.m.; Tues...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -1015,7 +1050,8 @@
     "programs": "Drop-In Center for Individuals Experiencing Homelessness",
     "eligibility": "Individuals aged 16 years and older who are experiencing homelessness",
     "area_served": "Arapahoe County; City of Englewood",
-    "hours": "Tuesday, Thursday, 10 a.m. - 3 p.m."
+    "hours": "Tuesday, Thursday, 10 a.m. - 3 p.m.",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
@@ -1044,7 +1080,8 @@
     "programs": "Day Center for the Homeless",
     "eligibility": "Individuals aged 18 and older",
     "area_served": "Mesa County",
-    "hours": "Monday - Friday, 7 a.m. - 11 p.m."
+    "hours": "Monday - Friday, 7 a.m. - 11 p.m.",
+    "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
@@ -1073,7 +1110,8 @@
     "programs": "Transitional Supportive Housing / Permanent Supportive Housing",
     "eligibility": "Individuals aged 21 and older experiencing homelessness in the service area",
     "area_served": "Mesa County",
-    "hours": "Monday - Friday, 9 a.m. - 11:30 a.m."
+    "hours": "Monday - Friday, 9 a.m. - 11:30 a.m.",
+    "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
@@ -1101,7 +1139,8 @@
     "agency": "Greeley Family House",
     "programs": "Emergency Shelter for Families",
     "eligibility": "Families with children must have at least one adult aged 18 or older who: Has verifiable legal working status; Can provide...",
-    "hours": "Monday - Friday, 8 a.m. - 4 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m.",
+    "county": "Weld"
    },
    "geometry": {
     "type": "Point",
@@ -1129,7 +1168,8 @@
     "agency": "HOPE Homeless Outreach",
     "programs": "Coordinated Entry Assessment",
     "eligibility": "Individuals aged 18 and older who are: Experiencing homelessness; On the verge of homelessness Fleeing domestic violence; Lo...",
-    "hours": "Monday - Thursday, 12 p.m. - 4 p.m."
+    "hours": "Monday - Thursday, 12 p.m. - 4 p.m.",
+    "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
@@ -1158,7 +1198,8 @@
     "programs": "Severe Cold Weather Shelter",
     "eligibility": "Individuals must be: Aged 18 and older; Experiencing homelessness; Living in Boulder County",
     "area_served": "Boulder County",
-    "hours": "Sunday - Wednesday, 5:30 p.m. - 7:30 a.m."
+    "hours": "Sunday - Wednesday, 5:30 p.m. - 7:30 a.m.",
+    "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
@@ -1187,7 +1228,8 @@
     "programs": "Transitional Housing",
     "eligibility": "Families experiencing homelessness in the service area",
     "area_served": "Delta, Gunnison, Mesa, Montrose, Ouray, San Miguel c...",
-    "hours": "Monday - Friday, 9 a.m. - 5 p.m. (Administrative ..."
+    "hours": "Monday - Friday, 9 a.m. - 5 p.m. (Administrative ...",
+    "county": "Montrose"
    },
    "geometry": {
     "type": "Point",
@@ -1216,7 +1258,8 @@
     "programs": "Day Shelter",
     "eligibility": "Individuals aged 18 and older",
     "area_served": "Adams, Arapahoe, Broomfield, Denver, Douglas, Jefferson counties",
-    "hours": "Monday - Friday, 7 a.m. - 9:30 a.m., 10:30 a.m. -..."
+    "hours": "Monday - Friday, 7 a.m. - 9:30 a.m., 10:30 a.m. -...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -1245,7 +1288,8 @@
     "programs": "Homeless Assessment Coordinated Entry",
     "eligibility": "Unhoused individuals that are truly unhoused, can't be living staying with family or friends",
     "area_served": "Pueblo County",
-    "hours": "Monday - Friday, 8 a.m. - 5 a.m."
+    "hours": "Monday - Friday, 8 a.m. - 5 a.m.",
+    "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
@@ -1275,7 +1319,8 @@
     "programs": "Coordinated Entry",
     "eligibility": "Individuals experiencing homelessness",
     "area_served": "Larimer County",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m.",
+    "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
@@ -1303,7 +1348,8 @@
     "agency": "Homeward Bound of the Grand Valley",
     "programs": "Family Shelter",
     "eligibility": "At-risk or vulnerable adults with a required community agency referral who must meet at least one of the following crit...",
-    "hours": "24 hours/7 days a week"
+    "hours": "24 hours/7 days a week",
+    "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
@@ -1333,7 +1379,8 @@
     "programs": "Housing Support",
     "eligibility": "Individuals aged 18 older and families impacted by: Chronic homelessness; Substance abuse; Mental illness",
     "area_served": "El Pas...",
-    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m."
+    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m.",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -1362,7 +1409,8 @@
     "programs": "Housing for Parenting Teen Mothers",
     "eligibility": "Pregnant or parenting mothers who had their first child before age 20 and apply before age 23.",
     "area_served": "Fremont Coun...",
-    "hours": "Monday - Friday, 8:00 a.m. - 8:00 p.m."
+    "hours": "Monday - Friday, 8:00 a.m. - 8:00 p.m.",
+    "county": "Fremont"
    },
    "geometry": {
     "type": "Point",
@@ -1390,7 +1438,8 @@
     "agency": "Hope House Colorado",
     "programs": "Residential Program for Teen Mothers",
     "eligibility": "Individuals must: Be aged 15-21Have had a their first child between the ages of 15-19Be a United States or legally docum...",
-    "hours": "Monday, Thursday, 9 a.m. - 5 p.m.; Tuesday, Wedne..."
+    "hours": "Monday, Thursday, 9 a.m. - 5 p.m.; Tuesday, Wedne...",
+    "county": "Jefferson"
    },
    "geometry": {
     "type": "Point",
@@ -1419,7 +1468,8 @@
     "programs": "Housing Counseling and Case Management",
     "eligibility": "No restrictions applied",
     "area_served": "La Plata, San Juan counties",
-    "hours": "Monday, 8:30 a.m. - 11:30 a.m.; Tuesday, Thursday..."
+    "hours": "Monday, 8:30 a.m. - 11:30 a.m.; Tuesday, Thursday...",
+    "county": "La Plata"
    },
    "geometry": {
     "type": "Point",
@@ -1447,7 +1497,8 @@
     "agency": "Inn Between of Longmont",
     "programs": "Transitional Housing Services",
     "eligibility": "Must be: Living or attending school within the St. Vrain Valley School District for at least 30 days; Receiving some form ...",
-    "hours": "Monday - Friday, 8 a.m. - 4 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m.",
+    "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
@@ -1476,7 +1527,8 @@
     "programs": "Affordable Housing / Transitional Housing for Single Men / Transitional Housing for Families",
     "eligibility": "Individuals aged 18 and older",
     "area_served": "El Paso",
-    "hours": "Monday - Thursday, 8 a.m. - 5 p.m."
+    "hours": "Monday - Thursday, 8 a.m. - 5 p.m.",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -1505,7 +1557,8 @@
     "agency": "Jefferson Center for Mental Health",
     "programs": "Coordinated Entry",
     "eligibility": "Individuals aged 18 and older who are experiencing homelessness and are highly vulnerable.Priority is given to: Seniors ...",
-    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m.",
+    "county": "Jefferson"
    },
    "geometry": {
     "type": "Point",
@@ -1534,7 +1587,8 @@
     "programs": "Drop-In Support Services",
     "eligibility": "No restrictions applied on Monday or Thursday. Exclusively serves women on Wednesday.",
     "area_served": "Adams, Arapahoe, Bro...",
-    "hours": "Monday - Thursday, 12 p.m. - 3 p.m."
+    "hours": "Monday - Thursday, 12 p.m. - 3 p.m.",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
@@ -1562,7 +1616,8 @@
     "agency": "Joseph Center",
     "programs": "Transitional Housing for Unhoused Women",
     "eligibility": "Clients must: Identify as a woman or transgender woman; Be aged 50 and older; Be experiencing homelessness; Be able to care fo...",
-    "hours": "Tuesday - Friday, 9 a.m. - 3 p.m."
+    "hours": "Tuesday - Friday, 9 a.m. - 3 p.m.",
+    "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
@@ -1587,7 +1642,8 @@
     "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
     "retrieved": "2026-12-01",
     "agency": "La Puente",
-    "programs": "Shelter"
+    "programs": "Shelter",
+    "county": "Alamosa"
    },
    "geometry": {
     "type": "Point",
@@ -1617,7 +1673,9 @@
     "programs": "Transitional Housing and Rapid Re-Housing / Emergency Shelter",
     "eligibility": "Low income individuals and families who were previously homeless",
     "area_served": "Canon City",
-    "hours": "Monday - Friday, 8 a.m. - 4 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m.",
+    "county": "Fremont",
+    "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
    "geometry": {
     "type": "Point",
@@ -1647,7 +1705,8 @@
     "programs": "Support Services",
     "eligibility": "No restrictions applied",
     "area_served": "Archuleta, Dolores, La Plata, Montezuma, San Juan counties",
-    "hours": "Monday - Friday, 8 a.m. - 4 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m.",
+    "county": "La Plata"
    },
    "geometry": {
     "type": "Point",
@@ -1676,7 +1735,8 @@
     "programs": "Transitional Housing",
     "eligibility": "Pregnant teenagers and women with children aged 5 and younger",
     "area_served": "El Paso County",
-    "hours": "24 hours/7 days a week"
+    "hours": "24 hours/7 days a week",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -1704,7 +1764,8 @@
     "agency": "Mercy Housing",
     "programs": "Affordable Housing / Senior Housing",
     "eligibility": "Individuals who are one of the following: Experiencing homelessness; Aged 62 and olderA low-income family; Living with disab...",
-    "hours": "Monday - Thursday, 8:30 a.m. - 5 p.m."
+    "hours": "Monday - Thursday, 8:30 a.m. - 5 p.m.",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -1732,7 +1793,8 @@
     "agency": "Mile High Behavioral Healthcare",
     "programs": "Extreme Weather Shelter for Families / Shelter for Families / Veteran Transitional Housing Program",
     "eligibility": "Families must have at least one individual aged 18 and older and at least one child aged 17 and younger. No individuals...",
-    "hours": "Monday - Friday, 5 p.m. - 7 a.m. (Shelter Hours)"
+    "hours": "Monday - Friday, 5 p.m. - 7 a.m. (Shelter Hours)",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
@@ -1760,7 +1822,8 @@
     "agency": "Mile High Ministries",
     "programs": "Transitional Housing",
     "eligibility": "Individuals must: Have children aged 18 years and younger; Pass a criminal report and drug test; Be sober for the past 90 da...",
-    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8:30 a.m. - 5 p.m.",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -1789,7 +1852,8 @@
     "programs": "Homeless & Runaway Youth Services",
     "eligibility": "Unaccompanied youth aged 12-18",
     "area_served": "Morgan County",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m.",
+    "county": "Morgan"
    },
    "geometry": {
     "type": "Point",
@@ -1818,7 +1882,8 @@
     "programs": "Coordinated Entry Assessment",
     "eligibility": "No restrictions applied",
     "area_served": "Adams, Arapahoe, Denver, Douglas, Jefferson counties",
-    "hours": "Tuesday, Wednesday, 10 a.m. - 2 p.m.; Thursday, 9..."
+    "hours": "Tuesday, Wednesday, 10 a.m. - 2 p.m.; Thursday, 9...",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
@@ -1847,7 +1912,8 @@
     "agency": "North Range Behavioral Health",
     "programs": "Supportive Housing",
     "eligibility": "Individuals with substance use disorders or mental health concerns looking for recovery through stable housing Area Ser...",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m.",
+    "county": "Weld"
    },
    "geometry": {
     "type": "Point",
@@ -1876,7 +1942,8 @@
     "programs": "Youth Support Services",
     "eligibility": "At-risk youth and young adults aged 12-24 years",
     "area_served": "Archuleta, La Plata, Montezuma counties",
-    "hours": "Monday - Thursday, 11 a.m. - 5 p.m."
+    "hours": "Monday - Thursday, 11 a.m. - 5 p.m.",
+    "county": "La Plata"
    },
    "geometry": {
     "type": "Point",
@@ -1905,7 +1972,8 @@
     "programs": "Transitional Housing",
     "eligibility": "Individuals aged 19 and older that are in a crisis situation",
     "area_served": "Statewide",
-    "hours": "Monday - Friday, 8:30 a.m. - 4 p.m."
+    "hours": "Monday - Friday, 8:30 a.m. - 4 p.m.",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -1933,7 +2001,8 @@
     "agency": "Partners In Housing",
     "programs": "Transitional Housing for Families",
     "eligibility": "Applicants must: Be aged 18 and older; Have have a minor child in custody; Be a legal resident (able to live and work in the...",
-    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m."
+    "hours": "Monday - Friday, 8:30 a.m. - 4:30 p.m.",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -1962,7 +2031,8 @@
     "programs": "Homeless Assessment Coordinated Entry / Supportive Services for Homeless Families / Homeless Youth Services",
     "eligibility": "Individuals who are truly unhoused (can't be living/staying with family or friends)",
     "area_served": "Pueblo County",
-    "hours": "Monday - Friday, 9 a.m. - 1 p.m."
+    "hours": "Monday - Friday, 9 a.m. - 1 p.m.",
+    "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
@@ -1991,7 +2061,8 @@
     "programs": "Homeless Assessment Coordinated Entry",
     "eligibility": "Call to see if eligible",
     "area_served": "Pueblo County",
-    "hours": "Monday, Tuesday, Thursday, Friday, 8:30 a.m. - 12..."
+    "hours": "Monday, Tuesday, Thursday, Friday, 8:30 a.m. - 12...",
+    "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
@@ -2020,7 +2091,8 @@
     "programs": "Homeless Assessment Coordinated Entry",
     "eligibility": "Unhoused individuals that are truly unhoused, can't be living staying with family or friends",
     "area_served": "Pueblo County",
-    "hours": "Monday - Saturday, 7 a.m. - 12 p.m.; 8:30 a.m. -..."
+    "hours": "Monday - Saturday, 7 a.m. - 12 p.m.; 8:30 a.m. -...",
+    "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
@@ -2043,7 +2115,9 @@
     "source_url": "https://www.shelterlist.com/state/colorado",
     "geocode": "census-rooftop",
     "retrieved": "2026-12-01",
-    "status_note": "Address from third-party directory only; confirm."
+    "status_note": "Address from third-party directory only; confirm.",
+    "county": "Pueblo",
+    "location_accuracy": "Address unconfirmed - from a third-party shelter directory; 2-1-1 Colorado (2026-12-01) lists SafeSide Recovery's shelter at this address"
    },
    "geometry": {
     "type": "Point",
@@ -2072,7 +2146,8 @@
     "programs": "Day Center / Cold Weather Shelter for Single Adults",
     "eligibility": "Individuals and families experiencing homelessness in the service area",
     "area_served": "Morgan County",
-    "hours": "Monday - Thursday, 9 a.m. - 4 p.m."
+    "hours": "Monday - Thursday, 9 a.m. - 4 p.m.",
+    "county": "Morgan"
    },
    "geometry": {
     "type": "Point",
@@ -2100,7 +2175,8 @@
     "agency": "Sacred Heart House of Denver",
     "programs": "Shelter for Single Women and Families",
     "eligibility": "Individuals must: Be in one of the following categories: Be women who are experiencing homelessness with children; Single w...",
-    "hours": "Monday - Friday, 8 a.m. - 12 p.m. (Office Hours);..."
+    "hours": "Monday - Friday, 8 a.m. - 12 p.m. (Office Hours);...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2129,7 +2205,8 @@
     "programs": "Emergency weather shelter",
     "area_served": "Pueblo County",
     "hours": "Hours Vary",
-    "corrections_note": "2-1-1 lists SafeSide Recovery at 728 and 710 W 4th St, Pueblo - the address the Pueblo Rescue Mission point uses"
+    "corrections_note": "2-1-1 lists SafeSide Recovery at 728 and 710 W 4th St, Pueblo - the address the Pueblo Rescue Mission point uses",
+    "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
@@ -2159,7 +2236,8 @@
     "eligibility": "Unhoused individuals that are truly unhoused, can't be living staying with family or friends",
     "area_served": "Pueblo County",
     "hours": "Hours Vary",
-    "corrections_note": "2-1-1 lists SafeSide Recovery at 728 and 710 W 4th St, Pueblo - the address the Pueblo Rescue Mission point uses"
+    "corrections_note": "2-1-1 lists SafeSide Recovery at 728 and 710 W 4th St, Pueblo - the address the Pueblo Rescue Mission point uses",
+    "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
@@ -2188,7 +2266,8 @@
     "programs": "Family Shelter",
     "eligibility": "Families experiencing homelessness",
     "area_served": "El Paso County",
-    "hours": "Monday - Sunday, 9 a.m. - 11 a.m., 1 p.m. - 3 p.m..."
+    "hours": "Monday - Sunday, 9 a.m. - 11 a.m., 1 p.m. - 3 p.m...",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -2217,7 +2296,8 @@
     "programs": "Emergency Shelter for Single Men",
     "eligibility": "Individuals must be aged 18 and older and self-identify as male",
     "area_served": "City of Denver",
-    "hours": "24 hours/7 days a week (Shelter Hours); Monday - ..."
+    "hours": "24 hours/7 days a week (Shelter Hours); Monday - ...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2246,7 +2326,8 @@
     "programs": "Extreme Cold Weather Warming Shelter",
     "eligibility": "No restrictions applied",
     "area_served": "El Paso County",
-    "hours": "Monday - Thursday, 10 a.m. - 2 p.m."
+    "hours": "Monday - Thursday, 10 a.m. - 2 p.m.",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -2275,7 +2356,8 @@
     "programs": "Daytime Shelter for Seniors",
     "eligibility": "Individuals aged 60 and older",
     "area_served": "Denver County",
-    "hours": "Monday - Friday, 7 a.m. - 2 p.m."
+    "hours": "Monday - Friday, 7 a.m. - 2 p.m.",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2304,7 +2386,8 @@
     "programs": "Drop-in Center for Youth",
     "eligibility": "Individuals aged 30 and younger who are experiencing homelessness",
     "area_served": "Adams, Arapahoe, Denver, Douglas, Jeffers...",
-    "hours": "Tuesday - Friday, 11 a.m. - 4 p.m.; Saturday, 9 a..."
+    "hours": "Tuesday - Friday, 11 a.m. - 4 p.m.; Saturday, 9 a...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2334,7 +2417,8 @@
     "programs": "Men's Shelter / Women's Shelter",
     "eligibility": "Men aged 18 and older who are experiencing homelessness",
     "area_served": "El Paso County",
-    "hours": "Monday - Sunday, 8 a.m. - 4 p.m."
+    "hours": "Monday - Sunday, 8 a.m. - 4 p.m.",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -2363,7 +2447,8 @@
     "programs": "Day Shelter for Single Adults",
     "eligibility": "Individuals must be aged 18 and older",
     "area_served": "Statewide",
-    "hours": "Monday, Tuesday, Thursday, Friday, 7 a.m. - 3 p.m..."
+    "hours": "Monday, Tuesday, Thursday, Friday, 7 a.m. - 3 p.m...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2392,7 +2477,8 @@
     "programs": "Emergency Overnight Shelter for Men",
     "eligibility": "Individuals who identify as men aged 18 years and older",
     "area_served": "Weld County",
-    "hours": "Monday - Friday, 10:30 a.m. - 6:30 p.m. (Day Shel..."
+    "hours": "Monday - Friday, 10:30 a.m. - 6:30 p.m. (Day Shel...",
+    "county": "Weld"
    },
    "geometry": {
     "type": "Point",
@@ -2421,7 +2507,8 @@
     "programs": "Transitional Shelter for Young Adults / Day Services for Young Adults / Permanent Supportive Housing for Young Adults",
     "eligibility": "Individuals aged 18 - 24",
     "area_served": "Adams, Arapahoe, Boulder, Broomfield, Denver, Douglas, Jefferson counties",
-    "hours": "24 hours/7 days a week"
+    "hours": "24 hours/7 days a week",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2450,7 +2537,8 @@
     "programs": "Veterans Resource Center",
     "eligibility": "Veterans at risk of or actively homeless",
     "area_served": "Statewide",
-    "hours": "Monday - Friday, 6:30 a.m. - 3 p.m."
+    "hours": "Monday - Friday, 6:30 a.m. - 3 p.m.",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2479,7 +2567,8 @@
     "programs": "Family Shelter",
     "eligibility": "Unhoused families and veterans in the service area",
     "area_served": "Adams, Arapahoe, Boulder, Broomfield, Clear Creek, Denve...",
-    "hours": "27 hours/7 days a week (Shelter Hours)"
+    "hours": "27 hours/7 days a week (Shelter Hours)",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2507,7 +2596,8 @@
     "agency": "Volunteers of America Colorado",
     "programs": "Temporary Housing for Women",
     "eligibility": "Individuals must: Aged 18 and older; Be chronically homeless women (homeless for one continuous year or four times in thre...",
-    "hours": "24 hours/7 days a week (Operating Hours)"
+    "hours": "24 hours/7 days a week (Operating Hours)",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2536,7 +2626,8 @@
     "programs": "Women Veterans Program / Severe Weather Shelter",
     "eligibility": "Veterans who identify as women with or without children",
     "area_served": "Statewide",
-    "hours": "Monday - Friday, 8 a.m. - 4 p.m. (Administrative ..."
+    "hours": "Monday - Friday, 8 a.m. - 4 p.m. (Administrative ...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2565,7 +2656,8 @@
     "programs": "Community Shelter for Men, Women, and Children",
     "eligibility": "Individuals aged 18 and older. Children aged 17 and under must be accompanied by a parent or guardian.",
     "area_served": "Arch...",
-    "hours": "Monday - Friday, 8 a.m. - 5 p.m. (Administrative ..."
+    "hours": "Monday - Friday, 8 a.m. - 5 p.m. (Administrative ...",
+    "county": "La Plata"
    },
    "geometry": {
     "type": "Point",
@@ -2594,7 +2686,8 @@
     "programs": "Supportive Living Facility for Families",
     "eligibility": "Low-income families in the service area. Additional eligibility requirements may apply.",
     "area_served": "Adams, Arapahoe, Bo...",
-    "hours": "Monday - Friday, 9 a.m. - 5 p.m. (Administrative ..."
+    "hours": "Monday - Friday, 9 a.m. - 5 p.m. (Administrative ...",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2622,7 +2715,8 @@
     "agency": "Warren Village",
     "programs": "Transitional Housing and Support Services for Single Parents",
     "eligibility": "Single parents/guardians must: Be aged 18 and older; Have custody of at least one child or multiple children aged 17 and y...",
-    "hours": "Monday - Friday, 9 a.m. - 7 p.m."
+    "hours": "Monday - Friday, 9 a.m. - 7 p.m.",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -2650,7 +2744,8 @@
     "agency": "Woodland Park Community Church",
     "programs": "Transitional Housing",
     "eligibility": "Applicants must: Be a resident of Teller County, defined as either: Employed in Teller County; Have children enrolled in Te...",
-    "hours": "Monday, Tuesday, Thursday, 9 a.m. - 12 p.m.; Wedn..."
+    "hours": "Monday, Tuesday, Thursday, 9 a.m. - 12 p.m.; Wedn...",
+    "county": "Teller"
    },
    "geometry": {
     "type": "Point",

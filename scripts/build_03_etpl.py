@@ -1,9 +1,11 @@
 """
 Layer 3  - Workforce Development / Training Providers (WIOA Eligible Training Providers)
-Layer 17 - Apprenticeship and Pre-Apprenticeship Programs
+(Layer 17, Apprenticeship, was removed 2026-12-01: it was a copy of the apprenticeship
+ providers in this file. Those providers keep "Offers Apprenticeship" and their
+ apprenticeship program names here. Layer 17 is to be rebuilt from a registered
+ apprenticeship source; see Data/sources/17_Apprenticeship.md.)
 
-PROVENANCE SUMMARY (write-ups: Data/sources/03_Workforce_Development_Providers.md,
-                    17_Apprenticeship.md)
+PROVENANCE SUMMARY (write-up: Data/sources/03_Workforce_Development_Providers.md)
   Source : U.S. Department of Labor, TrainingProviderResults.gov - national
            Eligible Training Provider (ETP) program file (ETA-9171 data,
            programs on state ETP lists as of June 30, 2024):
@@ -40,7 +42,7 @@ for r in rows:
         g["appr"] = True
 
 # merge rows that are the same provider at the same place but spelled slightly differently
-feats3, feats17, probs = [], [], []
+feats3, probs = [], []
 seen = {}
 for (prov, addr, city), g in groups.items():
     r = g["r"]
@@ -61,11 +63,10 @@ for (prov, addr, city), g in groups.items():
     seen[k2] = f
     feats3.append(f)
     if g["appr"]:
-        a = dict(f, properties=dict(f["properties"]))
-        a["properties"]["category"] = "Apprenticeship and Pre-Apprenticeship Programs"
-        a["properties"]["apprenticeship_program_names"] = "; ".join(
+        f["properties"]["apprenticeship_program_names"] = "; ".join(
             sorted({p for p in g["programs"] if "apprentic" in p.lower()})) or "(apprenticeship named in description)"
-        feats17.append(a)
 
+# The ETPL file was downloaded on 2026-11-13; keep that as the collection date on rebuilds.
+for f in feats3:
+    f["properties"]["retrieved"] = "2026-11-13"
 write_layer("Workforce_Development_Training_Providers.geojson", feats3, probs)
-write_layer("Apprenticeship_Programs.geojson", feats17)

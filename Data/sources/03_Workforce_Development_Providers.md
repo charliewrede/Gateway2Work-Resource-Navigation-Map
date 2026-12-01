@@ -1,6 +1,6 @@
 # Layer 3 — Competitors / Workforce Development Providers
 
-**Output:** `Data/Workforce_Development_Training_Providers.geojson` (96 provider locations) · **Build scripts:** `scripts/extract_etpl_colorado.py`, `scripts/build_03_17_etpl.py` · **Built:** 2026-11-13
+**Output:** `Data/Workforce_Development_Training_Providers.geojson` (96 provider locations) · **Build scripts:** `scripts/extract_etpl_colorado.py`, `scripts/build_03_etpl.py` · **Built:** 2026-11-13
 
 ## 1. Is there a statewide dataset?
 **Yes:** Colorado's **WIOA Eligible Training Provider List (ETPL)**. These are the training providers approved to receive WIOA Individual Training Account funds through workforce centers. The CWDC's ETPL platform is on a blocked colorado.gov host, but the U.S. Department of Labor publishes every state's ETPL in one national file:

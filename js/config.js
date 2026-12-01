@@ -398,7 +398,6 @@ export const LAYERS = [
     // ---- Employment destinations -------------------------------------------
     { file: "Recovery_Friendly_Employers.geojson",            label: "Recovery-Friendly Employers (L1)",              group: "Employment Destinations", color: "#2E7D32", shape: "star" },
     { file: "Social_Enterprises_and_Transitional_Employment.geojson", label: "Social Enterprises & Transitional Jobs (L25)", group: "Employment Destinations", color: "#00897B", shape: "hexagon", visible: false },
-    { file: "Apprenticeship_Programs.geojson",                label: "Apprenticeship Programs (L17)",                 group: "Employment Destinations", color: "#558B2F", shape: "cross", visible: false },
 
     // ---- Employment service providers --------------------------------------
     { file: "Workforce_Centers.geojson",                      label: "Workforce Centers (L2)",                        group: "Employment Service Providers", color: "#1565C0", shape: "square" },

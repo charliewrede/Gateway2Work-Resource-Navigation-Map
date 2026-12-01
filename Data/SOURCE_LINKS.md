@@ -3,7 +3,7 @@
 Every source and link behind the map points, in framework order (layers 1-25).
 Generated from the GeoJSON by `scripts/make_source_links.py`; do not edit by hand.
 For how each source was found, checked and corrected, open the layer's write-up.
-**Totals:** 1177 points, 151 distinct source/link pairs across 23 built layers.
+**Totals:** 1168 points, 150 distinct source/link pairs across 23 built layers.
 
 
 ## 1. Recovery-Friendly Employers
@@ -252,14 +252,10 @@ Write-up: [sources/16_Community_Colleges_and_Technical_Schools.md](sources/16_Co
 | 2 | Colorado Mesa University contact page; CMU Tech campus map (renamed from WCCC Aug 1, 2023) | [https://www.coloradomesa.edu/campus-info/contact.html](https://www.coloradomesa.edu/campus-info/contact.html) | 1 | CMU Tech (formerly Western Colorado Community College) - Bishop Campus |
 | 3 | U.S. Dept. of Education DAPIP accreditation database (via SkillPlum listing) | [https://skillplum.com/school/san-juan-basin-technical-college-mancos-co](https://skillplum.com/school/san-juan-basin-technical-college-mancos-co) | 1 | San Juan Basin Technical College |
 
-## 17. Apprenticeship Programs
+## 17. Apprenticeship Programs (removed 2026-12-01, to be rebuilt)
 Write-up: [sources/17_Apprenticeship.md](sources/17_Apprenticeship.md)
 
-`Apprenticeship_Programs.geojson` - 9 points, 1 source(s)
-
-| # | Source | Link | Points | Used for |
-|---|---|---|---|---|
-| 1 | U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30) | [https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx](https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx) | 9 | (all points in this group) |
+**Removed** - to be rebuilt from a registered apprenticeship source (see the write-up).
 
 ## 18. Adult Education and GED Programs
 Write-up: [sources/18_Adult_Education.md](sources/18_Adult_Education.md)
