@@ -4,6 +4,37 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Advantage Treatment Centers",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "12220 Hwy 61",
+    "city": "Sterling",
+    "zip": "80751",
+    "phone": "970-571-1706",
+    "website": "https://atreatmentcenters.com/",
+    "services": "Treatment provider (IRT, outpatient groups, DUI classes, monitored sobriety); transitional living",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://atreatmentcenters.com/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Alamosa, Lamar, Sterling",
+    "email": "josh.mayhugh@atreatmentcenters.com",
+    "office_note": "Sterling location (corporate mailing address is P.O. Box 328, Sterling); also Alamosa, Lamar and other sites",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Logan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.159064,
+     40.614382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Bridge House Ready to Work - Aurora",
     "category": "Recovery Residences and Transitional Housing",
     "address": "3176 S Peoria Court",
@@ -56,594 +87,465 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Oxford Houses - Arvada (4 houses, 36 beds)",
+    "name": "Centennial Mental Health Center",
     "category": "Recovery Residences and Transitional Housing",
-    "city": "Arvada",
-    "county": "Jefferson",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 4,
-    "beds": 36,
-    "house_types": "Unknown: 4",
+    "address": "211 W. Main Street, Ste. 1",
+    "city": "Sterling",
+    "zip": "80751",
+    "phone": "970-522-4549",
+    "website": "https://www.centennialmhc.org/",
+    "services": "Comprehensive mental health and substance use disorder services",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://www.centennialmhc.org/locations/administration/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
     "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Fort Morgan",
+    "email": "loise@centennialmhc.org",
+    "office_note": "Administration Office (the certified residence is in Fort Morgan; Fort Morgan office: 821 E. Railroad Ave)",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Logan"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.081157,
-     39.80055
+     -103.214312,
+     40.625371
     ]
    }
   },
   {
    "type": "Feature",
    "properties": {
-    "name": "Oxford Houses - Aurora (6 houses, 49 beds)",
+    "name": "Choice House",
     "category": "Recovery Residences and Transitional Housing",
-    "city": "Aurora",
-    "county": "Adams",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 6,
-    "beds": 49,
-    "house_types": "Unknown: 6",
+    "address": "6901 Lookout Road",
+    "city": "Boulder",
+    "zip": "80301",
+    "phone": "605-430-7383",
+    "website": "https://choicehousecolorado.com/",
+    "services": "Drug and alcohol rehab center for men; structured sober living / transitional living phase",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://choicehousecolorado.com/contact/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
     "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Louisville",
+    "email": "gabriel@choicehouse.com",
+    "office_note": "'Our Location' (treatment center)",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.873338,
-     39.740144
+     -105.193778,
+     40.072949
     ]
    }
   },
   {
    "type": "Feature",
    "properties": {
-    "name": "Oxford Houses - Broomfield (3 houses, 25 beds)",
+    "name": "Crossroads Turning Points, Inc.",
     "category": "Recovery Residences and Transitional Housing",
-    "city": "Broomfield",
-    "county": "Broomfield",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 3,
-    "beds": 25,
-    "house_types": "Unknown: 3",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -105.05208,
-     39.940399
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Castle Rock (1 houses, 9 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Castle Rock",
-    "county": "Douglas",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 1,
-    "beds": 9,
-    "house_types": "Men: 1",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.858682,
-     39.372255
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Centennial (3 houses, 24 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Centennial",
-    "county": "Arapahoe",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 3,
-    "beds": 24,
-    "house_types": "Unknown: 3",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.876923,
-     39.579155
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Colorado Springs (15 houses, 117 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Colorado Springs",
-    "county": "El Paso",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 15,
-    "beds": 117,
-    "house_types": "Unknown: 15",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.825348,
-     38.833958
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Craig (2 houses, 20 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Craig",
-    "county": "Moffat",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 2,
-    "beds": 20,
-    "house_types": "Unknown: 2",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -107.546454,
-     40.515249
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Denver (4 houses, 30 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Denver",
-    "county": "Denver",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 4,
-    "beds": 30,
-    "house_types": "Unknown: 4",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.984862,
-     39.739236
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Firestone (1 houses, 8 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Firestone",
-    "county": "Weld",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 1,
-    "beds": 8,
-    "house_types": "Unknown: 1",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.939222,
-     40.114028
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Fort Collins (4 houses, 32 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Fort Collins",
-    "county": "Larimer",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 4,
-    "beds": 32,
-    "house_types": "Unknown: 4",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -105.077011,
-     40.587178
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Grand Junction (7 houses, 61 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Grand Junction",
-    "county": "Mesa",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 7,
-    "beds": 61,
-    "house_types": "Unknown: 7",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -108.56448,
-     39.067257
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Greeley (4 houses, 31 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Greeley",
-    "county": "Weld",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 4,
-    "beds": 31,
-    "house_types": "Unknown: 4",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.709132,
-     40.423314
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Gunnison (2 houses, 14 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Gunnison",
-    "county": "Gunnison",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 2,
-    "beds": 14,
-    "house_types": "Unknown: 2",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -106.926928,
-     38.544355
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Lakewood (1 houses, 10 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Lakewood",
-    "county": "Jefferson",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 1,
-    "beds": 10,
-    "house_types": "Unknown: 1",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -105.084669,
-     39.708574
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Littleton (1 houses, 8 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Littleton",
-    "county": "Arapahoe",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 1,
-    "beds": 8,
-    "house_types": "Unknown: 1",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -105.016649,
-     39.613321
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Longmont (3 houses, 24 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Longmont",
-    "county": "Boulder",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 3,
-    "beds": 24,
-    "house_types": "Unknown: 3",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -105.101928,
-     40.167212
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Loveland (4 houses, 32 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Loveland",
-    "county": "Larimer",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 4,
-    "beds": 32,
-    "house_types": "Unknown: 4",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -105.07498,
-     40.397761
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Manitou Springs (1 houses, 8 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Manitou Springs",
-    "county": "El Paso",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 1,
-    "beds": 8,
-    "house_types": "Unknown: 1",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.917873,
-     38.858578
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Montrose (2 houses, 16 beds)",
-    "category": "Recovery Residences and Transitional Housing",
-    "city": "Montrose",
-    "county": "Montrose",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 2,
-    "beds": 16,
-    "house_types": "Unknown: 2",
-    "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -107.876277,
-     38.478193
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Oxford Houses - Pueblo (7 houses, 60 beds)",
-    "category": "Recovery Residences and Transitional Housing",
+    "address": "1530 West 17th Street",
     "city": "Pueblo",
-    "county": "Pueblo",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 7,
-    "beds": 60,
-    "house_types": "Unknown: 7",
+    "zip": "81003",
+    "phone": "719-620-3814",
+    "website": "https://www.crossroadstp.org/",
+    "services": "Southern Colorado substance use disorder treatment; sober living; specializes in helping women with children; MAT available",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
     "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Pueblo, Trinidad",
+    "email": "rarchuleta@crossroadstp.org",
+    "office_note": "Corporate Office",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.614187,
-     38.263995
+     -104.631291,
+     38.282534
     ]
    }
   },
   {
    "type": "Feature",
    "properties": {
-    "name": "Oxford Houses - Thornton (4 houses, 32 beds)",
+    "name": "Flatirons Recovery",
     "category": "Recovery Residences and Transitional Housing",
-    "city": "Thornton",
-    "county": "Adams",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 4,
-    "beds": 32,
-    "house_types": "Unknown: 4",
+    "address": "2770 Dagny Way, Suite 202",
+    "city": "Lafayette",
+    "zip": "80026",
+    "phone": "303-993-0901",
+    "website": "https://flatironsrecovery.com/",
+    "services": "Holistic addiction and mental health treatment; sober living in Boulder County",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://flatironsrecovery.com/contact/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
     "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Broomfield, Superior",
+    "email": "contact@flatironsrecovery.com",
+    "office_note": "Contact page 'Address'",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.985181,
-     39.869552
+     -105.133153,
+     40.012954
     ]
    }
   },
   {
    "type": "Feature",
    "properties": {
-    "name": "Oxford Houses - Wheat Ridge (1 houses, 9 beds)",
+    "name": "Foundations 4 Life, LLC",
     "category": "Recovery Residences and Transitional Housing",
-    "city": "Wheat Ridge",
-    "county": "Jefferson",
-    "website": "https://www.oxfordvacancies.com/?state=CO",
-    "services": "Peer-run, self-supporting recovery homes (Oxford House model); apply online",
-    "source": "Oxford House vacancy directory (aggregated to city)",
-    "source_url": "https://www.oxfordvacancies.com/?state=CO (queried per county)",
-    "geocode": "APPROXIMATE - city center (individual homes intentionally not mapped)",
-    "housing_type": "Oxford House recovery homes (city summary)",
-    "oxford_houses": 1,
-    "beds": 9,
-    "house_types": "Unknown: 1",
+    "address": "2956 North Ave #6",
+    "city": "Grand Junction",
+    "zip": "81504",
+    "phone": "970-986-8035",
+    "website": "https://foundations4life.net/",
+    "services": "Mental health and substance use disorder recovery: counseling, groups, case management, peer recovery support",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://foundations4life.net/contact/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
     "retrieved": "2026-11-30",
-    "location_accuracy": "Approximate - city center (summary of homes in this city; individual homes not mapped for privacy)"
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Clifton",
+    "email": "aaron@foundations4life.net",
+    "office_note": "Contact page 'Address'",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.077206,
-     39.766098
+     -108.505068,
+     39.077513
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hazelbrook Sober Living Homes",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "14109 E. Exposition Ave.",
+    "city": "Aurora",
+    "zip": "80012",
+    "phone": "303-800-7009",
+    "website": "https://hazelbrooksoberliving.com/",
+    "services": "Sober living homes for men and women, including people who are unhoused or exiting treatment; 90-day housing program",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://hazelbrooksoberliving.com/contact/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Aurora, Boulder, Colorado Springs, Denver, Englewood, Lakewood, Longmont, Pueblo, Thornton, Westminster",
+    "email": "geno.shvedov@hazelbrook.org",
+    "office_note": "'Office location' (The REAL Center)",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.824721,
+     39.703941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Homeward Pikes Peak",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "2010 E. Bijou St.",
+    "city": "Colorado Springs",
+    "zip": "80909",
+    "phone": "719-473-5557",
+    "website": "https://homewardpp.org/",
+    "services": "Sober living homes for men and women, including housing that keeps pregnant and parenting moms with their babies; outpatient treatment",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://homewardpp.org/contact/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Colorado Springs",
+    "email": "info@homewardpikespeak.org",
+    "office_note": "'Office Location'",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.791066,
+     38.835719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hope COS",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "5440 N Union Blvd",
+    "city": "Colorado Springs",
+    "zip": "80918",
+    "phone": "719-412-0626",
+    "website": "https://hopecos.org/recovery-housing/",
+    "services": "Recovery housing for people early in sobriety, with peer coaching, employment resources and treatment referrals",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://hopecos.org/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Colorado Springs, Colorado springs",
+    "email": "housing@hopecos.org",
+    "office_note": "'Community Space' (site footer; no admin office listed)",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.775477,
+     38.910069
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "House of RAHAB Transitional Sober Living Homes",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "14211 E 4th Avenue, Building 3, Suite 305",
+    "city": "Aurora",
+    "zip": "80011",
+    "phone": "720-638-8397",
+    "website": "https://thedontlookbackcenter.org/",
+    "services": "Transitional sober living homes run by The Don't Look Back Center (gender-responsive reentry services)",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://wageesco.org/community-partners/tdlbc/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Aurora",
+    "email": "cbrown@tdlbc.org",
+    "office_note": "Office of The Don't Look Back Center (same phone, 720-638-8397); tdlbc.org from the certifier's email no longer resolves",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.82381,
+     39.722064
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson Center",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "7828 Vance Dr.",
+    "city": "Arvada",
+    "zip": "80003",
+    "phone": "720-402-0576",
+    "website": "https://www.jcmh.org/",
+    "services": "Community mental health center: counseling, psychiatry, substance use services, withdrawal management, mobile MAT",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://www.jcmh.org/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Arvada",
+    "email": "catherinen@jcmh.org",
+    "office_note": "North Wadsworth Office (Arvada)",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.079344,
+     39.839185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kings and Priest Ministry",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "1004 Grand Ave",
+    "city": "Glenwood Springs",
+    "zip": "81601",
+    "phone": "719-650-5978",
+    "website": "https://discoverycafe.org/",
+    "services": "Discovery Cafe: free peer-to-peer recovery support, recovery groups, justice-involved reentry",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://discoverycafe.org/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Rifle",
+    "email": "gabe@discoverycafe.org",
+    "office_note": "Discovery Cafe 'Location' (basement of Catholic church); the certified residence is in Rifle",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Garfield"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.324755,
+     39.543972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mile High Sober Living",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "1633 Fillmore Street #212",
+    "city": "Denver",
+    "zip": "80206",
+    "phone": "303-268-2996",
+    "website": "https://milehighrecoverycenter.com/programs/sober-living/",
+    "services": "Sober living homes across Denver with house manager and testing, paired with PHP/IOP; Colorado Medicaid accepted",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://milehighrecoverycenter.com/contact/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Denver",
+    "email": "melissag@milehighrecoverycenter.com",
+    "office_note": "'Visit us' (Mile High Recovery Center)",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.95367,
+     39.7426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "1300 N. 17th Avenue",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-347-2120",
+    "website": "https://northrange.org/",
+    "services": "Community behavioral health center: substance use treatment; residential options for current clients",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://northrange.org/about-us/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Greeley",
+    "email": "jennifer.wallace@northrange.org",
+    "office_note": "Main Center (administration)",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.70039,
+     40.449907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Paragon Behavioral Health Connections",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "11290 West Alameda Ave., Suite 160",
+    "city": "Lakewood",
+    "zip": "80226",
+    "phone": "720-840-7876",
+    "website": "https://paragonbhc.org/",
+    "services": "In-home, crisis, recovery and family behavioral health services",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://paragonbhc.org/contact",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Lakewood",
+    "email": "charding@paragonbhc.org",
+    "office_note": "'Lakewood (main)'",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.124798,
+     39.710651
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Purple Mountain Recovery Inc",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "3225 Austin Bluffs Pkwy, Suite 100",
+    "city": "Colorado Springs",
+    "zip": "80918",
+    "phone": "719-445-0621",
+    "website": "http://www.purplemountainrecovery.com/",
+    "services": "LGBTQ recovery community nonprofit; sober living; licensed behavioral health entity",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "http://www.purplemountainrecovery.com/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Cañon City, Colorado Springs, Pueblo",
+    "email": "scott@purplemountainrecovery.org",
+    "office_note": "'Colorado Springs (Main)'",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.768831,
+     38.889972
     ]
    }
   },
@@ -671,6 +573,99 @@
     "coordinates": [
      -105.025623,
      39.666271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Red Rock Recovery Center Colorado",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "8805 W 14th Ave #200",
+    "city": "Lakewood",
+    "zip": "80215",
+    "phone": "855-908-0071",
+    "website": "https://redrockrecoverycenter.com/",
+    "services": "Ascent sober living: structured men's and women's homes for clients in PHP or IOP; MAT for enrolled clients",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://redrockrecoverycenter.com/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Lakewood",
+    "email": "shawn@redrockrecoverycenter.com",
+    "office_note": "Lakewood: 'PHP, IOP and Ascent sober living'",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.095613,
+     39.738478
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Redpoint Properties",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "1831 Lefthand Cir, Suite H",
+    "city": "Longmont",
+    "zip": "80501",
+    "phone": "720-751-9376",
+    "website": "https://theredpointcenter.com/",
+    "services": "Outpatient substance use and mental health treatment; structured, supportive sober living housing",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://theredpointcenter.com/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Glenwood Springs, Longmont",
+    "email": "randy@theredpointcenter.com",
+    "office_note": "Longmont location of The Redpoint Center (the certifier's email domain); also 2520 S Grand Ave, Suite 212, Glenwood Springs",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.123695,
+     40.143266
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Valiant Living",
+    "category": "Recovery Residences and Transitional Housing",
+    "address": "5600 S Quebec St, Ste B-126",
+    "city": "Greenwood Village",
+    "zip": "80111",
+    "phone": "720-990-3192",
+    "website": "https://valiantliving.com/",
+    "services": "Men's (26+) addiction and trauma treatment; IOP and recovery residence",
+    "source": "Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address)",
+    "source_url": "https://valiantliving.com/",
+    "geocode": "census-rooftop",
+    "verified": "Operator on the ORH-C certified recovery residence list (copied by project staff 2026-12-01); office address from the operator's own website 2026-12-01",
+    "retrieved": "2026-11-30",
+    "housing_type": "Certified recovery residence operator (office)",
+    "cities_with_residences": "Centennial, Foxfield",
+    "email": "tromero@valiantliving.com",
+    "office_note": "'Men's Treatment Program' (site footer)",
+    "certifier_list": "https://corecoveryhousing.org/certified-recovery-residences/",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.904004,
+     39.614923
     ]
    }
   }

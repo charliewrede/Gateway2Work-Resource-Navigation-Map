@@ -1,35 +1,79 @@
 # Layer 14 — Recovery Residences and Transitional Housing
 
-**Output:** `Data/Recovery_Residences.geojson` (25 points: 22 Oxford House city summaries covering 80 houses and 655 beds, plus 3 reentry transitional housing sites) · **Build script:** `scripts/build_14_recovery_residences.py` · **Built:** 2026-11-13 (Oxford) · **Merged:** 2026-11-30
+**Output:** `Data/Recovery_Residences.geojson` (22 points: 19 certified recovery residence operators at their office, plus 3 reentry transitional housing sites) · **Full operator list:** `Data/Recovery_Residence_Operators.csv` (all 100 certified operators) · **Build script:** `scripts/build_14_recovery_residences.py` · **Rebuilt:** 2026-12-01
 
-> **A major rebuild of this layer is planned.** On 2026-11-30 Layer 12 (Halfway Houses and Transitional Housing) was retired and its 3 sites were added here, unchanged. The file was renamed from `Recovery_Residences_by_City.geojson`, because it no longer holds only city summaries. Each point's `housing_type` says which kind it is.
+## 1. Approach (project decision, 2026-12-01)
+The map shows the **companies** that run certified recovery residences, placed at their **office or headquarters**, with their website so people can find a home themselves. **Individual recovery homes are never mapped**, because they are people's homes.
 
-## 0. Reentry transitional housing sites (from former Layer 12)
-These are programs and facilities with published addresses, not private homes, so they are mapped at their street addresses. The city-summary privacy rule below still applies to recovery homes.
+## 2. Source: the official certified operator list
+**Ohio Recovery Housing – Colorado (ORH-C), "Certified Recovery Residence List":** https://corecoveryhousing.org/certified-recovery-residences/
+
+- BHA contracts with ORH-C to certify recovery residences in Colorado (https://bha.colorado.gov/certified-recovery-residences). The former certifying body, CARR, closed on June 30, 2025.
+- The list loads only in a web browser, and an automated download was refused (HTTP 403). Project staff copied it on **2026-12-01**. It is saved unchanged as **`Data/raw/orhc_certified_recovery_residences_2026-12-01.txt`**.
+- It lists **100 operators**, each with a contact email, a phone, and the cities where it has certified residences. The build script reads the file directly and checks that there are 100.
+- City names are tidied for display: typos fixed ("Puenlo" → Pueblo, "Canyon City" → Cañon City, "Engelwood" → Englewood, "Wheatridge" → Wheat Ridge, "Ft. Collins" → Fort Collins) and duplicates removed.
+
+## 3. Finding each operator's office
+Each operator's own website was read on 2026-12-01: its homepage, plus its Contact, About or Locations page. The website comes from the operator's email domain on the list. **An operator is mapped only when its site presents an address as an office, headquarters or treatment facility.** The page and the site's own label for the address are recorded for every mapped operator: `source_url` is the page, and `office_note` ("About This Address") is the label.
+
+**Mapped (19):**
+
+| Operator | Office | Site's label |
+|---|---|---|
+| Advantage Treatment Centers | 12220 Hwy 61, Sterling | Sterling location (corporate mail: PO Box 328, Sterling) |
+| Centennial Mental Health Center | 211 W Main St, Ste 1, Sterling | Administration Office (residence is in Fort Morgan) |
+| Choice House | 6901 Lookout Rd, Boulder | "Our Location" (treatment center) |
+| Crossroads Turning Points | 1530 W 17th St, Pueblo | Corporate Office |
+| Flatirons Recovery | 2770 Dagny Way, Suite 202, Lafayette | Contact page "Address" |
+| Foundations 4 Life | 2956 North Ave #6, Grand Junction | Contact page "Address" |
+| Hazelbrook Sober Living Homes | 14109 E Exposition Ave, Aurora | "Office location" (The REAL Center) |
+| Homeward Pikes Peak | 2010 E Bijou St, Colorado Springs | "Office Location" |
+| Hope COS | 5440 N Union Blvd, Colorado Springs | "Community Space" (no admin office listed) |
+| House of RAHAB (The Don't Look Back Center) | 14211 E 4th Ave, Bldg 3, Suite 305, Aurora | tdlbc.org no longer resolves. The office is from the WAGEES page used in Layer 10, with the same phone, 720-638-8397. |
+| Jefferson Center | 7828 Vance Dr, Arvada | North Wadsworth Office |
+| Kings and Priest Ministry (Discovery Café) | 1004 Grand Ave, Glenwood Springs | Discovery Café "Location" (residence is in Rifle) |
+| Mile High Sober Living (Mile High Recovery Center) | 1633 Fillmore St #212, Denver | "Visit us" |
+| North Range Behavioral Health | 1300 N 17th Ave, Greeley | Main Center (administration) |
+| Paragon Behavioral Health Connections | 11290 W Alameda Ave, Suite 160, Lakewood | "Lakewood (main)" |
+| Purple Mountain Recovery | 3225 Austin Bluffs Pkwy, Suite 100, Colorado Springs | "Colorado Springs (Main)" |
+| Red Rock Recovery Center | 8805 W 14th Ave #200, Lakewood | "PHP, IOP and Ascent sober living" |
+| Redpoint Properties (The Redpoint Center) | 1831 Lefthand Cir, Suite H, Longmont | Longmont location (also Glenwood Springs) |
+| Valiant Living | 5600 S Quebec St, Ste B-126, Greenwood Village | "Men's Treatment Program" |
+
+**Not mapped (81).** Each is listed in `Recovery_Residence_Operators.csv` with its website (where one exists), phone and email, and the reason:
+
+| Reason | Count |
+|---|---|
+| No website (personal email address on the certifier list) | 27 |
+| Website gives no address | 14 |
+| City only, no street address | 10 |
+| Only house addresses (withheld for privacy) | 9 (incl. home cross streets, house names, apartment residence) |
+| Website couldn't be reached on 2026-12-01 (dead domain, certificate error, HTTP 522/404) | 8 |
+| Only a PO Box | 3 |
+| Address shown but not labeled as an office; may be a home. **Held for review:** Lighthouse (its "Main Office" is on Evergreen Dr and it also has an "Evergreen Men's House"), Stride Sober Living, The Bridge House | 3 |
+| Website is a placeholder, coming soon, empty, or redirects to an unrelated page host | 5 |
+| Office outside Colorado (Hope is Alive: Oklahoma City; Phoenix Sober Living: Arizona) | 2 |
+
+Phone and email in popups are from the certifier list. Services text is a short summary in each operator's own words from its website. A few operators' websites show a different phone from the certifier list; the certifier's is used.
+
+## 4. Reentry transitional housing sites (from former Layer 12)
+These are programs and facilities with published addresses, not private homes, so they are mapped at their street addresses.
 
 | Site | Source | Coordinates |
 |---|---|---|
-| Independence House (RRK Enterprise), 2765 S Federal Blvd, Denver: federal BOP Residential Reentry Center, 25 beds (20 M / 5 F), contract expires 05-31-2030 | **BOP RRC public feed**, https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json, saved as `Data/raw/bop_rrc.json`. The only Colorado RRC among 154 nationally. | BOP |
-| Bridge House Ready to Work, Boulder (4747 Table Mesa Dr): paid work plus transitional housing | WAGEES partner page, https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/ | Census |
+| Independence House (RRK Enterprise), 2765 S Federal Blvd, Denver: federal BOP Residential Reentry Center, 25 beds (20 M / 5 F) | **BOP RRC public feed**, https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json, saved as `Data/raw/bop_rrc.json`. The only Colorado RRC. | BOP |
+| Bridge House Ready to Work, Boulder (4747 Table Mesa Dr) | WAGEES partner page, https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/ | Census |
 | Bridge House Ready to Work, Aurora (3176 S Peoria Ct) | Same WAGEES page | OpenStreetMap |
 
-Not the same as Independence House Pecos (4101 Pecos St), a state community corrections program in Layer 5. For what was searched and not added, see [12_Halfway_Houses.md](12_Halfway_Houses.md) section 3.
+"The Bridge House" (The BridgeHouse LLC, Aurora) on the certifier list is a different organization from Bridge House Ready to Work.
 
-## 1. Is there a statewide dataset?
-| Searched | Result |
-|---|---|
-| **BHA "Certified Recovery Residences"** (bha.colorado.gov) | The official list of state-certified residences (certification administered under BHA contract by **Ohio Recovery Housing**, per BHA's page updated 2025-11-04; earlier the **Colorado Association of Recovery Residences, CARR**, was the certifying body). **Blocked (403).** |
-| CARR (carrcolorado.org) | Blocked (403). CARR reported **283 certified homes / 3,027 beds** in July 2023 (legislative interim committee report). |
-| **Oxford House vacancy directory** (oxfordvacancies.com) | **Reachable.** Public, current listing of Oxford Houses (peer-run recovery homes). Lists 82 Colorado houses. |
+## 5. Removed
+**Oxford House city summaries** (22 points, 2026-11-13) were removed on 2026-12-01, because Oxford House isn't on the certified list. The raw counts are kept in `Data/raw/oxford_house_CO_by_city.json`, and the directory is https://www.oxfordvacancies.com/?state=CO.
 
-## 2. Privacy decision (important)
-Recovery residences are **people's homes**, and Oxford's listings include residents' first names and phone numbers. Putting individual homes on a public map could expose residents' recovery status. So:
-- **Individual houses are not mapped.** Only **counts per city** (number of houses, beds, and house types: men, women, with children) were stored, at the city's center point.
-- **No names, addresses or contacts were saved.** The raw file `Data/raw/oxford_house_CO_by_city.json` contains only the aggregates.
-- Each feature links to the Oxford vacancy site, where applicants can find a house.
+## 6. Coordinates
+19 operator offices: Census geocoder (exact match). Transitional sites: BOP 1, Census 1, OpenStreetMap 1. Every point's county matches its city.
 
-## 3. Method
-The statewide page shows only 60 houses at a time, so the directory was queried **once per county** (15 counties in the site's county filter) and de-duplicated: 79 houses. The Douglas County query returned no rows, but the statewide page showed one Castle Rock house (9 beds), which was added. **Total: 80 of the 82 listed houses**, in 22 cities.
-
-## 4. Gaps
-- **This is Oxford House only.** Most of Colorado's ~283 certified recovery residences are run by other operators, and the state-certified list couldn't be obtained. **Recommended:** request the certified list from BHA or Ohio Recovery Housing and add it **aggregated to city or county**, following the same privacy rule.
+## 7. Updating
+1. Copy the ORH-C list into a new `Data/raw/orhc_certified_recovery_residences_<date>.txt`, keeping the same header and divider line, and change `LIST` in the build script.
+2. Run `python3 scripts/run_all.py`. The build stops if an operator in `OFFICES` or `SITES` is no longer on the list, or if a new operator hasn't been checked. Add new operators to one of the two tables.
+3. **From July 1, 2027**, Colorado requires recovery residences to hold a BHA license (SB26-113). Switch to BHA's license list once it is published.

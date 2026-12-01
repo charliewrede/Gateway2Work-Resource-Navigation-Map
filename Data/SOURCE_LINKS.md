@@ -3,7 +3,7 @@
 Every source and link behind the map points, in framework order (layers 1-25).
 Generated from the GeoJSON by `scripts/make_source_links.py`; do not edit by hand.
 For how each source was found, checked and corrected, open the layer's write-up.
-**Totals:** 1093 points, 136 distinct source/link pairs across 23 built layers.
+**Totals:** 1090 points, 154 distinct source/link pairs across 23 built layers.
 
 
 ## 1. Recovery-Friendly Employers
@@ -202,13 +202,31 @@ Write-up: [sources/13_Recovery_Community_Organizations.md](sources/13_Recovery_C
 ## 14. Recovery Residences and Transitional Housing
 Write-up: [sources/14_Recovery_Residences.md](sources/14_Recovery_Residences.md)
 
-`Recovery_Residences.geojson` - 25 points, 3 source(s)
+`Recovery_Residences.geojson` - 22 points, 21 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | Oxford House vacancy directory (aggregated to city) | [https://www.oxfordvacancies.com/?state=CO (queried per county)](https://www.oxfordvacancies.com/?state=CO (queried per county)) | 22 | (all points in this group) |
-| 2 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/](https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/) | 2 | Bridge House Ready to Work - Aurora; Bridge House Ready to Work - Boulder |
-| 3 | Federal Bureau of Prisons RRC feed | [https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json](https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json) | 1 | RRK Enterprise dba Independence House |
+| 1 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/](https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/) | 2 | Bridge House Ready to Work - Aurora; Bridge House Ready to Work - Boulder |
+| 2 | Federal Bureau of Prisons RRC feed | [https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json](https://www.bop.gov/PublicInfo/execute/rrc?todo=query&output=json) | 1 | RRK Enterprise dba Independence House |
+| 3 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://atreatmentcenters.com/locations/](https://atreatmentcenters.com/locations/) | 1 | Advantage Treatment Centers |
+| 4 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://www.centennialmhc.org/locations/administration/](https://www.centennialmhc.org/locations/administration/) | 1 | Centennial Mental Health Center |
+| 5 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://choicehousecolorado.com/contact/](https://choicehousecolorado.com/contact/) | 1 | Choice House |
+| 6 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://www.crossroadstp.org/locations](https://www.crossroadstp.org/locations) | 1 | Crossroads Turning Points, Inc. |
+| 7 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://flatironsrecovery.com/contact/](https://flatironsrecovery.com/contact/) | 1 | Flatirons Recovery |
+| 8 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://foundations4life.net/contact/](https://foundations4life.net/contact/) | 1 | Foundations 4 Life, LLC |
+| 9 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://hazelbrooksoberliving.com/contact/](https://hazelbrooksoberliving.com/contact/) | 1 | Hazelbrook Sober Living Homes |
+| 10 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://homewardpp.org/contact/](https://homewardpp.org/contact/) | 1 | Homeward Pikes Peak |
+| 11 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://hopecos.org/](https://hopecos.org/) | 1 | Hope COS |
+| 12 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://wageesco.org/community-partners/tdlbc/](https://wageesco.org/community-partners/tdlbc/) | 1 | House of RAHAB Transitional Sober Living Homes |
+| 13 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://www.jcmh.org/locations/](https://www.jcmh.org/locations/) | 1 | Jefferson Center |
+| 14 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://discoverycafe.org/](https://discoverycafe.org/) | 1 | Kings and Priest Ministry |
+| 15 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://milehighrecoverycenter.com/contact/](https://milehighrecoverycenter.com/contact/) | 1 | Mile High Sober Living |
+| 16 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://northrange.org/about-us/locations/](https://northrange.org/about-us/locations/) | 1 | North Range Behavioral Health |
+| 17 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://paragonbhc.org/contact](https://paragonbhc.org/contact) | 1 | Paragon Behavioral Health Connections |
+| 18 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [http://www.purplemountainrecovery.com/](http://www.purplemountainrecovery.com/) | 1 | Purple Mountain Recovery Inc |
+| 19 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://redrockrecoverycenter.com/](https://redrockrecoverycenter.com/) | 1 | Red Rock Recovery Center Colorado |
+| 20 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://theredpointcenter.com/](https://theredpointcenter.com/) | 1 | Redpoint Properties |
+| 21 | Ohio Recovery Housing - Colorado, Certified Recovery Residence List (operator); operator website (office address) | [https://valiantliving.com/](https://valiantliving.com/) | 1 | Valiant Living |
 
 ## 15. Homelessness and Housing Services
 Write-up: [sources/15_Homelessness.md](sources/15_Homelessness.md)

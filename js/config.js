@@ -371,6 +371,8 @@ export const POPUP_LAYOUT = {
         apprenticeship_program_names: "Apprenticeship Programs", judicial_district: "Judicial District",
         wagees_partner: "WAGEES Partner", homeless_point_of_contact: "Homeless Program Contact",
         oxford_houses: "Oxford Houses", house_types: "House Types", housing_type: "Housing Type",
+        cities_with_residences: "Cities with Certified Residences", office_note: "About This Address",
+        certifier_list: "Certified Operator List",
         po_box_only: "PO Box Only", org_type: "Organization Type", area_served: "Area Served",
         mailing_address: "Mailing Address", tdd: "TDD", employer_phone: "Employer Phone",
         employer_fax: "Employer Fax", job_hotline: "Job Hotline", appointment_note: "Note",

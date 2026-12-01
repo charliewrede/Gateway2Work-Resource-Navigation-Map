@@ -95,6 +95,12 @@
   "matched": "Top Nail, 1000, West 6th Street, Pueblo, Pueblo County, Colorado, 81003, United States",
   "method": "osm-nominatim"
  },
+ "1004 GRAND AVE, GLENWOOD SPRINGS, CO 81601": {
+  "lat": 39.543972,
+  "lon": -107.324755,
+  "matched": "1004 GRAND AVE, GLENWOOD SPRINGS, CO, 81601",
+  "method": "census-rooftop"
+ },
  "10100 E 13TH AVE, AURORA, CO 80010": {
   "lat": 39.736388,
   "lon": -104.870549,
@@ -437,6 +443,12 @@
   "matched": "1125 THREE SPRINGS BLVD, DURANGO, CO, 81301",
   "method": "census-rooftop"
  },
+ "11290 WEST ALAMEDA AVE., LAKEWOOD, CO 80226": {
+  "lat": 39.710651,
+  "lon": -105.124798,
+  "matched": "11290 W ALAMEDA AVE, LAKEWOOD, CO, 80226",
+  "method": "census-rooftop"
+ },
  "1130 W. WOODMEN RD., COLORADO SPRINGS, CO 80919": {
   "lat": 38.943564,
   "lon": -104.848297,
@@ -671,6 +683,12 @@
   "matched": "12220 STATE HWY 61, STERLING, CO, 80751",
   "method": "census-rooftop"
  },
+ "12220 HWY 61, STERLING, CO 80751": {
+  "lat": 40.614382,
+  "lon": -103.159064,
+  "matched": "12220 STATE HWY 61, STERLING, CO, 80751",
+  "method": "census-rooftop"
+ },
  "1230 N GRAND AVE, MONTROSE, CO 81401": {
   "lat": 38.489174,
   "lon": -107.890255,
@@ -771,6 +789,12 @@
   "lat": 39.736907,
   "lon": -104.987319,
   "matched": "1300 BROADWAY, DENVER, CO, 80203",
+  "method": "census-rooftop"
+ },
+ "1300 N. 17TH AVENUE, GREELEY, CO 80631": {
+  "lat": 40.449907,
+  "lon": -104.70039,
+  "matched": "1300 17TH AVE, GREELEY, CO, 80631",
   "method": "census-rooftop"
  },
  "1300 W ALAMEDA AVENUE, DENVER, CO 80223": {
@@ -953,6 +977,12 @@
   "matched": "14109 E EXPOSITION AVE, AURORA, CO, 80012",
   "method": "census-rooftop"
  },
+ "14109 E. EXPOSITION AVE., AURORA, CO 80012": {
+  "lat": 39.703941,
+  "lon": -104.824721,
+  "matched": "14109 E EXPOSITION AVE, AURORA, CO, 80012",
+  "method": "census-rooftop"
+ },
  "1414 HECLA WAY, LOUISVILLE, CO 80027": {
   "lat": 39.987895,
   "lon": -105.123012,
@@ -1079,6 +1109,12 @@
   "matched": "Family Success Center, 1520, Verde Drive, Colorado Springs, El Paso County, Colorado, 80910, United States",
   "method": "osm-nominatim"
  },
+ "1530 WEST 17TH STREET, PUEBLO, CO 81003": {
+  "lat": 38.282534,
+  "lon": -104.631291,
+  "matched": "1530 W 17TH ST, PUEBLO, CO, 81003",
+  "method": "census-rooftop"
+ },
  "1531 COLORADO BOULEVARD, IDAHO SPRINGS, CO 80452": {
   "lat": 39.742699,
   "lon": -105.51672,
@@ -1203,6 +1239,12 @@
   "lat": 40.01489,
   "lon": -105.228074,
   "matched": "1606 CONESTOGA ST, BOULDER, CO, 80301",
+  "method": "census-rooftop"
+ },
+ "1633 FILLMORE STREET, DENVER, CO 80206": {
+  "lat": 39.7426,
+  "lon": -104.95367,
+  "matched": "1633 FILLMORE ST, DENVER, CO, 80206",
   "method": "census-rooftop"
  },
  "1633 FLORENCE ST, AURORA, CO 80010": {
@@ -1347,6 +1389,12 @@
   "lat": 39.683132,
   "lon": -104.831449,
   "matched": "1820 S POTOMAC ST, AURORA, CO, 80012",
+  "method": "census-rooftop"
+ },
+ "1831 LEFTHAND CIR, LONGMONT, CO 80501": {
+  "lat": 40.143266,
+  "lon": -105.123695,
+  "matched": "1831 LEFTHAND CIR, LONGMONT, CO, 80501",
   "method": "census-rooftop"
  },
  "18475 W COLFAX AVE, DENVER, CO 80401": {
@@ -1559,6 +1607,12 @@
   "matched": "201 W COLFAX AVE, DENVER, CO, 80202",
   "method": "census-rooftop"
  },
+ "2010 E. BIJOU ST., COLORADO SPRINGS, CO 80909": {
+  "lat": 38.835719,
+  "lon": -104.791066,
+  "matched": "2010 E BIJOU ST, COLORADO SPRINGS, CO, 80909",
+  "method": "census-rooftop"
+ },
  "2011 KEN PRATT BLVD., LONGMONT, CO 80501": {
   "lat": 40.143531,
   "lon": -105.127756,
@@ -1668,6 +1722,12 @@
   "method": "unmatched"
  },
  "211 W MAIN STREET, STERLING, CO 80751": {
+  "lat": 40.625371,
+  "lon": -103.214312,
+  "matched": "211 W MAIN ST, STERLING, CO, 80751",
+  "method": "census-rooftop"
+ },
+ "211 W. MAIN STREET, STERLING, CO 80751": {
   "lat": 40.625371,
   "lon": -103.214312,
   "matched": "211 W MAIN ST, STERLING, CO, 80751",
@@ -2123,6 +2183,12 @@
   "matched": "275 US HWY 50, CANON CITY, CO, 81212",
   "method": "census-rooftop"
  },
+ "2770 DAGNY WAY, LAFAYETTE, CO 80026": {
+  "lat": 40.012954,
+  "lon": -105.133153,
+  "matched": "2770 DAGNEY WAY, LAFAYETTE, CO, 80026",
+  "method": "census-rooftop"
+ },
  "27900 COUNTY RD 319, BUENA VISTA, CO 81211": {
   "lat": 38.821088,
   "lon": -106.127671,
@@ -2241,6 +2307,12 @@
   "lat": 40.08729,
   "lon": -104.774807,
   "matched": "2950 9TH ST, FORT LUPTON, CO, 80621",
+  "method": "census-rooftop"
+ },
+ "2956 NORTH AVE, GRAND JUNCTION, CO 81504": {
+  "lat": 39.077513,
+  "lon": -108.505068,
+  "matched": "2956 NORTH AVE, GRAND JUNCTION, CO, 81504",
   "method": "census-rooftop"
  },
  "2960 DORY HILL ROAD, BLACK HAWK, CO 80403": {
@@ -2439,6 +2511,12 @@
   "lat": 38.444081,
   "lon": -105.184459,
   "matched": "3224B INDEPENDENCE RD, CANON CITY, CO, 81212",
+  "method": "census-rooftop"
+ },
+ "3225 AUSTIN BLUFFS PKWY, COLORADO SPRINGS, CO 80918": {
+  "lat": 38.889972,
+  "lon": -104.768831,
+  "matched": "3225 AUSTIN BLUFFS PKWY, COLORADO SPRINGS, CO, 80918",
   "method": "census-rooftop"
  },
  "3225 INDEPENDENCE ROAD, CANON CITY, CO 81212": {
@@ -3389,6 +3467,12 @@
   "matched": "5401 W 20TH ST, GREELEY, CO, 80634",
   "method": "census-rooftop"
  },
+ "5440 N UNION BLVD, COLORADO SPRINGS, CO 80918": {
+  "lat": 38.910069,
+  "lon": -104.775477,
+  "matched": "5440 N UNION BLVD, COLORADO SPRINGS, CO, 80918",
+  "method": "census-rooftop"
+ },
  "5440 NORTH UNION BLVD, COLORADO SPRINGS, CO 80918": {
   "lat": 38.910069,
   "lon": -104.775477,
@@ -3430,6 +3514,12 @@
   "lon": null,
   "matched": "",
   "method": "unmatched"
+ },
+ "5600 S QUEBEC ST, GREENWOOD VILLAGE, CO 80111": {
+  "lat": 39.614923,
+  "lon": -104.904004,
+  "matched": "5600 S QUEBEC ST, GREENWOOD VILLAGE, CO, 80111",
+  "method": "census-rooftop"
  },
  "5609 COUNTY ROAD 20, HOT SULPHUR SPRINGS, CO 80451": {
   "lat": 40.072911,
@@ -3719,6 +3809,12 @@
   "matched": "6900 W JEFFERSON AVE, LAKEWOOD, CO, 80235",
   "method": "census-rooftop"
  },
+ "6901 LOOKOUT ROAD, BOULDER, CO 80301": {
+  "lat": 40.072949,
+  "lon": -105.193778,
+  "matched": "6901 LOOKOUT RD, BOULDER, CO, 80301",
+  "method": "census-rooftop"
+ },
  "6974 S LIMA STREET, CENTENNIAL, CO 80112": {
   "lat": 39.592022,
   "lon": -104.857147,
@@ -3987,6 +4083,12 @@
   "lat": 39.671274,
   "lon": -104.896809,
   "matched": "7803 E HARVARD AVE, DENVER, CO, 80231",
+  "method": "census-rooftop"
+ },
+ "7828 VANCE DR., ARVADA, CO 80003": {
+  "lat": 39.839185,
+  "lon": -105.079344,
+  "matched": "7828 VANCE DR, ARVADA, CO, 80003",
   "method": "census-rooftop"
  },
  "7921 SOUTHPARK PLAZA, LITTLETON, CO 80120": {
