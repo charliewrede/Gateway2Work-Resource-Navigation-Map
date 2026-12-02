@@ -11,10 +11,10 @@
     "zip": "80223",
     "website": "https://www.bayaudenterprises.org/",
     "services": "Social enterprises (Business Solutions) providing supported and transitional employment",
-    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: GuideStar, ColoradoGives, NPI registry agree",
+    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024); address: GuideStar, ColoradoGives, NPI registry agree",
     "source_url": "https://www.bayaudenterprises.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-02",
     "county": "Denver"
    },
    "geometry": {
@@ -33,12 +33,13 @@
     "address": "4747 Table Mesa Drive",
     "city": "Boulder",
     "zip": "80305",
+    "phone": "303-575-4962",
     "website": "https://boulderbridgehouse.org/",
-    "services": "Paid work in social enterprise + housing (Ready to Work)",
-    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: WAGEES partner page",
-    "source_url": "https://boulderbridgehouse.org/",
+    "services": "Paid work in social enterprise + housing (Ready to Work); also in Layer 14",
+    "source": "WAGEES partner page",
+    "source_url": "https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-02",
     "county": "Boulder"
    },
    "geometry": {
@@ -52,17 +53,47 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Catholic Charities, Diocese of Pueblo (ReHire Colorado)",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "429 W 10th Street",
+    "city": "Pueblo",
+    "zip": "81003",
+    "phone": "719-544-4233",
+    "website": "https://www.ccsoco.org/",
+    "services": "ReHire Colorado (state transitional jobs program, CDHS): paid work experience, job search help, resume writing and vocational training for veterans, people 50 and older, and non-custodial parents; serves Pueblo, Fremont, Las Animas and Huerfano counties",
+    "source": "CDHS ReHire Colorado partner list (copied 2026-12-02); address from ccsoco.org contact page",
+    "source_url": "https://www.ccsoco.org/contact",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-02",
+    "rehire_colorado": "Yes (partner)",
+    "area_served": "Pueblo, Fremont, Las Animas and Huerfano counties",
+    "county": "Pueblo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.612154,
+     38.276206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Center for Employment Opportunities (CEO) - Colorado Springs",
     "category": "Social Enterprises and Transitional Employment",
     "address": "888 Garden of the Gods Road, Suite 110",
     "city": "Colorado Springs",
     "zip": "80907",
+    "phone": "719-694-5450",
     "website": "https://www.ceoworks.org/locations/colorado-springs",
-    "services": "Transitional paid work crews",
-    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: Remerg; findhelp; Women's Directory",
+    "services": "Transitional paid work crews, job coaching and full-time job placement for people recently released from incarceration; ReHire Colorado partner",
+    "source": "CDHS ReHire Colorado partner list (copied 2026-12-02); address from CEO's Colorado Springs location page",
     "source_url": "https://www.ceoworks.org/locations/colorado-springs",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "rehire_colorado": "Yes (partner)",
+    "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
     "county": "El Paso"
    },
    "geometry": {
@@ -78,15 +109,18 @@
    "properties": {
     "name": "Center for Employment Opportunities (CEO) - Denver",
     "category": "Social Enterprises and Transitional Employment",
-    "address": "3532 N Franklin Street, Suite S",
+    "address": "3532 Franklin Street, Suite S",
     "city": "Denver",
     "zip": "80205",
+    "phone": "720-279-8489",
     "website": "https://www.ceoworks.org/locations/denver",
-    "services": "Transitional paid work crews for people recently released",
-    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: Second Chance Business Coalition; SkillPlum ETPL",
+    "services": "Transitional paid work crews, job coaching and full-time job placement for people recently released from incarceration; ReHire Colorado partner",
+    "source": "CDHS ReHire Colorado partner list (copied 2026-12-02); address from CEO's Denver location page",
     "source_url": "https://www.ceoworks.org/locations/denver",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-02",
+    "rehire_colorado": "Yes (partner)",
+    "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
     "county": "Denver"
    },
    "geometry": {
@@ -100,48 +134,1712 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Goodwill of Colorado - Colorado Springs",
+    "name": "Déjà Blue Boutique",
     "category": "Social Enterprises and Transitional Employment",
-    "address": "1460 Garden of the Gods Road",
-    "city": "Colorado Springs",
-    "zip": "80907",
-    "website": "https://goodwillcolorado.org/",
-    "services": "Social enterprises; job training and placement",
-    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: own website",
-    "source_url": "https://goodwillcolorado.org/",
-    "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
-    "county": "El Paso"
+    "address": "303 University Blvd.",
+    "city": "Denver",
+    "zip": "80206",
+    "phone": "303-996-5668",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill boutique (social enterprise)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Deja Blue Boutique",
+    "hours": "Shopping Hours: Daily: 10 a.m.–7 p.m.",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.853842,
-     38.896677
+     -104.959815,
+     39.721241
     ]
    }
   },
   {
    "type": "Feature",
    "properties": {
-    "name": "Goodwill of Colorado - Denver (ReHire Colorado administrator)",
+    "name": "Goodwill - Archer",
     "category": "Social Enterprises and Transitional Employment",
-    "address": "6850 Federal Boulevard",
+    "address": "21 S. Broadway",
     "city": "Denver",
-    "zip": "80221",
-    "website": "https://goodwillcolorado.org/",
-    "services": "Social enterprises employing people with barriers; administers ReHire Colorado transitional jobs",
-    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: own website",
-    "source_url": "https://goodwillcolorado.org/",
-    "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
+    "zip": "80209",
+    "phone": "303-722-1440",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.987963,
+     39.715948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - Austin Bluffs",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "4158 Austin Bluffs Pkwy.",
+    "city": "Colorado Springs",
+    "zip": "80918",
+    "phone": "719-266-8155",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.754564,
+     38.893263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - Bear Valley",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "3100 S. Sheridan Blvd. #J",
+    "city": "Denver",
+    "zip": "80227",
+    "phone": "720-287-5125",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.048188,
+     39.655465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - Central Park (formerly Stapleton)",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "7797 E. 36 Ave.",
+    "city": "Denver",
+    "zip": "80238",
+    "phone": "720-287-5179",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.897521,
+     39.767786
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - Cherry Creek (Leetsdale)",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "5000 Leetsdale Dr.",
+    "city": "Denver",
+    "zip": "80222",
+    "phone": "303-321-8798",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.929184,
+     39.707446
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - Circle",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "2007 S. Circle Dr.",
+    "city": "Colorado Springs",
+    "zip": "80906",
+    "phone": "719-635-1215",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.791249,
+     38.795041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - Kelly Johnson",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1070 Kelly Johnson Blvd.",
+    "city": "Colorado Springs",
+    "zip": "80920",
+    "phone": "719-531-9173",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.805792,
+     38.947075
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - Monaco",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "6435 E. Hampden Ave.",
+    "city": "Denver",
+    "zip": "80222",
+    "phone": "720-974-0546",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.914518,
+     39.654159
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - Powers",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "2655 Waynoka Pl.",
+    "city": "Colorado Springs",
+    "zip": "80915",
+    "phone": "719-570-9223",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.716093,
+     38.869188
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill - West",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "2304 W. Colorado Ave.",
+    "city": "Colorado Springs",
+    "zip": "80904",
+    "phone": "719-633-8794",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.–6 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.85971,
+     38.845777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Arvada - Lake Arbor",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "7547 W. 80th Ave.",
+    "city": "Arvada",
+    "zip": "80003",
+    "phone": "303-456-8988",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.08013,
+     39.843389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Arvada - McIntyre",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "6340 McIntyre Pkwy.",
+    "city": "Arvada",
+    "zip": "80007",
+    "phone": "720-961-5075",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.168414,
+     39.81025
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Aurora - Belleview",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "14400 E. Belleview Ave.",
+    "city": "Aurora",
+    "zip": "80015",
+    "phone": "720-870-5196",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.820709,
+     39.623398
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Aurora - Havana & Colfax",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "10590 E. Colfax Ave.",
+    "city": "Aurora",
+    "zip": "80010",
+    "phone": "303-364-6385",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Everyday: 10 a.m.– 8 p.m.; Donation Hours: Everyday: 10 a.m.– 8 p.m.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.864944,
+     39.739187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Aurora - Iliff",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "15509 E. Iliff Ave.",
+    "city": "Aurora",
+    "zip": "80013",
+    "phone": "303-745-4481",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.807397,
+     39.676242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Aurora - Tower",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "18355 E. 35th Pl.",
+    "city": "Aurora",
+    "zip": "80011",
+    "phone": "720-262-9830",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
     "county": "Adams"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.024929,
-     39.821895
+     -104.773966,
+     39.766045
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Boulder",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1741 28th Street",
+    "city": "Boulder",
+    "zip": "80301",
+    "phone": "303-494-5145",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.25971,
+     40.018822
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Brighton",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1034 S 8th Ave",
+    "city": "Brighton",
+    "zip": "80601",
+    "phone": "720-502-0500",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.812158,
+     39.970465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Broomfield",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "4775 W. 121st Ave.",
+    "city": "Broomfield",
+    "zip": "80020",
+    "phone": "303-202-3040",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Broomfield"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.048853,
+     39.916225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Castle Rock",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "335 Barranca Dr.",
+    "city": "Castle Rock",
+    "zip": "80104",
+    "phone": "720-492-1961",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.858117,
+     39.406803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Cañon City",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "910 Main St.",
+    "city": "Cañon City",
+    "zip": "81212",
+    "phone": "719-275-7160",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Fremont"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.234794,
+     38.442972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center & Administrative Offices - Co. Springs - Garden of the Gods",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1460 Garden of the Gods Rd.",
+    "city": "Colorado Springs",
+    "zip": "80907",
+    "phone": "719-635-4483",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site); Goodwill Career Development Center (job training and placement; administers ReHire Colorado)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 8 a.m.–5 p.m.; Office Hours: Monday–Friday: 8 a.m.–5 p.m.",
+    "rehire_colorado": "Yes (Career Development Center)",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.853926,
+     38.898486
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Aurora - Smoky Hill",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "22880 E. Smoky Hill Rd.",
+    "city": "Aurora",
+    "zip": "80016",
+    "phone": "720-870-2311",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.–5 p.m.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.721321,
+     39.600697
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Boulder",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "3043 Walnut Street",
+    "city": "Boulder",
+    "zip": "80301",
+    "phone": "720-508-8844",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.–5 p.m.",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.253043,
+     40.020694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Centennial",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "8168 S. Holly St.",
+    "city": "Centennial",
+    "zip": "80122",
+    "phone": "720-489-3065",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.–5 p.m.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.922459,
+     39.567997
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Centennial",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "3270 Centennial Blvd.",
+    "city": "Colorado Springs",
+    "zip": "80907",
+    "phone": "719-628-4894",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.– 8:30 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.848569,
+     38.878172
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Clifton",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "569 32 Rd, Suite 8B",
+    "city": "Clifton",
+    "zip": "81520",
+    "phone": "719-723-8012",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.–5 p.m.",
+    "county": "Mesa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.462847,
+     39.086688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Co. Springs - West",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "2307 W. Colorado Ave.",
+    "city": "Colorado Springs",
+    "zip": "80904",
+    "phone": "719-633-8794",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.– 5 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.860238,
+     38.845518
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Denver - Clayton St.",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "575 Clayton St.",
+    "city": "Denver",
+    "zip": "80206",
+    "phone": "303-270-0167",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.–5 p.m.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.95619,
+     39.725398
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Evergreen",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1250 Bergen Pkwy., B-115",
+    "city": "Evergreen",
+    "zip": "80439",
+    "phone": "303-670-7167",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.–5 p.m.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.357857,
+     39.691073
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Donation Center - Highlands Ranch",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "9579 S. University Blvd., Suite 250",
+    "city": "Highlands Ranch",
+    "zip": "80126",
+    "phone": "303-470-2915",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill donation center (social enterprise site)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Donation Centers",
+    "hours": "Donation Hours: Daily: 9 a.m.–5 p.m.",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.94062,
+     39.541667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Durango",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1230 Escalante Dr.",
+    "city": "Durango",
+    "zip": "81303",
+    "phone": "970-422-4363",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "La Plata"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.861561,
+     37.228114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Englewood - Broadway",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "4160 S. Broadway",
+    "city": "Englewood",
+    "zip": "80110",
+    "phone": "303-781-8511",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.98741,
+     39.641273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Falcon",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "7520 Falcon Mkt Pl.",
+    "city": "Falcon",
+    "zip": "80831",
+    "phone": "719-715-0500",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.61176,
+     38.942868
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Fort Collins",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "315 Pavilion Lane",
+    "city": "Fort Collins",
+    "zip": "80525",
+    "phone": "970-223-1042",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.072913,
+     40.526224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Fort Morgan",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1000 E. Platte Ave.",
+    "city": "Fort Morgan",
+    "zip": "80701",
+    "phone": "970-542-8010",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Morgan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.787744,
+     40.253723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Fountain",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "6725 Camden Blvd.",
+    "city": "Fountain",
+    "zip": "80817",
+    "phone": "719-392-5744",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.740721,
+     38.745077
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Golden",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "17722 S. Golden Rd.",
+    "city": "Golden",
+    "zip": "80401",
+    "phone": "303-271-9991",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.20023,
+     39.740596
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Grand Junction",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "630 24 1/2 Rd.",
+    "city": "Grand Junction",
+    "zip": "81505",
+    "phone": "970-243-1745",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Mesa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.597987,
+     39.096236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Greeley",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "2510 47th Ave.",
+    "city": "Greeley",
+    "zip": "80634",
+    "phone": "970-576-3175",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.754695,
+     40.39678
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Highlands Ranch",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "8585 S. Poplar Way",
+    "city": "Highlands Ranch",
+    "zip": "80130",
+    "phone": "720-943-2100",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.907708,
+     39.561257
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Lafayette",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "555 W. South Boulder Rd.",
+    "city": "Lafayette",
+    "zip": "80026",
+    "phone": "720-287-5855",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m..",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.096922,
+     39.988703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Lakeside",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "5825 W. 44th Ave.",
+    "city": "Denver",
+    "zip": "80212",
+    "phone": "303-234-8411",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.059652,
+     39.777845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Lakewood - Wadsworth",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1450 S. Wadsworth Blvd.",
+    "city": "Lakewood",
+    "zip": "80226",
+    "phone": "303-987-3678",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.080846,
+     39.690258
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Littleton - Coal Mine",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "6710 S. Pierce St.",
+    "city": "Littleton",
+    "zip": "80128",
+    "phone": "303-904-8804",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.070788,
+     39.593759
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Littleton - County Line",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "161 W. County Line Rd.",
+    "city": "Littleton",
+    "zip": "80129",
+    "phone": "303-738-2152",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.990416,
+     39.56723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Littleton - Simms",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "11561 W. Hialeah Pl.",
+    "city": "Littleton",
+    "zip": "80127",
+    "phone": "303-904-6804",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.12779,
+     39.623733
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Loveland",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "935 E. Eisenhower Blvd.",
+    "city": "Loveland",
+    "zip": "80537",
+    "phone": "970-593-1032",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.065122,
+     40.408198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Montrose",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "1601 Oxbow Drive, Ste. 320",
+    "city": "Montrose",
+    "zip": "81401",
+    "phone": "970-538-5545",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Montrose"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.864007,
+     38.447665
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Monument",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "15821 Jackson Creek Pkwy.",
+    "city": "Monument",
+    "zip": "80132",
+    "phone": "719-481-5697",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.847449,
+     39.064284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Outlet Store & Administrative Offices - Federal",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "6850 Federal Blvd.",
+    "city": "Denver",
+    "zip": "80221",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill outlet store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers); Goodwill Career Development Center (job training and placement; administers ReHire Colorado)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Outlet World",
+    "hours": "Shopping Hours: Monday–Saturday: 8 a.m. - 8 p.m.; Sunday: 9 a.m. - 6 p.m.",
+    "rehire_colorado": "Yes (Career Development Center)",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.023642,
+     39.820959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Outlet Store - Co. Springs",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "2855 S. Academy Blvd.",
+    "city": "Colorado Springs",
+    "zip": "80916",
+    "phone": "719-635-8929",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill outlet store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Outlet World",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.–7 p.m.; Sunday: 11 a.m.–5 p.m.; Donation Hours: Daily: 8:30 a.m.–5 p.m.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.755354,
+     38.790491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Outlet Store - Denver",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "4355 Kearney St.",
+    "city": "Denver",
+    "zip": "80216",
+    "phone": "720-496-2195",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill outlet store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Outlet World",
+    "hours": "Shopping Hours: Monday–Saturday: 8 a.m.–8 p.m.; Sunday: 9 a.m.–6 p.m.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.91914,
+     39.777242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Outlet Store - Englewood",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "3155 S. Platte River Dr.",
+    "city": "Englewood",
+    "zip": "80010",
+    "phone": "303-953-3483",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill outlet store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Outlet World",
+    "hours": "Shopping Hours: Monday–Saturday: 8 a.m.–8 p.m.; Sunday: 9 a.m.–6 p.m.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.004391,
+     39.658279
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Parker",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "11236 S. Pikes Peak Dr.",
+    "city": "Parker",
+    "zip": "80138",
+    "phone": "303-840-1004",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.761871,
+     39.512393
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Pueblo",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "3610 Dillon Dr.",
+    "city": "Pueblo",
+    "zip": "81008",
+    "phone": "719-545-0173",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Daily: 9 a.m.– 10 p.m.; Donation Hours: Daily: 8 a.m. – 8:30 p.m.",
+    "county": "Pueblo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.605682,
+     38.305008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Thornton",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "770 E. 104th Ave.",
+    "city": "Thornton",
+    "zip": "80233",
+    "phone": "720-929-0835",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.975095,
+     39.883977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Goodwill Woodland Park",
+    "category": "Social Enterprises and Transitional Employment",
+    "address": "101 Paradise Lodge Ln.",
+    "city": "Woodland Park",
+    "zip": "80863",
+    "phone": "719-687-9534",
+    "website": "https://goodwillcolorado.org/shop/locations/",
+    "services": "Goodwill retail store (social enterprise: store revenue funds Goodwill's job training; hires people facing barriers)",
+    "source": "Goodwill of Colorado locations map (goodwillcolorado.org)",
+    "source_url": "https://goodwillcolorado.org/shop/locations/",
+    "geocode": "source (Goodwill map)",
+    "verified": "On Goodwill of Colorado's own locations map, downloaded 2026-12-02",
+    "retrieved": "2026-12-02",
+    "organization": "Goodwill of Colorado",
+    "site_type": "Goodwill Stores",
+    "hours": "Shopping Hours: Monday–Saturday: 9 a.m.– 9 p.m.; Sunday: 9 a.m.– 8 p.m.; Donation Hours: Monday–Saturday: 8 a.m. – 8:30 p.m.; Sunday: 9 a.m.– 7 p.m.",
+    "county": "Teller"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.043548,
+     38.982369
     ]
    }
   },
@@ -155,10 +1853,10 @@
     "zip": "80205",
     "website": "https://www.coloradogives.org/organization/MileHighWorkShop",
     "services": "Employment social enterprise and job training for people facing barriers (incl. recovery, reentry)",
-    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: ColoradoGives; Second Chance Business Coalition listing",
+    "source": "CO Attorney General Reentry Report (2021); address: ColoradoGives; Second Chance Business Coalition listing",
     "source_url": "https://www.coloradogives.org/organization/MileHighWorkShop",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-02",
     "county": "Denver"
    },
    "geometry": {
@@ -179,10 +1877,10 @@
     "zip": "80223",
     "website": "https://womensbeanproject.com/",
     "services": "Full-time paid transitional jobs for women facing barriers",
-    "source": "CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: own website",
+    "source": "Rose Community Foundation handout (2024); address: own website",
     "source_url": "https://womensbeanproject.com/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-02",
     "county": "Denver"
    },
    "geometry": {

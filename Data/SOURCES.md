@@ -5,7 +5,7 @@
 
 Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Development Ecosystem: Proposed statewide GIS categories* (Gateway2Work). Built 2026-11-13.
 
-**Totals:** 22 layers built, **1,247 mapped locations**. 1 layer is documented but not yet built (L21). L12 was retired on 2026-11-30 and its 3 sites moved into L14. L17 was removed on 2026-12-01, to be rebuilt.
+**Totals:** 22 layers built, **1,310 mapped locations**. L21 was removed on 2026-12-01 (covered by L1, L25, L10 and L2). L12 was retired on 2026-11-30 and its 3 sites moved into L14. L17 was removed on 2026-12-01, to be rebuilt.
 
 > **The framework's own caveat applies:** *"This is a proposed classification framework, not a verified statewide inventory. Organization participation, service areas, and current program status should be confirmed before GIS publication."* Every record carries its source so it can be checked.
 
@@ -37,19 +37,19 @@ Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Dev
 | 18 | Adult Education & GED | Adult_Education_and_GED_Programs.geojson | 36 | **Yes** | CDE Adult Education Initiatives "Find a Program" map | [18](sources/18_Adult_Education.md) |
 | 19 | Human Services Departments | Human_Services_Departments.geojson | 79 offices (64 counties + 2 tribes) | **Yes** (official CDHS county list, copied by project staff 2026-12-01) | CDHS "Contact your county human services department" | [19](sources/19_Human_Services.md) |
 | 20 | Community & Faith-Based Orgs | Community_and_Faith_Based_Organizations.geojson | 13 | No | Role-based selection from verified L10/L15 records | [20](sources/20_Community_and_Faith_Based.md) |
-| 21 | Staffing & Second-Chance Employers | *not built* | — | No | See L1 and L25; plan in write-up | [19/21](sources/19_and_21_NOT_YET_BUILT.md) |
+| 21 | Staffing & Second-Chance Employers | *removed 2026-12-01* | — | No official list | Covered by L25 (social enterprises), L1 (recovery-friendly employers), L10 (WAGEES) and L2 (workforce centers) | [21](sources/21_Staffing_and_Second_Chance_REMOVED.md) |
 | 22 | Legal Aid & Record Sealing | Legal_Aid_and_Record_Sealing.geojson | 12 | No | Colorado Legal Services office list | [22](sources/22_Legal_Aid.md) |
 | 23 | Community Mental Health & Disability Employment | Community_Mental_Health_Providers.geojson | 17 | Roster | CBHC provider-by-county list + provider sites | [23](sources/23_Community_Mental_Health.md) |
-| 24 | Veterans Employment & Reentry | Veterans_Employment_and_Reentry.geojson | 36 | **Yes** | VA VAST database (via HIFLD) + VA Regional Office | [24](sources/24_Veterans.md) |
-| 25 | Social Enterprises & Transitional Employment | Social_Enterprises_and_Transitional_Employment.geojson | 8 | No | AG Reentry Report, RCF handout; organization sites | [25](sources/25_Social_Enterprises.md) |
+| 24 | Veterans Services (all VA facilities) | Veterans_Employment_and_Reentry.geojson | 41 | **Yes** (VA's own pages, read 2026-12-01) | va.gov health care location lists (Eastern CO, Western CO, Cheyenne, New Mexico), Vet Center pages, Denver benefits office, cem.va.gov national cemeteries | [24](sources/24_Veterans.md) |
+| 25 | Social Enterprises & Transitional Employment | Social_Enterprises_and_Transitional_Employment.geojson | 66 | Partial (Goodwill: **Yes**, own map) | All 59 Goodwill of Colorado locations (Goodwill's own map); ReHire Colorado partners (CDHS page, copied 2026-12-02): Catholic Charities Pueblo, CEO Denver & Colorado Springs; Bayaud, Women's Bean Project, Mile High WorkShop, Bridge House | [25](sources/25_Social_Enterprises.md) |
 
 ## How locations were found (`geocode` property)
 | Method | Count | Meaning |
 |---|---|---|
-| Source coordinates | 506 | Supplied by the dataset itself (SAMHSA, IPEDS, VA, BOP) or HIFLD facility-footprint centroids (prisons and jails, each checked against a Census geocode) |
-| `census-rooftop` | 681 | U.S. Census Bureau geocoder, exact address match |
-| `census-nonexact` | 1 | Census geocoder, best of several candidates |
-| `osm-nominatim` | 37 | OpenStreetMap, matched the house number (used only when Census failed) |
+| Source coordinates | 531 | Supplied by the dataset itself (SAMHSA, IPEDS, VA, BOP, Goodwill) or HIFLD facility-footprint centroids (prisons and jails, each checked against a Census geocode) |
+| `census-rooftop` | 716 | U.S. Census Bureau geocoder, exact address match |
+| `census-nonexact` | 2 | Census geocoder, best of several candidates |
+| `osm-nominatim` | 39 | OpenStreetMap, matched the house number (used only when Census failed) |
 | approximate | 20 | `osm-street-approx` (on the right street, no house number) and town or ZIP centers for places with no physical location |
 | `manual` | 2 | Hand-set and explained in the write-up |
 

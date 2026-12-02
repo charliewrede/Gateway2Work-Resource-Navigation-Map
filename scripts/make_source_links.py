@@ -31,10 +31,10 @@ LAYERS = [
     (18, "Adult Education and GED Programs", "Adult_Education_and_GED_Programs", "18_Adult_Education.md"),
     (19, "Human Services Departments", "Human_Services_Departments", "19_Human_Services.md"),
     (20, "Community and Faith-Based Organizations", "Community_and_Faith_Based_Organizations", "20_Community_and_Faith_Based.md"),
-    (21, "Staffing Agencies / Second-Chance Employers", None, "19_and_21_NOT_YET_BUILT.md"),
+    (21, "Staffing Agencies / Second-Chance Employers (removed 2026-12-01, covered by L1, L25, L10, L2)", None, "21_Staffing_and_Second_Chance_REMOVED.md"),
     (22, "Legal Aid and Record Sealing", "Legal_Aid_and_Record_Sealing", "22_Legal_Aid.md"),
     (23, "Community Mental Health Providers", "Community_Mental_Health_Providers", "23_Community_Mental_Health.md"),
-    (24, "Veterans Employment and Reentry", "Veterans_Employment_and_Reentry", "24_Veterans.md"),
+    (24, "Veterans Services (all VA facilities)", "Veterans_Employment_and_Reentry", "24_Veterans.md"),
     (25, "Social Enterprises and Transitional Employment", "Social_Enterprises_and_Transitional_Employment", "25_Social_Enterprises.md"),
 ]
 
@@ -56,6 +56,7 @@ for num, title, layer, writeup in LAYERS:
     out.append("")
     if layer is None:
         out += ["**Retired** - its sites are now in Layer 14 (see the write-up)." if "retired" in title
+                else "**Removed** - covered by other layers (see the write-up)." if "removed" in title and "covered" in title
                 else "**Removed** - to be rebuilt from a registered apprenticeship source (see the write-up)." if "removed" in title
                 else "**Not built yet** - see the write-up for why and what is needed.", ""]
         continue

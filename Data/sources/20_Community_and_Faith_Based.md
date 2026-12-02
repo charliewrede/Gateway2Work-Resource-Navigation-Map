@@ -1,6 +1,6 @@
 # Layer 20 — Community-Based and Faith-Based Organizations
 
-**Output:** `Data/Community_and_Faith_Based_Organizations.geojson` (13 organizations) · **Build script:** `scripts/build_20_25.py` · **Built:** 2026-11-13
+**Output:** `Data/Community_and_Faith_Based_Organizations.geojson` (13 organizations) · **Build script:** `scripts/build_20_community_faith.py` · **Built:** 2026-11-13
 
 ## 1. How this layer was built
 There's no statewide dataset of community and faith-based job-readiness organizations. The TSRG framework says categories **are not mutually exclusive**, so this layer is a **role-based selection of organizations already verified in other layers**. **No new or unverified records were added.** Each feature keeps its original source and address, and gains:

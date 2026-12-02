@@ -1,6 +1,14 @@
-# Layers 19 and 21 — not built yet (and why)
+# Layer 21 — Staffing Agencies and Second-Chance Employers (REMOVED 2026-12-01)
 
-> **Update 2026-12-01: Layer 19 is now built** from the official CDHS county list. See [19_Human_Services.md](19_Human_Services.md). The Layer 19 section below records why it wasn't built on 2026-11-13. **Layer 21 is still not built.**
+> **Removed from the map plan on 2026-12-01 (project decision).** It was never built. With the sources available, it would only repeat other layers or rely on unverified lists:
+> - **Employers that hire people with barriers:** Layer 25 (Social Enterprises & Transitional Employment).
+> - **Employers open to people in recovery:** Layer 1 (Recovery-Friendly Employers, official state program).
+> - **Connection to jobs:** Layer 10 (WAGEES reentry partners) and Layer 2 (Workforce Centers).
+> - **Staffing agencies:** Colorado does not license general staffing agencies, so no official list exists. Commercial "felon-friendly" lists are unverified and were not used.
+>
+> **Revisit only if** a program list of employers that have actually hired people leaving prison becomes available, such as the WAGEES / LCCL "first chance" employer network (funded by the Attorney General and CDOC in 2021, not published).
+>
+> The research below dates from 2026-11-13. Layer 19 was built on 2026-12-01; see [19_Human_Services.md](19_Human_Services.md).
 
 Both layers were researched on 2026-11-13. **No GeoJSON was created**, because no verifiable source could be downloaded, and padding the layers with unverified records would undermine the rest of the map.
 

@@ -374,6 +374,7 @@ export const POPUP_LAYOUT = {
         cities_with_residences: "Cities with Certified Residences", office_note: "About This Address",
         certifier_list: "Certified Operator List",
         programs: "Programs (2-1-1)", agency: "Agency",
+        organization: "Organization", site_type: "Site Type", rehire_colorado: "ReHire Colorado",
         po_box_only: "PO Box Only", org_type: "Organization Type", area_served: "Area Served",
         mailing_address: "Mailing Address", tdd: "TDD", employer_phone: "Employer Phone",
         employer_fax: "Employer Fax", job_hotline: "Job Hotline", appointment_note: "Note",
@@ -425,8 +426,8 @@ export const LAYERS = [
     { file: "Community_and_Faith_Based_Organizations.geojson", label: "Community & Faith-Based Organizations (L20)",   group: "Community Supports", color: "#7B1FA2", shape: "circle", visible: false },
     { file: "Legal_Aid_and_Record_Sealing.geojson",           label: "Legal Aid & Record Sealing (L22)",              group: "Community Supports", color: "#00838F", shape: "book", visible: false },
 
-    // L19 (Human Services Departments) and L21 (Staffing & Second-Chance
-    // Employers) are not built yet: see Data/sources/19_and_21_NOT_YET_BUILT.md
+    // L21 (Staffing & Second-Chance Employers) was removed 2026-12-01 (covered by L1, L25, L10, L2):
+    // see Data/sources/21_Staffing_and_Second_Chance_REMOVED.md
 
     // ---- More examples (remove the // to use) -------------------------------
     //

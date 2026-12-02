@@ -3,7 +3,7 @@
 Every source and link behind the map points, in framework order (layers 1-25).
 Generated from the GeoJSON by `scripts/make_source_links.py`; do not edit by hand.
 For how each source was found, checked and corrected, open the layer's write-up.
-**Totals:** 1247 points, 151 distinct source/link pairs across 23 built layers.
+**Totals:** 1310 points, 166 distinct source/link pairs across 23 built layers.
 
 
 ## 1. Recovery-Friendly Employers
@@ -297,10 +297,10 @@ Write-up: [sources/20_Community_and_Faith_Based.md](sources/20_Community_and_Fai
 | 10 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/community-partners/the-empowerment-program/](https://wageesco.org/community-partners/the-empowerment-program/) | 1 | The Empowerment Program (women only) |
 | 11 | Colorado WAGEES Community Partners roster (wageesco.org, LCCL) | [https://wageesco.org/community-partners/the-pinon-project/](https://wageesco.org/community-partners/the-pinon-project/) | 1 | The Pinon Project |
 
-## 21. Staffing Agencies / Second-Chance Employers
-Write-up: [sources/19_and_21_NOT_YET_BUILT.md](sources/19_and_21_NOT_YET_BUILT.md)
+## 21. Staffing Agencies / Second-Chance Employers (removed 2026-12-01, covered by L1, L25, L10, L2)
+Write-up: [sources/21_Staffing_and_Second_Chance_REMOVED.md](sources/21_Staffing_and_Second_Chance_REMOVED.md)
 
-**Not built yet** - see the write-up for why and what is needed.
+**Removed** - covered by other layers (see the write-up).
 
 ## 22. Legal Aid and Record Sealing
 Write-up: [sources/22_Legal_Aid.md](sources/22_Legal_Aid.md)
@@ -323,28 +323,43 @@ Write-up: [sources/23_Community_Mental_Health.md](sources/23_Community_Mental_He
 | 3 | CBHC provider-by-county list; main-office address from NPI registry practice address - CONFIRM (other listings: 185 Suttle St, 281 Sawyer Dr) | [https://www.cbhc.org/find-services/behavioral-health-providers/](https://www.cbhc.org/find-services/behavioral-health-providers/) | 1 | Axis Health System (not a CBHC member) |
 | 4 | CBHC provider-by-county list; main-office address from WAGEES partner page | [https://www.cbhc.org/find-services/behavioral-health-providers/](https://www.cbhc.org/find-services/behavioral-health-providers/) | 1 | Servicios de La Raza (behavioral health) |
 
-## 24. Veterans Employment and Reentry
+## 24. Veterans Services (all VA facilities)
 Write-up: [sources/24_Veterans.md](sources/24_Veterans.md)
 
-`Veterans_Employment_and_Reentry.geojson` - 36 points, 2 source(s)
+`Veterans_Employment_and_Reentry.geojson` - 41 points, 16 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023) | [https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0](https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0) | 35 | (all points in this group) |
-| 2 | va.gov Denver VA Regional Benefit Office page; Colorado Division of Veterans Affairs (phone) | [https://www.va.gov/denver-va-regional-benefit-office/](https://www.va.gov/denver-va-regional-benefit-office/) | 1 | Denver VA Regional Benefit Office (Veteran Readiness & Employment, VR&E) |
+| 1 | U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page | [https://www.va.gov/eastern-colorado-health-care/locations/](https://www.va.gov/eastern-colorado-health-care/locations/) | 19 | (all points in this group) |
+| 2 | U.S. Department of Veterans Affairs, VA Western Colorado Health Care locations page | [https://www.va.gov/western-colorado-health-care/locations/](https://www.va.gov/western-colorado-health-care/locations/) | 5 | (all points in this group) |
+| 3 | U.S. Department of Veterans Affairs, VA Cheyenne Health Care locations page | [https://www.va.gov/cheyenne-health-care/locations/](https://www.va.gov/cheyenne-health-care/locations/) | 4 | (all points in this group) |
+| 4 | U.S. Department of Veterans Affairs, Boulder Vet Center page | [https://www.va.gov/boulder-vet-center/](https://www.va.gov/boulder-vet-center/) | 1 | Boulder Vet Center |
+| 5 | U.S. Department of Veterans Affairs, Colorado Springs Vet Center page | [https://www.va.gov/colorado-springs-vet-center/](https://www.va.gov/colorado-springs-vet-center/) | 1 | Colorado Springs Vet Center |
+| 6 | U.S. Department of Veterans Affairs, Denver VA Regional Benefit Office page | [https://www.va.gov/denver-va-regional-benefit-office/](https://www.va.gov/denver-va-regional-benefit-office/) | 1 | Denver VA Regional Benefit Office |
+| 7 | U.S. Department of Veterans Affairs, Denver Vet Center page | [https://www.va.gov/denver-vet-center/](https://www.va.gov/denver-vet-center/) | 1 | Denver Vet Center |
+| 8 | U.S. Department of Veterans Affairs, Fort Collins Vet Center page | [https://www.va.gov/fort-collins-vet-center/](https://www.va.gov/fort-collins-vet-center/) | 1 | Fort Collins Vet Center |
+| 9 | U.S. Department of Veterans Affairs, Grand Junction Vet Center page | [https://www.va.gov/grand-junction-vet-center/](https://www.va.gov/grand-junction-vet-center/) | 1 | Grand Junction Vet Center |
+| 10 | U.S. Department of Veterans Affairs, National Cemetery Administration, Fort Logan National Cemetery page | [https://www.cem.va.gov/cems/nchp/ftlogan.asp](https://www.cem.va.gov/cems/nchp/ftlogan.asp) | 1 | Fort Logan National Cemetery |
+| 11 | U.S. Department of Veterans Affairs, National Cemetery Administration, Fort Lyon National Cemetery page | [https://www.cem.va.gov/cems/nchp/ftlyon.asp](https://www.cem.va.gov/cems/nchp/ftlyon.asp) | 1 | Fort Lyon National Cemetery |
+| 12 | U.S. Department of Veterans Affairs, National Cemetery Administration, Pikes Peak National Cemetery page | [https://www.cem.va.gov/cems/nchp/pikespeak.asp](https://www.cem.va.gov/cems/nchp/pikespeak.asp) | 1 | Pikes Peak National Cemetery |
+| 13 | U.S. Department of Veterans Affairs, Pueblo Vet Center page | [https://www.va.gov/pueblo-vet-center/](https://www.va.gov/pueblo-vet-center/) | 1 | Pueblo Vet Center |
+| 14 | U.S. Department of Veterans Affairs, VA Community Living Center Locations list; address from VA VAST | [https://www.va.gov/Geriatrics/docs/VA_Community_Living_Center_Locations.pdf](https://www.va.gov/Geriatrics/docs/VA_Community_Living_Center_Locations.pdf) | 1 | Pueblo VA Community Living Center |
+| 15 | U.S. Department of Veterans Affairs, VA Eastern Colorado news release (lists the Homeless Domiciliary at Valor Point); address from VA VAST | [https://www.va.gov/eastern-colorado-health-care/news-releases/va-rocky-mountain-network-announces-new-healthcare-system-director-duane-gill-brings-leadership-proven/](https://www.va.gov/eastern-colorado-health-care/news-releases/va-rocky-mountain-network-announces-new-healthcare-system-director-duane-gill-brings-leadership-proven/) | 1 | Valor Point Homeless Domiciliary (VA) |
+| 16 | U.S. Department of Veterans Affairs, VA New Mexico Health Care locations page | [https://www.va.gov/new-mexico-health-care/locations/](https://www.va.gov/new-mexico-health-care/locations/) | 1 | Durango VA Clinic |
 
 ## 25. Social Enterprises and Transitional Employment
 Write-up: [sources/25_Social_Enterprises.md](sources/25_Social_Enterprises.md)
 
-`Social_Enterprises_and_Transitional_Employment.geojson` - 8 points, 7 source(s)
+`Social_Enterprises_and_Transitional_Employment.geojson` - 66 points, 8 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: own website | [https://goodwillcolorado.org/](https://goodwillcolorado.org/) | 2 | Goodwill of Colorado - Colorado Springs; Goodwill of Colorado - Denver (ReHire Colorado administrator) |
-| 2 | CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: ColoradoGives; Second Chance Business Coalition listing | [https://www.coloradogives.org/organization/MileHighWorkShop](https://www.coloradogives.org/organization/MileHighWorkShop) | 1 | Mile High WorkShop |
-| 3 | CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: GuideStar, ColoradoGives, NPI registry agree | [https://www.bayaudenterprises.org/](https://www.bayaudenterprises.org/) | 1 | Bayaud Enterprises |
-| 4 | CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: Remerg; findhelp; Women's Directory | [https://www.ceoworks.org/locations/colorado-springs](https://www.ceoworks.org/locations/colorado-springs) | 1 | Center for Employment Opportunities (CEO) - Colorado Springs |
-| 5 | CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: Second Chance Business Coalition; SkillPlum ETPL | [https://www.ceoworks.org/locations/denver](https://www.ceoworks.org/locations/denver) | 1 | Center for Employment Opportunities (CEO) - Denver |
-| 6 | CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: WAGEES partner page | [https://boulderbridgehouse.org/](https://boulderbridgehouse.org/) | 1 | Bridge House Ready to Work - Boulder |
-| 7 | CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024) / news; address: own website | [https://womensbeanproject.com/](https://womensbeanproject.com/) | 1 | Women's Bean Project |
+| 1 | Goodwill of Colorado locations map (goodwillcolorado.org) | [https://goodwillcolorado.org/shop/locations/](https://goodwillcolorado.org/shop/locations/) | 59 | (all points in this group) |
+| 2 | CDHS ReHire Colorado partner list (copied 2026-12-02); address from CEO's Colorado Springs location page | [https://www.ceoworks.org/locations/colorado-springs](https://www.ceoworks.org/locations/colorado-springs) | 1 | Center for Employment Opportunities (CEO) - Colorado Springs |
+| 3 | CDHS ReHire Colorado partner list (copied 2026-12-02); address from CEO's Denver location page | [https://www.ceoworks.org/locations/denver](https://www.ceoworks.org/locations/denver) | 1 | Center for Employment Opportunities (CEO) - Denver |
+| 4 | CDHS ReHire Colorado partner list (copied 2026-12-02); address from ccsoco.org contact page | [https://www.ccsoco.org/contact](https://www.ccsoco.org/contact) | 1 | Catholic Charities, Diocese of Pueblo (ReHire Colorado) |
+| 5 | CO Attorney General Reentry Report (2021) / Rose Community Foundation handout (2024); address: GuideStar, ColoradoGives, NPI registry agree | [https://www.bayaudenterprises.org/](https://www.bayaudenterprises.org/) | 1 | Bayaud Enterprises |
+| 6 | CO Attorney General Reentry Report (2021); address: ColoradoGives; Second Chance Business Coalition listing | [https://www.coloradogives.org/organization/MileHighWorkShop](https://www.coloradogives.org/organization/MileHighWorkShop) | 1 | Mile High WorkShop |
+| 7 | Rose Community Foundation handout (2024); address: own website | [https://womensbeanproject.com/](https://womensbeanproject.com/) | 1 | Women's Bean Project |
+| 8 | WAGEES partner page | [https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/](https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/) | 1 | Bridge House Ready to Work - Boulder |
 

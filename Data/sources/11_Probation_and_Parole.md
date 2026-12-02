@@ -24,7 +24,7 @@ No GIS dataset. Two official rosters:
   - **Montrose:** the page gives ZIP 81414, which is Cory; Aerotech Parkway is in Montrose, 81401, which is used to locate it.
   - **Cañon City:** the page gives 110 Main St, but a CDOC RESTORE page gives 121 Main St. The map uses 110.
 - **Every parole popup** notes CDOC's instruction: if your parole agreement doesn't name an office, call CWISE at 1-800-426-9143.
-- **What changed from 2026-11-13:** the earlier version had addresses for only 4 offices, and the other 14 were placed at city centers. Now all 18 are at street addresses. **Colorado Springs moved:** the old 888 Garden of the Gods Rd came from map listings and was wrong; CDOC gives 1150 Academy Park Loop, Suite 212. "Denver" is now "Denver (Broadway)".
+- **What changed from 2026-11-13:** the earlier version had addresses for only 4 offices, and the other 14 were placed at city centers. Now all 18 are at street addresses. **Colorado Springs moved:** the old 888 Garden of the Gods Rd came from map listings and was wrong (it is the Center for Employment Opportunities office, Layer 25); CDOC gives 1150 Academy Park Loop, Suite 212. "Denver" is now "Denver (Broadway)".
 
 ## 4. Coordinates
 Probation: 51 Census + 0 OSM; Costilla (304 Main, San Luis) didn't geocode, so it's placed at the San Luis town center (`manual`, approximate). Parole: 18 by Census geocoder (exact address match).

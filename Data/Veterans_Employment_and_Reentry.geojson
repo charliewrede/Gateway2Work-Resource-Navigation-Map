@@ -5,24 +5,25 @@
    "type": "Feature",
    "properties": {
     "name": "Academy VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "4102 Pinion Drive, Suite 1552",
     "city": "USAF Academy",
     "zip": "80840",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "4102 Pinion Drive",
-    "va_station": "554QE",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-333-1507",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/academy-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.885024,
-     38.99266
+     -104.885668,
+     38.993102
     ]
    }
   },
@@ -30,49 +31,25 @@
    "type": "Feature",
    "properties": {
     "name": "Alamosa VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "622 Del Sol Drive",
     "city": "Alamosa",
     "zip": "81101",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Primary Care Community Clinic",
-    "address_note": "622 Del Sol Drive",
-    "va_station": "554GF",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-587-6800",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/alamosa-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Alamosa"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.902756,
-     37.4796
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Aurora VA Clinic",
-    "category": "Veterans Employment and Reentry",
-    "city": "Aurora",
-    "zip": "80012",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Primary Care Community Clinic",
-    "address_note": "13701 East Mississippi Avenue",
-    "va_station": "554GB",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
-    "county": "Arapahoe"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.832617,
-     39.696718
+     -105.902688,
+     37.478972
     ]
    }
   },
@@ -80,25 +57,25 @@
    "type": "Feature",
    "properties": {
     "name": "Boulder Vet Center",
-    "category": "Veterans Employment and Reentry",
-    "address": "Boulder Vet Center",
+    "category": "Veterans Services",
+    "address": "4940 Pearl East Circle, Suite 100",
     "city": "Boulder",
     "zip": "80301",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "Vet Center (readjustment counseling, employment referral)",
-    "address_note": "4999 Pearl East Circle",
-    "va_station": "0527V",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "303-440-7306",
+    "website": "https://www.va.gov/boulder-vet-center/",
+    "source": "U.S. Department of Veterans Affairs, Boulder Vet Center page",
+    "source_url": "https://www.va.gov/boulder-vet-center/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "Vet Center (readjustment counseling)",
     "county": "Boulder"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.236953,
-     40.021137
+     -105.238061,
+     40.021094
     ]
    }
   },
@@ -106,24 +83,51 @@
    "type": "Feature",
    "properties": {
     "name": "Burlington VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "1177 Rose Avenue",
     "city": "Burlington",
     "zip": "80807",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "1177 Rose Avenue",
-    "va_station": "554GI",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-346-5239",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/burlington-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Kit Carson"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -102.264865,
-     39.300928
+     -102.26472,
+     39.300941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Castle Rock VA Clinic",
+    "category": "Veterans Services",
+    "address": "3753 Dacoro Lane",
+    "city": "Castle Rock",
+    "zip": "80109",
+    "phone": "720-586-6901",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/castle-rock-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "osm-nominatim",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.877382,
+     39.400494
     ]
    }
   },
@@ -131,68 +135,44 @@
    "type": "Feature",
    "properties": {
     "name": "Colorado Springs Vet Center",
-    "category": "Veterans Employment and Reentry",
-    "address": "Colorado Springs Vet Center",
+    "category": "Veterans Services",
+    "address": "3920 North Union Blvd, Suite 310",
     "city": "Colorado Springs",
     "zip": "80907",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "Vet Center (readjustment counseling, employment referral)",
-    "address_note": "3920 N. Union Blvd",
-    "va_station": "0525V",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-471-9992",
+    "website": "https://www.va.gov/colorado-springs-vet-center/",
+    "source": "U.S. Department of Veterans Affairs, Colorado Springs Vet Center page",
+    "source_url": "https://www.va.gov/colorado-springs-vet-center/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "Vet Center (readjustment counseling)",
     "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.786752,
-     38.887002
+     -104.787239,
+     38.886483
     ]
    }
   },
   {
    "type": "Feature",
    "properties": {
-    "name": "Denver VA Clinic",
-    "category": "Veterans Employment and Reentry",
-    "address": "Physician Office Building 1",
-    "city": "Denver",
-    "zip": "80220",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Primary Care Community Clinic",
-    "address_note": "4545 East 9th Avenue",
-    "va_station": "554GJ",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
-    "county": "Denver"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -104.93458,
-     39.731061
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Denver VA Regional Benefit Office (Veteran Readiness & Employment, VR&E)",
-    "category": "Veterans Employment and Reentry",
+    "name": "Denver VA Regional Benefit Office",
+    "category": "Veterans Services",
     "address": "155 Van Gordon Street",
     "city": "Lakewood",
     "zip": "80228",
-    "phone": "303-914-5832",
-    "source": "va.gov Denver VA Regional Benefit Office page; Colorado Division of Veterans Affairs (phone)",
+    "phone": "800-827-1000",
+    "website": "https://www.va.gov/denver-va-regional-benefit-office/",
+    "source": "U.S. Department of Veterans Affairs, Denver VA Regional Benefit Office page",
     "source_url": "https://www.va.gov/denver-va-regional-benefit-office/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
-    "facility_type": "VA benefits office (VR&E Chapter 31 employment services)",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA benefits office (incl. Veteran Readiness & Employment)",
     "county": "Jefferson"
    },
    "geometry": {
@@ -207,25 +187,25 @@
    "type": "Feature",
    "properties": {
     "name": "Denver Vet Center",
-    "category": "Veterans Employment and Reentry",
-    "address": "Denver Vet Center",
-    "city": "Denver",
-    "zip": "80230",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "Vet Center (readjustment counseling, employment referral)",
-    "address_note": "7465 East First Avenue",
-    "va_station": "0504V",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
-    "county": "Denver"
+    "category": "Veterans Services",
+    "address": "4100 East Mississippi Avenue, Suite 310",
+    "city": "Glendale",
+    "zip": "80246",
+    "phone": "303-326-0645",
+    "website": "https://www.va.gov/denver-vet-center/",
+    "source": "U.S. Department of Veterans Affairs, Denver Vet Center page",
+    "source_url": "https://www.va.gov/denver-vet-center/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "Vet Center (readjustment counseling)",
+    "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.90006,
-     39.719253
+     -104.938094,
+     39.696547
     ]
    }
   },
@@ -233,24 +213,51 @@
    "type": "Feature",
    "properties": {
     "name": "Durango VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "1970 East Third Avenue, Suite 102",
     "city": "Durango",
     "zip": "81301",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "1970 East Third Avenue",
-    "va_station": "501GJ",
-    "homeless_point_of_contact": "Mark Mariglia",
-    "retrieved": "2026-11-13",
+    "phone": "970-247-2214",
+    "website": "https://www.va.gov/new-mexico-health-care/locations/durango-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA New Mexico Health Care locations page",
+    "source_url": "https://www.va.gov/new-mexico-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "La Plata"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -107.873059,
-     37.28403
+     -107.874411,
+     37.284089
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Englewood VA Clinic",
+    "category": "Veterans Services",
+    "address": "500 East Hampden Avenue, Synergy Medical Center, 310",
+    "city": "Englewood",
+    "zip": "80113",
+    "phone": "303-639-7000",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/englewood-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.981618,
+     39.653082
     ]
    }
   },
@@ -258,24 +265,25 @@
    "type": "Feature",
    "properties": {
     "name": "Evans VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "1650 Cochrane Circle, Suite 2805",
     "city": "Fort Carson",
     "zip": "80913",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "1650 Cochrane Circle",
-    "va_station": "554QD",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-526-7000",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/evans-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.801126,
-     38.719196
+     -104.797411,
+     38.720228
     ]
    }
   },
@@ -283,24 +291,25 @@
    "type": "Feature",
    "properties": {
     "name": "Fort Collins VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "2509 Research Boulevard",
     "city": "Fort Collins",
     "zip": "80526",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Multi-Specialty Community Clinic",
-    "address_note": "2509 Research Boulevard",
-    "va_station": "442GC",
-    "homeless_point_of_contact": "Tatum Webb",
-    "retrieved": "2026-11-13",
+    "phone": "970-224-1550",
+    "website": "https://www.va.gov/cheyenne-health-care/locations/fort-collins-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Cheyenne Health Care locations page",
+    "source_url": "https://www.va.gov/cheyenne-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.087951,
-     40.553874
+     -105.086319,
+     40.554055
     ]
    }
   },
@@ -308,25 +317,77 @@
    "type": "Feature",
    "properties": {
     "name": "Fort Collins Vet Center",
-    "category": "Veterans Employment and Reentry",
-    "address": "Fort Collins Vet Center",
+    "category": "Veterans Services",
+    "address": "702 West Drake Road, Building C",
     "city": "Fort Collins",
     "zip": "80526",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "Vet Center (readjustment counseling, employment referral)",
-    "address_note": "702 West Drake Road",
-    "va_station": "0543V",
-    "homeless_point_of_contact": "Tatum Webb",
-    "retrieved": "2026-11-13",
+    "phone": "970-221-5176",
+    "website": "https://www.va.gov/fort-collins-vet-center/",
+    "source": "U.S. Department of Veterans Affairs, Fort Collins Vet Center page",
+    "source_url": "https://www.va.gov/fort-collins-vet-center/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "Vet Center (readjustment counseling)",
     "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.089107,
-     40.553109
+     -105.088985,
+     40.552718
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Fort Logan National Cemetery",
+    "category": "Veterans Services",
+    "address": "4400 W Kenyon Avenue",
+    "city": "Denver",
+    "zip": "80236",
+    "phone": "303-761-0117",
+    "website": "https://www.cem.va.gov/cems/nchp/ftlogan.asp",
+    "source": "U.S. Department of Veterans Affairs, National Cemetery Administration, Fort Logan National Cemetery page",
+    "source_url": "https://www.cem.va.gov/cems/nchp/ftlogan.asp",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA national cemetery (burials and memorial benefits)",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.0437,
+     39.649601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Fort Lyon National Cemetery",
+    "category": "Veterans Services",
+    "address": "15700 County Road HH",
+    "city": "Las Animas",
+    "zip": "81054",
+    "phone": "719-391-6920",
+    "website": "https://www.cem.va.gov/cems/nchp/ftlyon.asp",
+    "source": "U.S. Department of Veterans Affairs, National Cemetery Administration, Fort Lyon National Cemetery page",
+    "source_url": "https://www.cem.va.gov/cems/nchp/ftlyon.asp",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA national cemetery (burials and memorial benefits)",
+    "county": "Bent"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.130824,
+     37.881567
     ]
    }
   },
@@ -334,24 +395,25 @@
    "type": "Feature",
    "properties": {
     "name": "Garden of the Gods VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "1365 Garden of the Gods Road, Suite 105",
     "city": "Colorado Springs",
     "zip": "80907",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "1365 Garden of the Gods Road",
-    "va_station": "554QF",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-593-5300, ext. 5399",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/garden-of-the-gods-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.85347,
-     38.896475
+     -104.853838,
+     38.896423
     ]
    }
   },
@@ -359,24 +421,25 @@
    "type": "Feature",
    "properties": {
     "name": "Glenwood Springs VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "2425 South Grand Avenue, Suite 101",
     "city": "Glenwood Springs",
     "zip": "81601",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Primary Care Community Clinic",
-    "address_note": "2425 South Grand Avenue",
-    "va_station": "575QA",
-    "homeless_point_of_contact": "Sarah Robinson",
-    "retrieved": "2026-11-13",
+    "phone": "970-945-1007",
+    "website": "https://www.va.gov/western-colorado-health-care/locations/glenwood-springs-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Western Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Garfield"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -107.325453,
-     39.527831
+     -107.325447,
+     39.527731
     ]
    }
   },
@@ -384,24 +447,25 @@
    "type": "Feature",
    "properties": {
     "name": "Golden VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "1020 Johnson Road",
     "city": "Golden",
     "zip": "80401",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Multi-Specialty Community Clinic",
-    "address_note": "1020 Johnson Road",
-    "va_station": "554GC",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "303-914-2680",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/golden-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Jefferson"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.199002,
-     39.73374
+     -105.200124,
+     39.733089
     ]
    }
   },
@@ -409,24 +473,25 @@
    "type": "Feature",
    "properties": {
     "name": "Grand Junction 28 Road VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "428 28 Road",
     "city": "Grand Junction",
     "zip": "81501",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "428 28 Road",
-    "va_station": "575QD",
-    "homeless_point_of_contact": "Sarah Robinson",
-    "retrieved": "2026-11-13",
+    "phone": "970-242-0731",
+    "website": "https://www.va.gov/western-colorado-health-care/locations/grand-junction-28-road-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Western Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -108.533661,
-     39.063922
+     -108.53364,
+     39.064079
     ]
    }
   },
@@ -434,24 +499,25 @@
    "type": "Feature",
    "properties": {
     "name": "Grand Junction VA Medical Center",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "2121 North Avenue",
     "city": "Grand Junction",
     "zip": "81501",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
+    "phone": "970-242-0731",
+    "website": "https://www.va.gov/western-colorado-health-care/locations/grand-junction-va-medical-center/",
+    "source": "U.S. Department of Veterans Affairs, VA Western Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
     "facility_type": "VA Medical Center",
-    "address_note": "2121 North Avenue",
-    "va_station": "575",
-    "homeless_point_of_contact": "Sarah Robinson",
-    "retrieved": "2026-11-13",
     "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -108.540243,
-     39.077277
+     -108.540454,
+     39.077329
     ]
    }
   },
@@ -459,25 +525,25 @@
    "type": "Feature",
    "properties": {
     "name": "Grand Junction Vet Center",
-    "category": "Veterans Employment and Reentry",
-    "address": "Grand Junction Vet Center",
+    "category": "Veterans Services",
+    "address": "561 25 Road, Suite 101",
     "city": "Grand Junction",
     "zip": "81505",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "Vet Center (readjustment counseling, employment referral)",
-    "address_note": "561 25 Road",
-    "va_station": "0526V",
-    "homeless_point_of_contact": "Sarah Robinson",
-    "retrieved": "2026-11-13",
+    "phone": "970-245-4156",
+    "website": "https://www.va.gov/grand-junction-vet-center/",
+    "source": "U.S. Department of Veterans Affairs, Grand Junction Vet Center page",
+    "source_url": "https://www.va.gov/grand-junction-vet-center/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "Vet Center (readjustment counseling)",
     "county": "Mesa"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -108.589479,
-     39.085988
+     -108.589544,
+     39.086317
     ]
    }
   },
@@ -485,24 +551,25 @@
    "type": "Feature",
    "properties": {
     "name": "Jewell VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "14400 East Jewell Avenue",
     "city": "Aurora",
     "zip": "80012",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "14400 East Jewell Avenue",
-    "va_station": "554QB",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "303-283-5400",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/jewell-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Arapahoe"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.819823,
-     39.681279
+     -104.821359,
+     39.68204
     ]
    }
   },
@@ -510,24 +577,25 @@
    "type": "Feature",
    "properties": {
     "name": "La Junta VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "1100 Carson Avenue, Suite 204",
     "city": "La Junta",
     "zip": "81050",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Primary Care Community Clinic",
-    "address_note": "1100 Carson Avenue",
-    "va_station": "554GG",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-383-5195",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/la-junta-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Otero"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -103.548806,
-     37.977564
+     -103.548769,
+     37.978858
     ]
    }
   },
@@ -535,24 +603,52 @@
    "type": "Feature",
    "properties": {
     "name": "Lamar VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "1401 South Main Street, Suite 2",
     "city": "Lamar",
     "zip": "81052",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "1401 South Main Street",
-    "va_station": "554GH",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-336-0315",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/lamar-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Prowers"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -102.618086,
-     38.075355
+     -102.618031,
+     38.075943
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lieutenant Colonel John W. Mosley VA Clinic",
+    "category": "Veterans Services",
+    "address": "21825 East Quincy Avenue",
+    "city": "Aurora",
+    "zip": "80018",
+    "phone": "303-398-6340",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/lieutenant-colonel-john-w-mosley-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-nonexact",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
+    "county": "Arapahoe",
+    "location_accuracy": "Approximate - best match among several possible addresses"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.733433,
+     39.636785
     ]
    }
   },
@@ -560,24 +656,25 @@
    "type": "Feature",
    "properties": {
     "name": "Loveland VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "5200 Hahns Peak Drive",
     "city": "Loveland",
     "zip": "80538",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Multi-Specialty Community Clinic",
-    "address_note": "5200 Hahns Peak Drive",
-    "va_station": "442GD",
-    "homeless_point_of_contact": "Tatum Webb",
-    "retrieved": "2026-11-13",
+    "phone": "970-962-4900",
+    "website": "https://www.va.gov/cheyenne-health-care/locations/loveland-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Cheyenne Health Care locations page",
+    "source_url": "https://www.va.gov/cheyenne-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.003818,
-     40.412649
+     -105.007783,
+     40.412668
     ]
    }
   },
@@ -585,25 +682,25 @@
    "type": "Feature",
    "properties": {
     "name": "Major William Edward Adams Department of Veterans Affairs Clinic",
-    "category": "Veterans Employment and Reentry",
-    "address": "Centennial Mall",
+    "category": "Veterans Services",
+    "address": "1111 West Victory Way, Centennial Mall, Suite 116",
     "city": "Craig",
     "zip": "81625",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "1111 West Victory Way",
-    "va_station": "575GB",
-    "homeless_point_of_contact": "Sarah Robinson",
-    "retrieved": "2026-11-13",
+    "phone": "970-824-6721",
+    "website": "https://www.va.gov/western-colorado-health-care/locations/major-william-edward-adams-department-of-veterans-affairs-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Western Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Moffat"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -107.560291,
-     40.514188
+     -107.560511,
+     40.514247
     ]
    }
   },
@@ -611,24 +708,25 @@
    "type": "Feature",
    "properties": {
     "name": "Montrose VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "154 Colorado Avenue, Suite 100",
     "city": "Montrose",
     "zip": "81401",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "154 Colorado Avenue",
-    "va_station": "575GA",
-    "homeless_point_of_contact": "Sarah Robinson",
-    "retrieved": "2026-11-13",
+    "phone": "970-249-7791",
+    "website": "https://www.va.gov/western-colorado-health-care/locations/montrose-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Western Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Montrose"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -107.871848,
-     38.470666
+     -107.871592,
+     38.470709
     ]
    }
   },
@@ -636,24 +734,25 @@
    "type": "Feature",
    "properties": {
     "name": "Northern Colorado VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "4575 Byrd Drive",
     "city": "Loveland",
     "zip": "80538",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Multi-Specialty Community Clinic",
-    "address_note": "4575 Byrd Drive",
-    "va_station": "442GE",
-    "homeless_point_of_contact": "Tatum Webb",
-    "retrieved": "2026-11-13",
+    "phone": "970-593-3300",
+    "website": "https://www.va.gov/cheyenne-health-care/locations/northern-colorado-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Cheyenne Health Care locations page",
+    "source_url": "https://www.va.gov/cheyenne-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.995925,
-     40.442218
+     -104.994621,
+     40.44627
     ]
    }
   },
@@ -661,24 +760,25 @@
    "type": "Feature",
    "properties": {
     "name": "PFC Floyd K. Lindstrom Department of Veterans Affairs Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "3141 Centennial Boulevard",
     "city": "Colorado Springs",
     "zip": "80907",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Multi-Specialty Community Clinic",
-    "address_note": "3141 Centennial Boulevard",
-    "va_station": "554GE",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-327-5660",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/pfc-floyd-k-lindstrom-department-of-veterans-affairs-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.845359,
-     38.874135
+     -104.842289,
+     38.870142
     ]
    }
   },
@@ -686,24 +786,51 @@
    "type": "Feature",
    "properties": {
     "name": "PFC James Dunn VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "4776 Eagleridge Circle",
     "city": "Pueblo",
     "zip": "81008",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Multi-Specialty Community Clinic",
-    "address_note": "4776 Eagleridge Circle",
-    "va_station": "554GD",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-553-1000",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/pfc-james-dunn-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.619215,
-     38.323352
+     -104.618442,
+     38.322732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pikes Peak National Cemetery",
+    "category": "Veterans Services",
+    "address": "10545 Drennan Road",
+    "city": "Colorado Springs",
+    "zip": "80925",
+    "phone": "719-391-6920",
+    "website": "https://www.cem.va.gov/cems/nchp/pikespeak.asp",
+    "source": "U.S. Department of Veterans Affairs, National Cemetery Administration, Pikes Peak National Cemetery page",
+    "source_url": "https://www.cem.va.gov/cems/nchp/pikespeak.asp",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA national cemetery (burials and memorial benefits)",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.640196,
+     38.780957
     ]
    }
   },
@@ -711,24 +838,23 @@
    "type": "Feature",
    "properties": {
     "name": "Pueblo VA Community Living Center",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "2600 Oakshire Lane",
     "city": "Pueblo",
     "zip": "81001",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Community Living Center",
-    "address_note": "2600 Oakshire Lane",
-    "va_station": "554A4",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "source": "U.S. Department of Veterans Affairs, VA Community Living Center Locations list; address from VA VAST",
+    "source_url": "https://www.va.gov/Geriatrics/docs/VA_Community_Living_Center_Locations.pdf",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA Community Living Center (nursing home care)",
     "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.564919,
-     38.284452
+     -104.565787,
+     38.284958
     ]
    }
   },
@@ -736,25 +862,25 @@
    "type": "Feature",
    "properties": {
     "name": "Pueblo Vet Center",
-    "category": "Veterans Employment and Reentry",
-    "address": "Pueblo Vet Center",
+    "category": "Veterans Services",
+    "address": "1515 Fortino Boulevard, Suite 130",
     "city": "Pueblo",
     "zip": "81008",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "Vet Center (readjustment counseling, employment referral)",
-    "address_note": "1515 Fortino Boulevard",
-    "va_station": "0542V",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "719-583-4058",
+    "website": "https://www.va.gov/pueblo-vet-center/",
+    "source": "U.S. Department of Veterans Affairs, Pueblo Vet Center page",
+    "source_url": "https://www.va.gov/pueblo-vet-center/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "Vet Center (readjustment counseling)",
     "county": "Pueblo"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.627516,
-     38.313036
+     -104.627317,
+     38.312529
     ]
    }
   },
@@ -762,24 +888,25 @@
    "type": "Feature",
    "properties": {
     "name": "Rocky Mountain Regional VA Medical Center",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "1700 North Wheeling Street",
     "city": "Aurora",
     "zip": "80045",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
+    "phone": "303-399-8020",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/rocky-mountain-regional-va-medical-center/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
     "facility_type": "VA Medical Center",
-    "address_note": "1700 North Wheeling Street",
-    "va_station": "554",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
     "county": "Adams"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.830952,
-     39.744506
+     -104.830923,
+     39.741411
     ]
    }
   },
@@ -787,17 +914,18 @@
    "type": "Feature",
    "properties": {
     "name": "Salida VA Clinic",
-    "category": "Veterans Employment and Reentry",
+    "category": "Veterans Services",
+    "address": "920 Rush Drive",
     "city": "Salida",
     "zip": "81201",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
+    "phone": "719-539-8666",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/salida-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "920 Rush Drive",
-    "va_station": "554QC",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "Chaffee"
    },
    "geometry": {
@@ -811,76 +939,103 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Union Boulevard VA Clinic",
-    "category": "Veterans Employment and Reentry",
-    "address": "Premier Health Plaza",
+    "name": "Space Center VA Clinic",
+    "category": "Veterans Services",
+    "address": "565 Space Center Drive, Suite 130",
     "city": "Colorado Springs",
-    "zip": "80907",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "3920 North Union Boulevard",
-    "va_station": "554GK",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "zip": "80915",
+    "phone": "719-638-5000",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/space-center-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "osm-nominatim",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
     "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.787491,
-     38.887668
+     -104.726763,
+     38.840198
     ]
    }
   },
   {
    "type": "Feature",
    "properties": {
-    "name": "Valor Point VA Domiciliary",
-    "category": "Veterans Employment and Reentry",
+    "name": "Sterling VA Clinic",
+    "category": "Veterans Services",
+    "address": "100 College Avenue, Northeastern Junior College, Hays Student Center, 2nd Floor",
+    "city": "Sterling",
+    "zip": "80751",
+    "phone": "307-778-7550, ext. 13816",
+    "website": "https://www.va.gov/cheyenne-health-care/locations/sterling-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Cheyenne Health Care locations page",
+    "source_url": "https://www.va.gov/cheyenne-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
+    "status_note": "Inside Northeastern Junior College, Hays Student Center, 2nd floor",
+    "county": "Logan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.197466,
+     40.63685
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Union Boulevard VA Clinic",
+    "category": "Veterans Services",
+    "address": "3920 North Union Boulevard, Premier Health Plaza",
+    "city": "Colorado Springs",
+    "zip": "80907",
+    "phone": "719-327-5660",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/union-boulevard-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.787239,
+     38.886483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Valor Point Homeless Domiciliary (VA)",
+    "category": "Veterans Services",
+    "address": "7350 West Eastman Place",
     "city": "Lakewood",
     "zip": "80227",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Domiciliary Residential Rehabilitation (incl. homeless veterans)",
-    "address_note": "7350 West Eastman Place",
-    "va_station": "554BU",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado news release (lists the Homeless Domiciliary at Valor Point); address from VA VAST",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/news-releases/va-rocky-mountain-network-announces-new-healthcare-system-director-duane-gill-brings-leadership-proven/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA residential treatment for veterans experiencing homelessness (40 beds)",
     "county": "Jefferson"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -105.077763,
-     39.659151
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Western Colorado VA Mobile Clinic",
-    "category": "Veterans Employment and Reentry",
-    "city": "Grand Junction",
-    "zip": "81501",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "2121 North Avenue",
-    "va_station": "575QE",
-    "homeless_point_of_contact": "Sarah Robinson",
-    "retrieved": "2026-11-13",
-    "county": "Mesa"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -108.540252,
-     39.077269
+     -105.078497,
+     39.658283
     ]
    }
   },
@@ -888,25 +1043,26 @@
    "type": "Feature",
    "properties": {
     "name": "York Street VA Clinic",
-    "category": "Veterans Employment and Reentry",
-    "address": "Community Resource & Referral Center (CRRC)",
+    "category": "Veterans Services",
+    "address": "3836 York Street, Community Resource & Referral Center (CRRC)",
     "city": "Denver",
     "zip": "80205",
-    "source": "U.S. Dept. of Veterans Affairs VAST database via HIFLD VHA Medical Facilities (May 2023)",
-    "source_url": "https://services2.arcgis.com/VFLAJVozK0rtzQmT/arcgis/rest/services/Veterans_Health_Administration_Medical_Facilities/FeatureServer/0",
-    "geocode": "source (VA VAST)",
-    "facility_type": "VA Other Outpatient Clinic",
-    "address_note": "3836 York Street",
-    "va_station": "554QA",
-    "homeless_point_of_contact": "Jen Daly",
-    "retrieved": "2026-11-13",
+    "phone": "303-294-5600",
+    "website": "https://www.va.gov/eastern-colorado-health-care/locations/york-street-va-clinic/",
+    "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado Health Care locations page",
+    "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
+    "geocode": "census-rooftop",
+    "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
+    "retrieved": "2026-12-01",
+    "facility_type": "VA health clinic",
+    "status_note": "Community Resource & Referral Center (CRRC): walk-in help for homeless and at-risk veterans",
     "county": "Denver"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -104.959712,
-     39.769569
+     -104.959665,
+     39.770003
     ]
    }
   }

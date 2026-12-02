@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Goodwill of Colorado Locations</name>
+    <description>All Goodwill of Colorado Locations</description>
+    <Style id="icon-1899-DB4436-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-DB4436-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-DB4436">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-DB4436-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-DB4436-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-503-DB4436-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-503-DB4436-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="16" xunits="pixels" y="32" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1.1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-503-DB4436">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-503-DB4436-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-503-DB4436-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Goodwill Stores</name>
+      <Placemark>
+        <name>Goodwill Arvada - Lake Arbor</name>
+        <description><![CDATA[7547 W. 80th Ave.<br>Arvada, CO 80003<br>303-456-8988<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours: <br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.0801299,39.843389,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Arvada - McIntyre</name>
+        <description><![CDATA[6340 McIntyre Pkwy.<br>Arvada, CO 80007<br>720-961-5075<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.168414,39.81025,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Aurora - Belleview</name>
+        <description><![CDATA[14400 E. Belleview Ave.<br>Aurora, CO 80015<br>720-870-5196<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.820709,39.623398,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Goodwill Aurora - Havana & Colfax]]></name>
+        <description><![CDATA[10590 E. Colfax Ave.<br>Aurora, CO 80010<br>303-364-6385<br><br>Shopping Hours<br>Everyday: 10 a.m.– 8 p.m.<br><br>Donation Hours:<br>Everyday: 10 a.m.– 8 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.864944,39.739187,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Aurora - Iliff</name>
+        <description><![CDATA[15509 E. Iliff Ave.<br>Aurora, CO 80013<br>303-745-4481<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.807397,39.676242,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Aurora - Tower</name>
+        <description><![CDATA[18355 E. 35th Pl.<br>Aurora, CO 80011<br>720-262-9830<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.773966,39.766045,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Boulder</name>
+        <description><![CDATA[1741 28th Street<br>Boulder, CO 80301<br>303-494-5145<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.2597099,40.0188223,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Brighton</name>
+        <description><![CDATA[1034 S 8th Ave <br>Brighton, CO 80601<br>720-502-0500<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.8121579,39.9704654,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Broomfield</name>
+        <description><![CDATA[4775 W. 121st Ave.<br>Broomfield, CO 80020<br>303-202-3040<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.0488534,39.9162254,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Cañon City</name>
+        <description><![CDATA[910 Main St.<br>Cañon City, CO 81212<br>719-275-7160<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.234794,38.442972,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Castle Rock</name>
+        <description><![CDATA[335 Barranca Dr.<br>Castle Rock, CO 80104<br>720-492-1961<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.858117,39.406803,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill - Austin Bluffs</name>
+        <description><![CDATA[4158 Austin Bluffs Pkwy.<br>Colorado Springs, CO 80918<br>719-266-8155<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.7545644,38.8932627,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill  - Circle</name>
+        <description><![CDATA[2007 S. Circle Dr.<br>Colorado Springs, CO 80906<br>719-635-1215<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.791249,38.795041,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill - Kelly Johnson</name>
+        <description><![CDATA[1070 Kelly Johnson Blvd.<br>Colorado Springs, CO 80920<br>719-531-9173<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.805792,38.947075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill - Powers</name>
+        <description><![CDATA[2655 Waynoka Pl.<br>Colorado Springs, CO 80915<br>719-570-9223<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.716093,38.869188,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill  - West</name>
+        <description><![CDATA[2304 W. Colorado Ave.<br>Colorado Springs, CO 80904<br>719-633-8794<br><br>Shopping Hours<br>Daily: 9 a.m.–6 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.8597101,38.8457766,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill  - Archer</name>
+        <description><![CDATA[21 S. Broadway<br>Denver, CO 80209<br>303-722-1440<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.987963,39.715948,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill - Bear Valley</name>
+        <description><![CDATA[3100 S. Sheridan Blvd. #J<br>Denver, CO 80227<br>720-287-5125<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.0481876,39.6554647,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill - Central Park (formerly Stapleton)</name>
+        <description><![CDATA[7797 E. 36 Ave.<br>Denver, CO 80238<br>720-287-5179<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.8975208,39.7677861,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill - Cherry Creek (Leetsdale)</name>
+        <description><![CDATA[5000 Leetsdale Dr.<br>Denver, CO 80222<br>303-321-8798<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.929184,39.707446,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill - Monaco</name>
+        <description><![CDATA[6435 E. Hampden Ave.<br>Denver, CO 80222<br>720-974-0546<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.9145179,39.6541591,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Durango</name>
+        <description><![CDATA[1230 Escalante Dr.<br>Durango, CO 81303<br>970-422-4363<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -107.861561,37.2281138,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Englewood - Broadway</name>
+        <description><![CDATA[4160 S. Broadway<br>Englewood, CO 80110<br>303-781-8511<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.98741,39.641273,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Falcon</name>
+        <description><![CDATA[7520 Falcon Mkt Pl.<br>Falcon, CO 80831<br>719-715-0500<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.61176,38.942868,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Fort Collins</name>
+        <description><![CDATA[Store & Donation Center <br>315 Pavilion Lane<br>Ft. Collins, CO 80525<br>970-223-1042<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.072913,40.5262239,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Fort Morgan</name>
+        <description><![CDATA[1000 E. Platte Ave.<br>Fort Morgan, CO 80701<br>970-542-8010<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -103.787744,40.253723,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Fountain</name>
+        <description><![CDATA[6725 Camden Blvd.<br>Fountain, CO 80817<br>719-392-5744<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.740721,38.745077,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Golden</name>
+        <description><![CDATA[17722 S. Golden Rd.<br>Golden, CO 80401<br>303-271-9991<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.2002296,39.7405958,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Grand Junction</name>
+        <description><![CDATA[630 24 1/2 Rd.<br>Grand Junction, CO 81505<br>970-243-1745<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -108.597987,39.096236,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Greeley</name>
+        <description><![CDATA[2510 47th Ave.<br>Greeley, CO 80634<br>970-576-3175<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.7546952,40.3967805,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Highlands Ranch</name>
+        <description><![CDATA[8585 S. Poplar Way<br>Highlands Ranch, CO 80130<br>720-943-2100<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.9077078,39.5612567,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Lafayette</name>
+        <description><![CDATA[555 W. South Boulder Rd.<br>Lafayette, CO 80026<br>720-287-5855<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m..]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.0969224,39.9887028,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Lakeside</name>
+        <description><![CDATA[5825 W. 44th Ave.<br>Denver, CO 80212<br>303-234-8411<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.0596519,39.7778446,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Lakewood - Wadsworth</name>
+        <description><![CDATA[1450 S. Wadsworth Blvd.<br>Lakewood, CO 80226<br>303-987-3678<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.080846,39.690258,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Littleton - Coal Mine</name>
+        <description><![CDATA[6710 S. Pierce St.<br>Littleton, CO 80128<br>303-904-8804<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.070788,39.5937586,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Littleton - County Line</name>
+        <description><![CDATA[161 W. County Line Rd.<br>Littleton, CO 80129<br>303-738-2152<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.990416,39.56723,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Littleton - Simms</name>
+        <description><![CDATA[11561 W. Hialeah Pl.<br>Littleton, CO 80127<br>303-904-6804<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.12779,39.623733,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Loveland</name>
+        <description><![CDATA[935 E. Eisenhower Blvd.<br>Loveland, CO 80537<br>970-593-1032<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.065122,40.408198,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Monument</name>
+        <description><![CDATA[15821 Jackson Creek Pkwy.<br>Monument, CO 80132<br>719-481-5697<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.8474489,39.0642838,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Pueblo</name>
+        <description><![CDATA[3610 Dillon Dr.<br>Pueblo, CO 81008<br>719-545-0173<br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.605682,38.305008,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Thornton</name>
+        <description><![CDATA[770 E. 104th Ave.<br>Thornton, CO 80233<br>720-929-0835<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.975095,39.883977,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Woodland Park</name>
+        <description><![CDATA[101 Paradise Lodge Ln.<br>Woodland Park, CO 80863<br>719-687-9534<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.043548,38.982369,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Montrose</name>
+        <description><![CDATA[1601 Oxbow Drive, Ste. 320<br>Montrose, CO 81401<br>970-538-5545 <br><br>Shopping Hours<br>Daily: 9 a.m.– 10 p.m.<br><br>Donation Hours:<br>Daily: 8 a.m. – 8:30 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -107.8640065,38.447665,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Parker</name>
+        <description><![CDATA[11236 S. Pikes Peak Dr.<br>Parker, CO 80138<br>303-840-1004<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.– 9 p.m.<br>Sunday: 9 a.m.– 8 p.m.<br><br>Donation Hours:<br>Monday–Saturday: 8 a.m. – 8:30 p.m.<br>Sunday: 9 a.m.– 7 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.761871,39.512393,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Goodwill Donation Centers</name>
+      <Placemark>
+        <name>Goodwill Donation Center - Aurora - Smoky Hill</name>
+        <description><![CDATA[22880 E. Smoky Hill Rd.<br>Aurora, CO 80016<br>720-870-2311<br><br>Donation Hours<br>Daily: 9 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.721321,39.600697,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Donation Center - Boulder</name>
+        <description><![CDATA[3043 Walnut Street<br>Boulder, CO 80301<br>720-508-8844<br><br>Donation Hours<br>Daily: 9 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.2530426,40.0206937,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Donation Center - Centennial</name>
+        <description><![CDATA[8168 S. Holly St.<br>Centennial, CO 80122<br>720-489-3065<br><br>Donation Hours<br>Daily: 9 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.922459,39.567997,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Donation Center - Clifton</name>
+        <description><![CDATA[569 32 Rd, Suite 8B<br>Clifton, CO 81520<br>719-723-8012<br><br>Donation Hours:<br>Daily: 9 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -108.4628473,39.0866883,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Goodwill Donation Center & Administrative Offices - Co. Springs - Garden of the Gods]]></name>
+        <description><![CDATA[1460 Garden of the Gods Rd.<br>Colorado Springs, CO 80907<br>719-635-4483<br><br>Donation Hours<br>Daily: 8 a.m.–5 p.m. <br><br>Office Hours<br>Monday–Friday: 8 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.8539262,38.8984865,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Donation Center - Denver - Clayton St.</name>
+        <description><![CDATA[575 Clayton St.<br>Denver, CO 80206<br>303-270-0167<br><br>Donation Hours<br>Daily: 9 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.95619,39.725398,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Donation Center - Evergreen</name>
+        <description><![CDATA[1250 Bergen Pkwy., B-115<br>Evergreen, CO 80439<br> 303-670-7167<br><br>Donation Hours:<br>Daily: 9 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.357857,39.691073,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Donation Center - Highlands Ranch</name>
+        <description><![CDATA[9579 S. University Blvd., Suite 250<br>Highlands Ranch, CO 80126<br>303-470-2915<br><br>Donation Hours<br>Daily: 9 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.9406202,39.5416671,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Donation Center - Co. Springs - West</name>
+        <description><![CDATA[2307 W. Colorado Ave.<br>Colorado Springs, CO 80904<br>719-633-8794<br><br>Donation Hours<br>Daily: 9 a.m.– 5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.860238,38.845518,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Donation Center - Centennial</name>
+        <description><![CDATA[3270 Centennial Blvd.<br>Colorado Springs, CO 80907<br><br>719-628-4894<br>Donation Hours<br>Daily: 9 a.m.– 8:30 p.m.]]></description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.8485693,38.8781715,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Outlet World</name>
+      <Placemark>
+        <name><![CDATA[Goodwill Outlet Store & Administrative Offices - Federal]]></name>
+        <description><![CDATA[6850 Federal Blvd.<br>Denver, CO 80221<br><br>Shopping Hours<br>Monday–Saturday: 8 a.m. - 8 p.m.<br>Sunday: 9 a.m. - 6 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.0236424,39.8209591,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Outlet Store - Denver</name>
+        <description><![CDATA[4355 Kearney St.<br>Denver, CO 80216<br>720-496-2195<br><br>Shopping Hours<br>Monday–Saturday: 8 a.m.–8 p.m.<br>Sunday: 9 a.m.–6 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.91914,39.777242,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Outlet Store - Englewood</name>
+        <description><![CDATA[3155 S. Platte River Dr.<br>Englewood, CO 80010<br>303-953-3483<br><br>Shopping Hours<br>Monday–Saturday: 8 a.m.–8 p.m.<br>Sunday: 9 a.m.–6 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -105.0043908,39.658279,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Goodwill Outlet Store - Co. Springs</name>
+        <description><![CDATA[2855 S. Academy Blvd.<br>Colorado Springs, CO 80916<br>719-635-8929<br><br>Shopping Hours<br>Monday–Saturday: 9 a.m.–7 p.m.<br>Sunday: 11 a.m.–5 p.m.<br><br>Donation Hours<br>Daily: 8:30 a.m.–5 p.m.]]></description>
+        <styleUrl>#icon-503-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.7553542,38.7904906,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Deja Blue Boutique</name>
+      <Placemark>
+        <name>Déjà Blue Boutique</name>
+        <description><![CDATA[303 University Blvd.<br>Denver, CO 80206<br>303-996-5668<br><br>Shopping Hours<br>Daily: 10 a.m.–7 p.m.]]></description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            -104.959815,39.721241,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
