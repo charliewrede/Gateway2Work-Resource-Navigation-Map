@@ -375,7 +375,7 @@ export const POPUP_LAYOUT = {
         certifier_list: "Certified Operator List",
         programs: "Programs (2-1-1)", agency: "Agency",
         organization: "Organization", site_type: "Site Type", rehire_colorado: "ReHire Colorado",
-        program: "Programs", program_cost: "Cost", program_info: "About This Program", capacity: "Capacity", program_phone: "Program Phone", how_to_apply: "How to Apply", population_served: "Who It Serves",
+        program: "Programs", program_cost: "Cost", program_info: "About This Program", capacity: "Capacity", program_phone: "Program Phone", campus_type: "Campus", how_to_apply: "How to Apply", population_served: "Who It Serves",
         program_url: "ETPL Program Page", etpl_name: "Name on ETPL List",
         po_box_only: "PO Box Only", org_type: "Organization Type", area_served: "Area Served",
         mailing_address: "Mailing Address", tdd: "TDD", employer_phone: "Employer Phone",

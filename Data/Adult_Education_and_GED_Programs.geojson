@@ -16,7 +16,7 @@
     "geocode": "census-rooftop",
     "program": "Adult and Family Education School District 11",
     "site_name": "Pikes Peak State College",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -41,7 +41,7 @@
     "geocode": "census-rooftop",
     "program": "Adult and Family Education School District 11",
     "site_name": "Roy J Wasson Academic Campus",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -65,7 +65,7 @@
     "geocode": "census-rooftop",
     "program": "Arapahoe/Douglas Works!",
     "site_name": "Aurora Workforce Center",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -85,10 +85,11 @@
     "city": "Aurora",
     "zip": "80010",
     "phone": "303-923-6320",
+    "website": "https://auroramhr.org/?p=17271",
     "source": "CDE 2024-28 AEFLA grantee list; address from Aurora Mental Health & Recovery program page",
     "source_url": "https://auroramhr.org/?p=17271",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "county": "Adams"
    },
    "geometry": {
@@ -114,7 +115,7 @@
     "geocode": "census-rooftop",
     "program": "Colorado Northwestern Community College",
     "site_name": "Colorado Northwestern Community College",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -136,8 +137,8 @@
     "source": "CDE 2024-28 AEFLA grantee list; address from CDE adult ed program directory (2015)",
     "source_url": "https://www.cde.state.co.us/sites/default/files/docs/cdeadult/CO%20Adult%20Ed%20Programs_9%2025%2015%20(2).pdf",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
-    "status_note": "Address from a 2015 CDE directory; confirm.",
+    "retrieved": "2026-12-10",
+    "status_note": "Address from a 2015 CDE directory; confirm. No website found (2026-12-10); other listings give a Lakewood office at 1651 Kendall St.",
     "county": "Adams",
     "location_accuracy": "Address unconfirmed - from a 2015 CDE directory"
    },
@@ -164,7 +165,7 @@
     "geocode": "census-rooftop",
     "program": "Durango Adult Education Center",
     "site_name": "Durango Adult Education Center",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -189,7 +190,7 @@
     "geocode": "census-rooftop",
     "program": "Durango Adult Education Center",
     "site_name": "Cortez Adult Education Center",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -214,7 +215,7 @@
     "geocode": "census-rooftop",
     "program": "Emily Griffith Technical College",
     "site_name": "Emily Griffith Campus",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -239,7 +240,7 @@
     "geocode": "census-rooftop",
     "program": "Emily Griffith Technical College",
     "site_name": "Project Worthmore Campus",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -264,7 +265,7 @@
     "geocode": "census-rooftop",
     "program": "Goodwill of Colorado",
     "site_name": "EXCEL center",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -289,7 +290,7 @@
     "geocode": "osm-nominatim",
     "program": "Harrison School District 2",
     "site_name": "Pikes Peak United Way Family Success Center",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -308,10 +309,11 @@
     "city": "Fort Collins",
     "zip": "80521",
     "phone": "970-498-6600",
+    "website": "https://www.larimer.gov/ewd",
     "source": "CDE 2025-29 AELA grantee list; address from larimer.gov/ewd",
     "source_url": "https://www.larimer.gov/ewd",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "county": "Larimer"
    },
    "geometry": {
@@ -337,7 +339,7 @@
     "geocode": "census-rooftop",
     "program": "Mesa County Libraries",
     "site_name": "CMU Tech",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -362,7 +364,7 @@
     "geocode": "census-rooftop",
     "program": "Mesa County Libraries",
     "site_name": "Central Library",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -387,7 +389,7 @@
     "geocode": "census-rooftop",
     "program": "Mesa County Libraries",
     "site_name": "Clifton Library",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -412,7 +414,7 @@
     "geocode": "census-rooftop",
     "program": "Metropolitan State University of Denver",
     "site_name": "Daniel C. Vallez Family Education Center",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -436,7 +438,7 @@
     "geocode": "census-rooftop",
     "program": "Metropolitan State University of Denver",
     "site_name": "Eagle Point Recreation Center",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "county": "Adams"
    },
    "geometry": {
@@ -462,7 +464,7 @@
     "geocode": "census-rooftop",
     "program": "Montrose Adult Education Center",
     "site_name": "Zion Lutheran Church (ZLC)",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -487,7 +489,7 @@
     "geocode": "census-rooftop",
     "program": "Northeastern Junior College",
     "site_name": "Knowles Hall",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -512,7 +514,7 @@
     "geocode": "census-rooftop",
     "program": "Northeastern Junior College",
     "site_name": "NJC Yuma Campus",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -537,7 +539,7 @@
     "geocode": "osm-street-approx",
     "program": "Northeastern Junior College",
     "site_name": "Phillips County Family Education Services",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
    "geometry": {
@@ -562,7 +564,7 @@
     "geocode": "census-rooftop",
     "program": "Pikes Peak Library District",
     "site_name": "Penrose Library",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "county": "El Paso"
    },
    "geometry": {
@@ -588,7 +590,7 @@
     "geocode": "census-rooftop",
     "program": "Pikes Peak Library District",
     "site_name": "Ruth Holley Library",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -613,7 +615,7 @@
     "geocode": "census-rooftop",
     "program": "SEL Tutoring",
     "site_name": "Fremont County Head Start",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -638,7 +640,7 @@
     "geocode": "census-rooftop",
     "program": "SEL Tutoring",
     "site_name": "Northside Christian Church",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -663,7 +665,7 @@
     "geocode": "census-rooftop",
     "program": "SEL Tutoring",
     "site_name": "Pueblo Workforce Center",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -688,7 +690,7 @@
     "geocode": "census-rooftop",
     "program": "Spring Institute",
     "site_name": "Aurora Central High School",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -713,7 +715,7 @@
     "geocode": "census-rooftop",
     "program": "Spring Institute",
     "site_name": "Aurora West College Prep",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -738,7 +740,7 @@
     "geocode": "census-rooftop",
     "program": "Spring Institute",
     "site_name": "Boston K-8 School",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -763,7 +765,7 @@
     "geocode": "census-rooftop",
     "program": "Spring Institute",
     "site_name": "Crawford Elementary School",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -788,7 +790,7 @@
     "geocode": "census-rooftop",
     "program": "Spring Institute",
     "site_name": "Fulton Academy of Excellence",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -813,7 +815,7 @@
     "geocode": "census-rooftop",
     "program": "Trinidad State College Adult Education Services",
     "site_name": "Huerfano County Community Center",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -838,7 +840,7 @@
     "geocode": "census-rooftop",
     "program": "Trinidad State College Adult Education Services",
     "site_name": "Trinidad State College - Latuda Hall",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -863,7 +865,7 @@
     "geocode": "census-rooftop",
     "program": "Trinidad State College Adult Education Services",
     "site_name": "Trinidad State College Classroom 203",
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -887,7 +889,7 @@
     "geocode": "census-rooftop",
     "program": "Workforce Boulder County",
     "site_name": "Workforce Boulder County",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "county": "Boulder"
    },
    "geometry": {

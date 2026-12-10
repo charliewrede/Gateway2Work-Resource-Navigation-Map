@@ -127,9 +127,17 @@ OTHER = [
   "U.S. Department of Veterans Affairs, VA Community Living Center Locations list; address from VA VAST",
   "https://www.va.gov/Geriatrics/docs/VA_Community_Living_Center_Locations.pdf"),
 ]
+# phone and web page for each (va.gov pages, 2026-12-10): Valor Point on VA's
+# Diffusion Marketplace facility page; Pueblo CLC phone on the VA Eastern
+# Colorado Geriatrics and Extended Care page.
+OTHER_CONTACT = {
+ "Valor Point VA Domiciliary": ("720-376-6100", "https://marketplace.va.gov/facilities/valor-point-domiciliary"),
+ "Pueblo VA Community Living Center": ("719-295-7260", "https://www.va.gov/eastern-colorado-health-care/programs/geriatrics-and-extended-care/"),
+}
 for key, name, ft, src, url in OTHER:
     v = vast[key]
-    add(name, v["S_ADD2"], v["S_CITY"], v["S_ZIP"], None, None, ft, src, url, fallback=(v["LON"], v["LAT"]))
+    ph, web = OTHER_CONTACT[key]
+    add(name, v["S_ADD2"], v["S_CITY"], v["S_ZIP"], ph, web, ft, src, url, fallback=(v["LON"], v["LAT"]))
 
 print("not in Colorado (left out):", "; ".join(dropped))
 write_layer("Veterans_Employment_and_Reentry.geojson", feats, probs)

@@ -23,6 +23,12 @@
   "matched": "HIFLD Prison Boundaries footprint centroid",
   "method": "manual"
  },
+ "0255 SAGE WAY, ASPEN, CO 81611": {
+  "lat": 39.223741,
+  "lon": -106.864496,
+  "matched": "255 SAGE WAY, ASPEN, CO, 81611",
+  "method": "census-rooftop"
+ },
  "0405 CASTLE CREEK ROAD, ASPEN, CO 81611": {
   "lat": 39.190904,
   "lon": -106.838254,
@@ -101,6 +107,12 @@
   "matched": "Broomfield County Health and Human Services, 100, Spader Way, Broomfield, Colorado, 80020, United States",
   "method": "osm-nominatim"
  },
+ "100 W PIKES PEAK AVENUE, COLORADO SPRINGS, CO 80903": {
+  "lat": 38.834696,
+  "lon": -104.826666,
+  "matched": "100 W PIKES PEAK AVE, COLORADO SPRINGS, CO, 80903",
+  "method": "census-rooftop"
+ },
  "100 W. BEAVER CREEK BLVD., AVON, CO 81620": {
   "lat": 39.635814,
   "lon": -106.523901,
@@ -119,6 +131,12 @@
   "matched": "100 W BENNETT AVE, CRIPPLE CREEK, CO, 80813",
   "method": "census-rooftop"
  },
+ "1000 MINNEQUA AVENUE, PUEBLO, CO 81004": {
+  "lat": 38.233155,
+  "lon": -104.622041,
+  "matched": "1000 MINNEQUA AVE, PUEBLO, CO, 81004",
+  "method": "census-rooftop"
+ },
  "1000 W 6TH STREET, PUEBLO, CO 81003": {
   "lat": 38.272141,
   "lon": -104.620725,
@@ -129,6 +147,18 @@
   "lat": 38.079817,
   "lon": -102.618425,
   "matched": "1001 S MAIN ST, LAMAR, CO, 81052",
+  "method": "census-rooftop"
+ },
+ "10035 S PEORIA STREET, LONE TREE, CO 80134": {
+  "lat": 39.535258,
+  "lon": -104.843275,
+  "matched": "10035 PEORIA ST, LONE TREE, CO, 80134",
+  "method": "census-rooftop"
+ },
+ "1004 CARBON PLACE, TRINIDAD, CO 81082": {
+  "lat": 37.163955,
+  "lon": -104.509768,
+  "matched": "1004 CARBON PL, TRINIDAD, CO, 81082",
   "method": "census-rooftop"
  },
  "1004 GRAND AVE, GLENWOOD SPRINGS, CO 81601": {
@@ -215,6 +245,12 @@
   "matched": "1023 WALNUT ST, BOULDER, CO, 80302",
   "method": "census-rooftop"
  },
+ "1026 MAXWELL STREET, COLORADO SPRINGS, CO 80906": {
+  "lat": 38.774554,
+  "lon": -104.779916,
+  "matched": "1026 MAXWELL ST, COLORADO SPRINGS, CO, 80906",
+  "method": "census-rooftop"
+ },
  "10270 S PROGRESS WAY # B, PARKER, CO 80134": {
   "lat": 39.530536,
   "lon": -104.76929,
@@ -226,6 +262,12 @@
   "lon": -104.76929,
   "matched": "10270 S PROGRESS WAY, PARKER, CO, 80134",
   "method": "census-rooftop"
+ },
+ "10280 W 55TH AVENUE, ARVADA, CO 80002": {
+  "lat": 39.796234,
+  "lon": -105.115896,
+  "matched": "10280 W 55TH LN, ARVADA, CO, 80002",
+  "method": "census-nonexact"
  },
  "103 3RD AVE., HUGO, CO 80821": {
   "lat": 39.132559,
@@ -263,16 +305,34 @@
   "matched": "1031 SANTA FE DR, DENVER, CO, 80204",
   "method": "census-rooftop"
  },
+ "1035 KIMBARK STREET, LONGMONT, CO 80501": {
+  "lat": 40.176448,
+  "lon": -105.101286,
+  "matched": "1035 KIMBARK ST, LONGMONT, CO, 80501",
+  "method": "census-rooftop"
+ },
  "1035 OSAGE STREET, DENVER, CO 80204": {
   "lat": 39.732685,
   "lon": -105.005348,
   "matched": "1035 OSAGE ST, DENVER, CO, 80204",
   "method": "census-rooftop"
  },
+ "10350 DRANSFELDT ROAD, PARKER, CO": {
+  "lat": 39.528214,
+  "lon": -104.771389,
+  "matched": "10350 DRANSFELDT RD, PARKER, CO, 80134",
+  "method": "census-rooftop"
+ },
  "10367 W CENTENNIAL RD, LITTLETON, CO 80127": {
   "lat": 39.567537,
   "lon": -105.114996,
   "matched": "10367 W CENTENNIAL RD, LITTLETON, CO, 80127",
+  "method": "census-rooftop"
+ },
+ "104 E 4TH STREET, LOVELAND, CO 80537": {
+  "lat": 40.39542,
+  "lon": -105.075781,
+  "matched": "104 E 4TH ST, LOVELAND, CO, 80537",
   "method": "census-rooftop"
  },
  "104 S CASCADE AVE, COLORADO SPRINGS, CO 80903": {
@@ -363,6 +423,30 @@
   "lat": 39.546782,
   "lon": -107.326433,
   "matched": "107 8TH ST, GLENWOOD SPRINGS, CO, 81601",
+  "method": "census-rooftop"
+ },
+ "107 DENISON PLACER RD, BRECKENRIDGE, CO": {
+  "lat": null,
+  "lon": null,
+  "matched": "",
+  "method": "unmatched"
+ },
+ "107 DENISON PLACER ROAD, BRECKENRIDGE, CO 80424": {
+  "lat": 39.5139569,
+  "lon": -106.0510817,
+  "matched": "OSM: Colorado Mountain College Breckenridge building",
+  "method": "manual"
+ },
+ "107 W 11TH STREET, DELTA, CO 81416": {
+  "lat": 38.732601,
+  "lon": -108.070846,
+  "matched": "107 W 11TH ST, DELTA, CO, 81416",
+  "method": "census-rooftop"
+ },
+ "1070 ALTON WAY, DENVER, CO 80230": {
+  "lat": 39.730572,
+  "lon": -104.883553,
+  "matched": "1070 ALTON WAY, DENVER, CO, 80230",
   "method": "census-rooftop"
  },
  "1071 COURTESY ROAD, LOUISVILLE, CO 80027": {
@@ -485,6 +569,12 @@
   "matched": "1100 CARSON AVE, LA JUNTA, CO, 81050",
   "method": "census-rooftop"
  },
+ "1100 JUDICIAL CENTER DRIVE, 3RD, BRIGHTON, CO 80601": {
+  "lat": 39.968289,
+  "lon": -104.763257,
+  "matched": "1100 JUDICIAL CENTER DR, BRIGHTON, CO, 80601",
+  "method": "census-rooftop"
+ },
  "11000 UNIVERSITY PKWY, PENSACOLA, CO 32514": {
   "lat": 30.543007,
   "lon": -87.218121,
@@ -528,6 +618,12 @@
   "method": "census-rooftop"
  },
  "11045 E LANSING CIR, ENGLEWOOD, CO": {
+  "lat": 39.549873,
+  "lon": -104.86037,
+  "matched": "11045 LANSING CIR, ENGLEWOOD, CO, 80112",
+  "method": "census-rooftop"
+ },
+ "11045 E LANSING CIRCLE, ENGLEWOOD, CO 80112": {
   "lat": 39.549873,
   "lon": -104.86037,
   "matched": "11045 LANSING CIR, ENGLEWOOD, CO, 80112",
@@ -605,6 +701,12 @@
   "matched": "1125 THREE SPRINGS BLVD, DURANGO, CO, 81301",
   "method": "census-rooftop"
  },
+ "11285 HIGHLINE DRIVE, NORTHGLENN, CO 80233": {
+  "lat": 39.901773,
+  "lon": -104.984575,
+  "matched": "11285 HIGHLINE DR, NORTHGLENN, CO, 80233",
+  "method": "census-rooftop"
+ },
  "11290 WEST ALAMEDA AVE., LAKEWOOD, CO 80226": {
   "lat": 39.710651,
   "lon": -105.124798,
@@ -621,6 +723,12 @@
   "lat": 39.754749,
   "lon": -104.987775,
   "matched": "1130 PARK AVE W, DENVER, CO, 80205",
+  "method": "census-rooftop"
+ },
+ "1130 SOUTHGATE DRIVE, WINDSOR, CO 80550": {
+  "lat": 40.410561,
+  "lon": -104.913481,
+  "matched": "1130 SOUTHGATE DR, WINDSOR, CO, 80550",
   "method": "census-rooftop"
  },
  "1130 W. WOODMEN RD., COLORADO SPRINGS, CO 80919": {
@@ -641,6 +749,12 @@
   "matched": "",
   "method": "unmatched"
  },
+ "114 BRISTLECONE DRIVE, FORT COLLINS, CO 80524": {
+  "lat": 40.60705,
+  "lon": -105.076249,
+  "matched": "114 BRISTLECONE DR, FORT COLLINS, CO, 80524",
+  "method": "census-rooftop"
+ },
  "114 LINDERMAN AVE., BUENA VISTA, CO 81211": {
   "lat": 38.840505,
   "lon": -106.132222,
@@ -651,6 +765,12 @@
   "lat": 39.734367,
   "lon": -104.998738,
   "matched": "1143 SANTA FE DR, DENVER, CO, 80204",
+  "method": "census-rooftop"
+ },
+ "115 N CAMPBELL AVENUE, HOLYOKE, CO 80734": {
+  "lat": 40.585911,
+  "lon": -102.300752,
+  "matched": "115 N CAMPBELL AVE, HOLYOKE, CO, 80734",
   "method": "census-rooftop"
  },
  "115 S PARKSIDE DRIVE, COLORADO SPRINGS, CO 80910": {
@@ -737,6 +857,12 @@
   "matched": "11600 RIDGE PKWY, BROOMFIELD, CO, 80021",
   "method": "census-rooftop"
  },
+ "1170 W ASH STREET, WINDSOR, CO 80550": {
+  "lat": 40.480736,
+  "lon": -104.919388,
+  "matched": "1170 W ASH ST, WINDSOR, CO, 80550",
+  "method": "census-rooftop"
+ },
  "11700 E 11TH AVE, AURORA, CO 80010": {
   "lat": 39.732853,
   "lon": -104.852921,
@@ -753,6 +879,12 @@
   "lat": 39.300941,
   "lon": -102.26472,
   "matched": "1177 ROSE AVE, BURLINGTON, CO, 80807",
+  "method": "census-rooftop"
+ },
+ "118 W 3RD STREET, JULESBURG, CO 80737": {
+  "lat": 40.988096,
+  "lon": -102.264228,
+  "matched": "118 W 3RD ST, JULESBURG, CO, 80737",
   "method": "census-rooftop"
  },
  "118 W. 3RD ST., JULESBURG, CO 80737": {
@@ -905,6 +1037,12 @@
   "matched": "1205 HARRISON AVE, LEADVILLE, CO, 80461",
   "method": "census-rooftop"
  },
+ "12055 W 2ND PLACE, LAKEWOOD, CO 80228": {
+  "lat": 39.718509,
+  "lon": -105.134028,
+  "matched": "12055 W 2ND PL, LAKEWOOD, CO, 80228",
+  "method": "census-rooftop"
+ },
  "1206 10TH ST, GREELEY, CO": {
   "lat": 40.422532,
   "lon": -104.698222,
@@ -915,6 +1053,12 @@
   "lat": 40.422532,
   "lon": -104.698222,
   "matched": "1206 10TH ST, GREELEY, CO, 80631",
+  "method": "census-rooftop"
+ },
+ "121 E NORTHERN AVENUE, PUEBLO, CO 81006": {
+  "lat": 38.244183,
+  "lon": -104.610513,
+  "matched": "121 E NORTHERN AVE, PUEBLO, CO, 81006",
   "method": "census-rooftop"
  },
  "121 W. 6TH ST., WALSENBURG, CO 81089": {
@@ -995,6 +1139,12 @@
   "matched": "125 HARMAN PARK DR, PAGOSA SPRINGS, CO, 81147",
   "method": "census-rooftop"
  },
+ "1250 N WILSON AVENUE, LOVELAND, CO 80537": {
+  "lat": 40.406822,
+  "lon": -105.110299,
+  "matched": "1250 N WILSON AVE, LOVELAND, CO, 80537",
+  "method": "census-rooftop"
+ },
  "12500 EAST ILIFF AVE, AURORA, CO 80014": {
   "lat": 39.674846,
   "lon": -104.842357,
@@ -1019,6 +1169,18 @@
   "matched": "126 W 5TH ST, AKRON, CO, 80720",
   "method": "census-rooftop"
  },
+ "1260 H STREET, GREELEY, CO 80631": {
+  "lat": 40.44542,
+  "lon": -104.699104,
+  "matched": "1260 H ST, GREELEY, CO, 80631",
+  "method": "census-rooftop"
+ },
+ "12650 E ARAPAHOE ROAD, CENTENNIAL, CO 80112": {
+  "lat": 39.594997,
+  "lon": -104.842107,
+  "matched": "12650 E ARAPAHOE RD, CENTENNIAL, CO, 80112",
+  "method": "census-rooftop"
+ },
  "127 E. DENVER ST., HOLYOKE, CO 80734": {
   "lat": 40.585636,
   "lon": -102.301473,
@@ -1029,6 +1191,12 @@
   "lat": 39.602323,
   "lon": -105.003046,
   "matched": "1270 W CALEY AVE, LITTLETON, CO, 80120",
+  "method": "census-rooftop"
+ },
+ "1275 CRAWFORD AVENUE, STEAMBOAT SPRINGS, CO 80487": {
+  "lat": 40.490347,
+  "lon": -106.839038,
+  "matched": "1275 CRAWFORD AVE, STEAMBOAT SPRINGS, CO, 80487",
   "method": "census-rooftop"
  },
  "12750 HWY 96 AT LANE 13, ORDWAY, CO 81034": {
@@ -1067,6 +1235,12 @@
   "matched": "1290 S POTOMAC ST, AURORA, CO, 80012",
   "method": "census-rooftop"
  },
+ "1291 CIRCLE DRIVE, BURLINGTON, CO 80807": {
+  "lat": 39.311419,
+  "lon": -102.266931,
+  "matched": "1291 CIRCLE DR, BURLINGTON, CO, 80807",
+  "method": "census-rooftop"
+ },
  "12987 CR G.6, CONEJOS, CO 81129": {
   "lat": 37.088423,
   "lon": -106.021933,
@@ -1077,6 +1251,12 @@
   "lat": 37.108394,
   "lon": -106.019607,
   "matched": "12989 CO RD J, CONEJOS, CO, 81129",
+  "method": "census-rooftop"
+ },
+ "13 W 3RD STREET, LA JUNTA, CO 81050": {
+  "lat": 37.985998,
+  "lon": -103.543946,
+  "matched": "13 W 3RD ST, LA JUNTA, CO, 81050",
   "method": "census-rooftop"
  },
  "13 W. THIRD ST., LA JUNTA, CO 81050": {
@@ -1104,6 +1284,12 @@
   "method": "census-rooftop"
  },
  "1300 N 17TH AVE, GREELEY, CO 80631": {
+  "lat": 40.449907,
+  "lon": -104.70039,
+  "matched": "1300 17TH AVE, GREELEY, CO, 80631",
+  "method": "census-rooftop"
+ },
+ "1300 N 17TH AVENUE, GREELEY, CO 80631": {
   "lat": 40.449907,
   "lon": -104.70039,
   "matched": "1300 17TH AVE, GREELEY, CO, 80631",
@@ -1143,6 +1329,12 @@
   "lat": 38.479458,
   "lon": -102.781611,
   "matched": "1307 MAIN ST, EADS, CO, 81036",
+  "method": "census-rooftop"
+ },
+ "13111 E BRIARWOOD AVENUE, CENTENNIAL, CO": {
+  "lat": 39.59308,
+  "lon": -104.835688,
+  "matched": "13111 E BRIARWOOD AVE, CENTENNIAL, CO, 80112",
   "method": "census-rooftop"
  },
  "13123 E 16TH AVE, AURORA, CO 80045": {
@@ -1325,10 +1517,22 @@
   "matched": "1401 W 17TH ST, PUEBLO, CO, 81003",
   "method": "census-rooftop"
  },
+ "1402 BLAKE AVENUE, GLENWOOD SPRINGS, CO 81601": {
+  "lat": 39.539009,
+  "lon": -107.322764,
+  "matched": "1402 BLAKE AVE, GLENWOOD SPRINGS, CO, 81601",
+  "method": "census-rooftop"
+ },
  "14044 COUNTY RD G.5, ANTONITO, CO 81120": {
   "lat": 37.079021,
   "lon": -106.004875,
   "matched": "14044 CO RD G, ANTONITO, CO, 81120",
+  "method": "census-rooftop"
+ },
+ "1407 8TH AVENUE, GREELEY, CO 80631": {
+  "lat": 40.416899,
+  "lon": -104.690979,
+  "matched": "1407 8TH AVE, GREELEY, CO, 80631",
   "method": "census-rooftop"
  },
  "1410 WEST 13TH STREET, PUEBLO, CO 81003": {
@@ -1463,6 +1667,12 @@
   "matched": "14485 E FREMONT AVE, ENGLEWOOD, CO, 80112",
   "method": "census-rooftop"
  },
+ "145 1ST STREET, FORT LUPTON, CO 80621": {
+  "lat": 40.080217,
+  "lon": -104.817509,
+  "matched": "145 1ST ST, FORT LUPTON, CO, 80621",
+  "method": "census-rooftop"
+ },
  "1450 E 62ND AVENUE, DENVER, CO 80216": {
   "lat": 39.809082,
   "lon": -104.971007,
@@ -1540,6 +1750,18 @@
   "lon": -104.815054,
   "matched": "14999 E ALAMEDA DR, AURORA, CO, 80012",
   "method": "census-nonexact"
+ },
+ "150 MERCURY VILLAGE DRIVE, DURANGO, CO 81303": {
+  "lat": 37.239458,
+  "lon": -107.868612,
+  "matched": "150 MERCURY VILLAGE DR, DURANGO, CO, 81301",
+  "method": "census-rooftop"
+ },
+ "150 MILLER RANCH ROAD, EDWARDS, CO 81632": {
+  "lat": 39.645654,
+  "lon": -106.587874,
+  "matched": "Colorado Mountain College Vail Valley, 150, Miller Ranch Road, Edwards, Eagle County, Colorado, 81632, United States",
+  "method": "osm-nominatim"
  },
  "150 N 19TH AVE, BRIGHTON, CO 80601": {
   "lat": 39.990676,
@@ -1659,6 +1881,12 @@
   "lat": 39.674826,
   "lon": -104.808112,
   "matched": "15445 E ILIFF AVE, AURORA, CO, 80013",
+  "method": "census-rooftop"
+ },
+ "155 INVERNESS DRIVE W, ENGLEWOOD, CO": {
+  "lat": 39.578909,
+  "lon": -104.87337,
+  "matched": "155 INVERNESS DR W, ENGLEWOOD, CO, 80112",
   "method": "census-rooftop"
  },
  "155 VAN GORDON STREET, LAKEWOOD, CO 80228": {
@@ -1803,6 +2031,18 @@
   "lat": 40.566886,
   "lon": -105.057858,
   "matched": "1606 S LEMAY AVE, FORT COLLINS, CO, 80525",
+  "method": "census-rooftop"
+ },
+ "1610 W LITTLETON BOULEVARD, 2ND, LITTLETON, CO 80120": {
+  "lat": 39.613192,
+  "lon": -105.00701,
+  "matched": "1610 W LITTLETON BLVD, LITTLETON, CO, 80120",
+  "method": "census-rooftop"
+ },
+ "1615 BONFORTE BOULEVARD, PUEBLO, CO 81001": {
+  "lat": 38.292957,
+  "lon": -104.591766,
+  "matched": "1615 BONFORTE BLVD, PUEBLO, CO, 81001",
   "method": "census-rooftop"
  },
  "1620 GAYLORD STREET, DENVER, CO 80206": {
@@ -2057,6 +2297,12 @@
   "matched": "1831 LEFTHAND CIR, LONGMONT, CO, 80501",
   "method": "census-rooftop"
  },
+ "18335 E 103RD AVENUE, COMMERCE CITY, CO 80022": {
+  "lat": 39.884553,
+  "lon": -104.775625,
+  "matched": "18335 E 103RD AVE, COMMERCE CITY, CO, 80022",
+  "method": "census-rooftop"
+ },
  "1845 SOUTH TOWNSEND, MONTROSE, CO 81401": {
   "lat": 38.46636,
   "lon": -107.866227,
@@ -2074,6 +2320,18 @@
   "lon": -105.197631,
   "matched": "West Colfax Avenue, Golden, Jefferson County, Colorado, 80419, United States",
   "method": "osm-street-approx"
+ },
+ "1850 CYPRESS SEMI DRIVE, COLORADO SPRINGS, CO 80921": {
+  "lat": 39.004245,
+  "lon": -104.795803,
+  "matched": "1850, Cypress Semi Drive, Colorado Springs, El Paso County, Colorado, 80921, United States",
+  "method": "osm-nominatim"
+ },
+ "1850 E EGBERT STREET, BRIGHTON, CO 80601": {
+  "lat": 39.983619,
+  "lon": -104.799815,
+  "matched": "1850 EGBERT ST, BRIGHTON, CO, 80601",
+  "method": "census-rooftop"
  },
  "1860 LINCOLN ST, DENVER, CO 80203": {
   "lat": 39.745674,
@@ -2201,6 +2459,12 @@
   "matched": "195 14TH ST, RIFLE, CO, 81650",
   "method": "census-rooftop"
  },
+ "1950 RED TAIL HAWK DRIVE, ESTES PARK, CO 80517": {
+  "lat": 40.388924,
+  "lon": -105.489963,
+  "matched": "1950 REDTAIL HAWK DR, ESTES PARK, CO, 80517",
+  "method": "census-rooftop"
+ },
  "1950 S HOLLY ST, DENVER, CO 80222": {
   "lat": 39.681303,
   "lon": -104.922195,
@@ -2220,6 +2484,12 @@
   "method": "census-rooftop"
  },
  "1969 MINER ST., SECOND, IDAHO SPRINGS, CO 80425": {
+  "lat": 39.742098,
+  "lon": -105.511806,
+  "matched": "1969 MINER ST, IDAHO SPRINGS, CO, 80452",
+  "method": "census-rooftop"
+ },
+ "1969 MINER STREET, IDAHO SPRINGS, CO 80452": {
   "lat": 39.742098,
   "lon": -105.511806,
   "matched": "1969 MINER ST, IDAHO SPRINGS, CO, 80452",
@@ -2249,7 +2519,19 @@
   "matched": "",
   "method": "unmatched"
  },
+ "20 EAGLE COUNTY DRIVE, CARBONDALE, CO 81623": {
+  "lat": 39.395541,
+  "lon": -107.089984,
+  "matched": "APPROXIMATE - El Jebel town center (street address did not geocode)",
+  "method": "manual"
+ },
  "20 EAGLE COUNTY DRIVE, EL JEBEL, CO": {
+  "lat": null,
+  "lon": null,
+  "matched": "",
+  "method": "unmatched"
+ },
+ "20 EAGLE COUNTY DRIVE, EL JEBEL, CO 81623": {
   "lat": null,
   "lon": null,
   "matched": "",
@@ -2285,6 +2567,12 @@
   "matched": "",
   "method": "unmatched"
  },
+ "200 E 18TH STREET, RIFLE, CO 81650": {
+  "lat": 39.545891,
+  "lon": -107.782396,
+  "matched": "200 18TH ST, RIFLE, CO, 81650",
+  "method": "census-rooftop"
+ },
  "200 E VIRGINIA AVE, GUNNISON COUNTY COURTHOUSE, GUNNISON, CO 81230": {
   "lat": 38.545582,
   "lon": -106.925548,
@@ -2313,6 +2601,12 @@
   "lat": 40.393721,
   "lon": -105.047294,
   "matched": "200 PERIDOT AVE, LOVELAND, CO, 80537",
+  "method": "census-rooftop"
+ },
+ "200 PLAZA DRIVE, HIGHLANDS RANCH, CO": {
+  "lat": 39.558858,
+  "lon": -104.990461,
+  "matched": "200 PLAZA DR, HIGHLANDS RANCH, CO, 80129",
   "method": "census-rooftop"
  },
  "200 S. SPRUCE STREET, GRAND JUNCTION, CO 81501": {
@@ -2501,6 +2795,12 @@
   "matched": "206 UTE ST, DELTA, CO, 81416",
   "method": "census-rooftop"
  },
+ "2070 INTERQUEST PARKWAY, COLORADO SPRINGS, CO 80921": {
+  "lat": 38.99224,
+  "lon": -104.789916,
+  "matched": "Pikes Peak State College - Rampart Range Campus, 2070, Interquest Parkway, Colorado Springs, El Paso County, Colorado, 80921, United States",
+  "method": "osm-nominatim"
+ },
  "2079 SHERMAN AVE., MONTE VISTA, CO 81144": {
   "lat": 37.574487,
   "lon": -106.12792,
@@ -2609,6 +2909,12 @@
   "matched": "2125 CURVE CT, STEAMBOAT SPRINGS, CO, 80487",
   "method": "census-rooftop"
  },
+ "2130 STOUT STREET, DENVER, CO 80205": {
+  "lat": 39.750779,
+  "lon": -104.98658,
+  "matched": "2130 STOUT ST, DENVER, CO, 80205",
+  "method": "census-rooftop"
+ },
  "2135 W CHENANGO AVENUE, LITTLETON, CO 80120": {
   "lat": 39.627835,
   "lon": -105.01354,
@@ -2631,6 +2937,12 @@
   "lat": 39.06844,
   "lon": -108.573138,
   "matched": "215 RICE ST, GRAND JUNCTION, CO, 81501",
+  "method": "census-rooftop"
+ },
+ "215 S ASH STREET, YUMA, CO 80759": {
+  "lat": 40.124154,
+  "lon": -102.725093,
+  "matched": "215 S ASH ST, YUMA, CO, 80759",
   "method": "census-rooftop"
  },
  "215 SOUTH WADSWORTH BOULEVARD, UNIT 400, SUITE 801, DENVER, CO 80226": {
@@ -2699,6 +3011,12 @@
   "matched": "219 S CHESTNUT ST, TRINIDAD, CO, 81082",
   "method": "census-rooftop"
  },
+ "2190 MILLER DRIVE, LONGMONT, CO 80501": {
+  "lat": 40.138117,
+  "lon": -105.129513,
+  "matched": "2190 MILLER DR, LONGMONT, CO, 80501",
+  "method": "census-rooftop"
+ },
  "2197 S UNIVERSITY BOULEVARD, DENVER, CO 80210": {
   "lat": 39.676722,
   "lon": -104.959465,
@@ -2751,6 +3069,12 @@
   "lat": 39.644071,
   "lon": -106.632804,
   "matched": "2205 CORDILLERA WAY, EDWARDS, CO, 81632",
+  "method": "census-rooftop"
+ },
+ "221 E 29TH STREET, LOVELAND, CO 80538": {
+  "lat": 40.421746,
+  "lon": -105.075551,
+  "matched": "221 E 29TH ST, LOVELAND, CO, 80538",
   "method": "census-rooftop"
  },
  "221 S. INTEROCEAN AVE., HOLYOKE, CO 80734": {
@@ -2843,6 +3167,12 @@
   "matched": "226 N 3RD ST, STERLING, CO, 80751",
   "method": "census-rooftop"
  },
+ "2265 LAVA LANE, ALAMOSA, CO 81101": {
+  "lat": 37.449197,
+  "lon": -105.869324,
+  "matched": "2265 LAVA LN, ALAMOSA, CO, 81101",
+  "method": "census-rooftop"
+ },
  "2271 N FRONTAGE RD W C, VAIL, CO 81657": {
   "lat": 39.628769,
   "lon": -106.420589,
@@ -2919,6 +3249,12 @@
   "lat": 39.731407,
   "lon": -105.013695,
   "matched": "2330 W MULBERRY PL, DENVER, CO, 80204",
+  "method": "census-rooftop"
+ },
+ "2356 MEADOWS BOULEVARD, CASTLE ROCK, CO": {
+  "lat": 39.402072,
+  "lon": -104.884683,
+  "matched": "2356 MEADOWS BLVD, CASTLE ROCK, CO, 80109",
   "method": "census-rooftop"
  },
  "236 MAIN STREET, LONGMONT, CO 80501": {
@@ -3131,10 +3467,28 @@
   "matched": "254 E 5TH AVE, DURANGO, CO, 81301",
   "method": "census-rooftop"
  },
+ "2555 MIDPOINT DRIVE, FORT COLLINS, CO 80525": {
+  "lat": 40.562069,
+  "lon": -105.031514,
+  "matched": "2555 MIDPOINT DR, FORT COLLINS, CO, 80525",
+  "method": "census-rooftop"
+ },
+ "2570 31ST STREET, DENVER, CO 80216": {
+  "lat": 39.77284,
+  "lon": -104.99194,
+  "matched": "2570 31ST ST, DENVER, CO, 80216",
+  "method": "census-rooftop"
+ },
  "2590 WELTON ST, DENVER, CO 80205": {
   "lat": 39.75371,
   "lon": -104.979349,
   "matched": "2590 WELTON ST, DENVER, CO, 80205",
+  "method": "census-rooftop"
+ },
+ "260 COLLEGE AVENUE, FORT LUPTON, CO 80621": {
+  "lat": 40.083905,
+  "lon": -104.782014,
+  "matched": "260 COLLEGE AVE, FORT LUPTON, CO, 80621",
   "method": "census-rooftop"
  },
  "2600 OAKSHIRE LANE, PUEBLO, CO 81001": {
@@ -3401,6 +3755,12 @@
   "matched": "2956 NORTH AVE, GRAND JUNCTION, CO, 81504",
   "method": "census-rooftop"
  },
+ "2960 9TH STREET, FORT LUPTON, CO 80621": {
+  "lat": 40.087287,
+  "lon": -104.774404,
+  "matched": "2960 9TH ST, FORT LUPTON, CO, 80621",
+  "method": "census-rooftop"
+ },
  "2960 DORY HILL ROAD, BLACK HAWK, CO 80403": {
   "lat": 39.838463,
   "lon": -105.482942,
@@ -3442,6 +3802,18 @@
   "lon": -104.983992,
   "matched": "300 E HAMPDEN AVE, ENGLEWOOD, CO, 80113",
   "method": "census-rooftop"
+ },
+ "3000 COUNTY ROAD 114, GLENWOOD SPRINGS, CO": {
+  "lat": 39.560467,
+  "lon": -107.361433,
+  "matched": "County Road 133, Glenwood Springs, Garfield County, Colorado, 81601, United States",
+  "method": "osm-street-approx"
+ },
+ "3000 COUNTY ROAD 114, GLENWOOD SPRINGS, CO 81601": {
+  "lat": 39.4701131,
+  "lon": -107.235148,
+  "matched": "OSM: Colorado Mountain College, 3000 Swoop's Loop (Spring Valley)",
+  "method": "manual"
  },
  "3000 S COLLEGE AVENUE, FORT COLLINS, CO 80525": {
   "lat": 40.5463,
@@ -3563,6 +3935,12 @@
   "matched": "310 LASHLEY ST, LONGMONT, CO, 80504",
   "method": "census-rooftop"
  },
+ "31207 KEATS WAY, EVERGREEN, CO 80439": {
+  "lat": 39.659774,
+  "lon": -105.353637,
+  "matched": "31207 KEATS WAY, EVERGREEN, CO, 80439",
+  "method": "census-rooftop"
+ },
  "3131 W 14TH AVENUE, DENVER, CO 80204": {
   "lat": 39.738349,
   "lon": -105.026771,
@@ -3639,6 +4017,12 @@
   "lat": 39.661122,
   "lon": -104.847178,
   "matched": "3176 S PEORIA ST, AURORA, CO, 80014",
+  "method": "census-rooftop"
+ },
+ "318 HAGAN STREET, STERLING, CO 80751": {
+  "lat": 40.646207,
+  "lon": -103.196247,
+  "matched": "318 HAGEN ST, STERLING, CO, 80751",
   "method": "census-rooftop"
  },
  "3190 S GRANT ST, ENGLEWOOD, CO": {
@@ -3803,6 +4187,18 @@
   "matched": "3311 LAUREL LN, CLIFTON, CO, 81520",
   "method": "census-rooftop"
  },
+ "332 N 19TH AVENUE, BRIGHTON, CO 80601": {
+  "lat": 39.992895,
+  "lon": -104.799276,
+  "matched": "332 N 19TH AVE, BRIGHTON, CO, 80601",
+  "method": "census-rooftop"
+ },
+ "333 FIEDLER AVENUE, DILLON, CO 80435": {
+  "lat": 39.627744,
+  "lon": -106.044659,
+  "matched": "Fiedler Avenue, Dillon, Summit County, Colorado, 80497, United States",
+  "method": "osm-street-approx"
+ },
  "333 M AVENUE, LIMON, CO 80828": {
   "lat": 39.265326,
   "lon": -103.69851,
@@ -3905,6 +4301,12 @@
   "matched": "3489 W 72ND AVE, WESTMINSTER, CO, 80030",
   "method": "census-rooftop"
  },
+ "349 E 9TH STREET, SALIDA, CO 81201": {
+  "lat": 38.527892,
+  "lon": -105.99546,
+  "matched": "349 E 9TH ST, SALIDA, CO, 81201",
+  "method": "census-rooftop"
+ },
  "350 LYCKMAN DRIVE, FOUNTAIN, CO 80817": {
   "lat": 38.693516,
   "lon": -104.705635,
@@ -3939,6 +4341,12 @@
   "lat": 39.765768,
   "lon": -105.085569,
   "matched": "3501 ALLISON ST, WHEAT RIDGE, CO, 80033",
+  "method": "census-rooftop"
+ },
+ "3501 S MAIN STREET, LAMAR, CO 81052": {
+  "lat": 38.058267,
+  "lon": -102.61666,
+  "matched": "3501 S MAIN ST, LAMAR, CO, 81052",
   "method": "census-rooftop"
  },
  "3501 SOUTH MAIN STREET, LAMAR, CO 81052": {
@@ -4049,10 +4457,22 @@
   "matched": "3615 ROBERTS RD, COLORADO SPRINGS, CO, 80907",
   "method": "census-rooftop"
  },
+ "3621 W 73RD AVENUE, WESTMINSTER, CO 80030": {
+  "lat": 39.829149,
+  "lon": -105.035401,
+  "matched": "3621 W 73RD AVE, WESTMINSTER, CO, 80030",
+  "method": "census-rooftop"
+ },
  "3645 WEST 112TH AVENUE, WESTMINSTER, CO 80031": {
   "lat": 39.899694,
   "lon": -105.036543,
   "matched": "3645 W 112TH AVE, WESTMINSTER, CO, 80031",
+  "method": "census-rooftop"
+ },
+ "365 W 2ND STREET, WRAY, CO 80758": {
+  "lat": 40.079754,
+  "lon": -102.225383,
+  "matched": "365 W 2ND ST, WRAY, CO, 80758",
   "method": "census-rooftop"
  },
  "3680 W. PRINCETON CIRCLE, DENVER, CO 80236": {
@@ -4060,6 +4480,12 @@
   "lon": -105.037255,
   "matched": "3680 W PRINCETON CIR, DENVER, CO, 80236",
   "method": "census-rooftop"
+ },
+ "3695 AIRPORT ROAD, RIFLE, CO 81650": {
+  "lat": 39.520637,
+  "lon": -107.734856,
+  "matched": "Colorado Mountain College - Rifle, 3695, Airport Road, Rifle, Garfield County, Colorado, 81650, United States",
+  "method": "osm-nominatim"
  },
  "3738 WEST PRINCETON CIRCLE, DENVER, CO 80236": {
   "lat": 39.63944,
@@ -4391,6 +4817,12 @@
   "matched": "420 S 14TH ST, BURLINGTON, CO, 80807",
   "method": "census-rooftop"
  },
+ "4201 E 72ND AVENUE, COMMERCE CITY, CO 80022": {
+  "lat": 39.827283,
+  "lon": -104.937916,
+  "matched": "4201 E 72ND AVE, COMMERCE CITY, CO, 80022",
+  "method": "census-rooftop"
+ },
  "422 WEST 7TH STREET, PUEBLO, CO": {
   "lat": 38.273321,
   "lon": -104.612013,
@@ -4595,10 +5027,22 @@
   "matched": "460 LINDEN CENTER DR, FORT COLLINS, CO, 80524",
   "method": "census-rooftop"
  },
+ "4600 E 48TH AVENUE, DENVER, CO 80216": {
+  "lat": 39.783353,
+  "lon": -104.935109,
+  "matched": "4600 E 48TH AVE, DENVER, CO, 80216",
+  "method": "census-rooftop"
+ },
  "4601 COLLEGE BLVD., FARMINGTON, CO 87402": {
   "lat": 36.771071,
   "lon": -108.166315,
   "matched": "4601 COLLEGE BLVD, FARMINGTON, NM, 87402",
+  "method": "census-rooftop"
+ },
+ "4616 S SHIELDS STREET, FORT COLLINS, CO 80526": {
+  "lat": 40.523052,
+  "lon": -105.096066,
+  "matched": "4616 S SHIELDS ST, FORT COLLINS, CO, 80526",
   "method": "census-rooftop"
  },
  "465 ANGLERS DR, STEAMBOAT SPRINGS, CO 80487": {
@@ -4781,6 +5225,12 @@
   "matched": "4940 PEARL EAST CIR, BOULDER, CO, 80301",
   "method": "census-rooftop"
  },
+ "495 4TH STREET, DOVE CREEK, CO 81324": {
+  "lat": 37.764998,
+  "lon": -108.911773,
+  "matched": "495 W 4TH ST, DOVE CREEK, CO, 81324",
+  "method": "census-rooftop"
+ },
  "5 W LAS VEGAS ST, COLORADO SPRINGS, CO": {
   "lat": 38.818438,
   "lon": -104.826237,
@@ -4877,6 +5327,12 @@
   "matched": "504 N 1ST ST, MONTROSE, CO, 81401",
   "method": "census-rooftop"
  },
+ "5050 W COLFAX AVENUE, DENVER, CO 80204": {
+  "lat": 39.740271,
+  "lon": -105.051504,
+  "matched": "5050 W COLFAX AVE, DENVER, CO, 80204",
+  "method": "census-rooftop"
+ },
  "5055 MARK DABLING BLVD, COLORADO SPRINGS, CO 80918": {
   "lat": 38.904214,
   "lon": -104.824181,
@@ -4931,6 +5387,24 @@
   "matched": "512 29 1/2 RD, GRAND JUNCTION, CO, 81504",
   "method": "census-rooftop"
  },
+ "51320 US HIGHWAY 50, CANON CITY, CO": {
+  "lat": null,
+  "lon": null,
+  "matched": "",
+  "method": "unmatched"
+ },
+ "51320 W HIGHWAY 50, CANON CITY, CO 81212": {
+  "lat": 38.4419587,
+  "lon": -105.2557206,
+  "matched": "OSM: Pueblo Community College (Fremont Campus)",
+  "method": "manual"
+ },
+ "51320 W US HIGHWAY 50, CA\u00d1ON CITY, CO 81212": {
+  "lat": null,
+  "lon": null,
+  "matched": "",
+  "method": "unmatched"
+ },
  "5142 SOUTH OAK WAY, LITTLETON, CO 80127": {
   "lat": 39.623231,
   "lon": -105.11985,
@@ -4977,6 +5451,12 @@
   "lat": 40.07293,
   "lon": -106.106436,
   "matched": "517 BYERS AVE, HOT SULPHUR SPRINGS, CO, 80451",
+  "method": "census-rooftop"
+ },
+ "52 VILLAGE DRIVE, PAGOSA SPRINGS, CO 81147": {
+  "lat": 37.256507,
+  "lon": -107.078051,
+  "matched": "52 VILLAGE DR, PAGOSA SPRINGS, CO, 81147",
   "method": "census-rooftop"
  },
  "5200 HAHNS PEAK DRIVE, LOVELAND, CO 80538": {
@@ -5123,6 +5603,12 @@
   "matched": "",
   "method": "unmatched"
  },
+ "5554 S PRINCE STREET, LITTLETON, CO": {
+  "lat": 39.616013,
+  "lon": -105.016102,
+  "matched": "5554 S PRINCE ST, LITTLETON, CO, 80120",
+  "method": "census-rooftop"
+ },
  "560 WEST 6TH ST., CHEYENNE WELLS, CO 80810": {
   "lat": 38.82497,
   "lon": -102.355062,
@@ -5207,6 +5693,12 @@
   "matched": "50  EVANS RD, CANON CITY, CO, 81212",
   "method": "census-rooftop"
  },
+ "5801 W ALAMEDA AVENUE, LAKEWOOD, CO 80226": {
+  "lat": 39.711228,
+  "lon": -105.060353,
+  "matched": "5801 W ALAMEDA AVE, LAKEWOOD, CO, 80226",
+  "method": "census-rooftop"
+ },
  "585 SALIDA WAY, AURORA, CO 80011": {
   "lat": 39.721055,
   "lon": -104.785721,
@@ -5219,6 +5711,12 @@
   "matched": "5880 STATE HWY 67, FLORENCE, CO, 81226",
   "method": "census-rooftop"
  },
+ "5901 MAJESTIC STREET, FREDERICK, CO 80504": {
+  "lat": 40.10954,
+  "lon": -104.944867,
+  "matched": "5901 MAJESTIC ST, FREDERICK, CO, 80504",
+  "method": "census-rooftop"
+ },
  "5933 S FAIRFIELD ST, LITTLETON, CO 80120": {
   "lat": 39.608774,
   "lon": -104.99043,
@@ -5226,6 +5724,12 @@
   "method": "census-rooftop"
  },
  "59865 HIGHWAY 285, SECOND, BAILEY, CO 80421": {
+  "lat": 39.408909,
+  "lon": -105.492778,
+  "matched": "59865 US HWY 285, BAILEY, CO, 80421",
+  "method": "census-rooftop"
+ },
+ "59865 HWY 285, BAILEY, CO 80421": {
   "lat": 39.408909,
   "lon": -105.492778,
   "matched": "59865 US HWY 285, BAILEY, CO, 80421",
@@ -5285,6 +5789,18 @@
   "matched": "605, Christy Avenue, Saguache, Saguache County, Colorado, 81149, United States",
   "method": "osm-nominatim"
  },
+ "605 MIAMI ROAD, MONTROSE, CO 81401": {
+  "lat": 38.481815,
+  "lon": -107.862571,
+  "matched": "605 MIAMI RD, MONTROSE, CO, 81401",
+  "method": "census-rooftop"
+ },
+ "606 MAIN STREET, LIMON, CO 80828": {
+  "lat": 39.263083,
+  "lon": -103.684033,
+  "matched": "606 MAIN ST, LIMON, CO, 80828",
+  "method": "census-rooftop"
+ },
  "6060 PARKWAY DR., COMMERCE CITY, CO 80022": {
   "lat": 39.805871,
   "lon": -104.930878,
@@ -5303,6 +5819,12 @@
   "matched": "6090 SMITH RD, DENVER, CO, 80216",
   "method": "census-rooftop"
  },
+ "61 W DAVIES AVENUE, LITTLETON, CO": {
+  "lat": 39.58944,
+  "lon": -104.988943,
+  "matched": "61 W DAVIES AVE N, LITTLETON, CO, 80120",
+  "method": "census-rooftop"
+ },
  "6100 SMITH ROAD, DENVER, CO 80216": {
   "lat": 39.773752,
   "lon": -104.917553,
@@ -5313,6 +5835,12 @@
   "lat": 35.464502,
   "lon": -97.622558,
   "matched": "6101 W RENO AVE, OKLAHOMA CITY, OK, 73127",
+  "method": "census-rooftop"
+ },
+ "615 RUSSELL AVENUE, WALSENBURG, CO 81089": {
+  "lat": 37.623642,
+  "lon": -104.779026,
+  "matched": "615 RUSSELL AVE, WALSENBURG, CO, 81089",
   "method": "census-rooftop"
  },
  "617 RATON, LA JUNTA, CO 81050": {
@@ -5417,6 +5945,12 @@
   "matched": "6475 BENTON ST, ARVADA, CO, 80003",
   "method": "census-rooftop"
  },
+ "650 E WALNUT STREET, ELIZABETH, CO 80107": {
+  "lat": 39.357084,
+  "lon": -104.594444,
+  "matched": "650 E WALNUT ST, ELIZABETH, CO, 80107",
+  "method": "census-rooftop"
+ },
  "650 SOUTH AVE, GRAND JUNCTION, CO 81501": {
   "lat": 39.06349,
   "lon": -108.561637,
@@ -5519,6 +6053,12 @@
   "matched": "69 EDWARDS ACCESS RD, EDWARDS, CO, 81632",
   "method": "census-rooftop"
  },
+ "690 COLORADO AVENUE, CARBONDALE, CO 81623": {
+  "lat": 39.401586,
+  "lon": -107.214034,
+  "matched": "690 COLORADO AVE, CARBONDALE, CO, 81623",
+  "method": "census-rooftop"
+ },
  "6900 COLLEGE BLVD, OVERLAND PARK, CO 66211": {
   "lat": 38.927561,
   "lon": -94.665301,
@@ -5537,6 +6077,18 @@
   "matched": "6901 LOOKOUT RD, BOULDER, CO, 80301",
   "method": "census-rooftop"
  },
+ "6904 S LIMA STREET, CENTENNIAL, CO 80112": {
+  "lat": 39.592667,
+  "lon": -104.857381,
+  "matched": "6904 S LIMA ST, CENTENNIAL, CO, 80112",
+  "method": "census-rooftop"
+ },
+ "691 E EMPIRE STREET, CORTEZ, CO 81321": {
+  "lat": 37.356107,
+  "lon": -108.576218,
+  "matched": "691 E EMPIRE ST, CORTEZ, CO, 81321",
+  "method": "census-rooftop"
+ },
  "6974 S LIMA STREET, CENTENNIAL, CO 80112": {
   "lat": 39.592022,
   "lon": -104.857147,
@@ -5547,6 +6099,12 @@
   "lat": 39.592022,
   "lon": -104.857147,
   "matched": "6974 S LIMA ST, CENTENNIAL, CO, 80112",
+  "method": "census-rooftop"
+ },
+ "700 CENTRE AVENUE, FORT COLLINS, CO 80526": {
+  "lat": 40.556657,
+  "lon": -105.089022,
+  "matched": "700 CENTRE AVE, FORT COLLINS, CO, 80526",
   "method": "census-rooftop"
  },
  "701 CAMINO DEL RIO DURANGO, CO 81301": {
@@ -5619,6 +6177,12 @@
   "lat": 38.8243,
   "lon": -104.829359,
   "matched": "709 S SIERRA MADRE ST, COLORADO SPRINGS, CO, 80903",
+  "method": "census-rooftop"
+ },
+ "710 N TAYLOR STREET, GUNNISON, CO 81230": {
+  "lat": 38.551138,
+  "lon": -106.924247,
+  "matched": "710 N TAYLOR ST, GUNNISON, CO, 81230",
   "method": "census-rooftop"
  },
  "710 WEST 4TH STREET, PUEBLO, CO": {
@@ -5699,6 +6263,12 @@
   "matched": "7251 E 49TH AVE, COMMERCE CITY, CO, 80022",
   "method": "census-rooftop"
  },
+ "7251 W 20TH STREET, GREELEY, CO 80634": {
+  "lat": 40.406916,
+  "lon": -104.797039,
+  "matched": "7251 W 20TH ST, GREELEY, CO, 80634",
+  "method": "census-rooftop"
+ },
  "728 W 4TH STREET, PUEBLO, CO 81003": {
   "lat": 38.270446,
   "lon": -104.616723,
@@ -5763,6 +6333,12 @@
   "lat": 39.580888,
   "lon": -104.829489,
   "matched": "7375 S POTOMAC ST, CENTENNIAL, CO, 80112",
+  "method": "census-rooftop"
+ },
+ "739 1ST AVENUE, MONTE VISTA, CO 81144": {
+  "lat": 37.580569,
+  "lon": -106.148939,
+  "matched": "739 1ST AVE, MONTE VISTA, CO, 81144",
   "method": "census-rooftop"
  },
  "740 W. BROADWAY ST., STERLING, CO 80751": {
@@ -5915,10 +6491,22 @@
   "matched": "7828 VANCE DR, ARVADA, CO, 80003",
   "method": "census-rooftop"
  },
+ "7828 VANCE DRIVE, ARVADA, CO 80003": {
+  "lat": 39.839185,
+  "lon": -105.079344,
+  "matched": "7828 VANCE DR, ARVADA, CO, 80003",
+  "method": "census-rooftop"
+ },
  "7921 SOUTHPARK PLAZA, LITTLETON, CO 80120": {
   "lat": 39.572324,
   "lon": -105.003707,
   "matched": "7921 SOUTHPARK WAY, LITTLETON, CO, 80120",
+  "method": "census-rooftop"
+ },
+ "80 E 1ST STREET N, CHEYENNE WELLS, CO 80810": {
+  "lat": 38.821297,
+  "lon": -102.348528,
+  "matched": "80 E 1ST ST N, CHEYENNE WELLS, CO, 80810",
   "method": "census-rooftop"
  },
  "800 CURTIS STREET 800 CURTIS, DENVER, CO 80204": {
@@ -6023,6 +6611,12 @@
   "matched": "8085 S CHESTER ST, CENTENNIAL, CO, 80112",
   "method": "census-rooftop"
  },
+ "810 E 10TH STREET, LOVELAND, CO 80537": {
+  "lat": 40.402,
+  "lon": -105.087991,
+  "matched": "810 W 10TH ST, LOVELAND, CO, 80537",
+  "method": "census-rooftop"
+ },
  "8101 E. COLFAX AVENUE, DENVER, CO 80220": {
   "lat": 39.74021,
   "lon": -104.893955,
@@ -6069,6 +6663,12 @@
   "lat": 39.751656,
   "lon": -104.985969,
   "matched": "821 22ND ST, DENVER, CO, 80205",
+  "method": "census-rooftop"
+ },
+ "821 E RAILROAD AVENUE, FORT MORGAN, CO 80701": {
+  "lat": 40.248551,
+  "lon": -103.7898,
+  "matched": "821 E RAILROAD AVE, FORT MORGAN, CO, 80701",
   "method": "census-rooftop"
  },
  "822 7TH STREET, GREELEY, CO 80631": {
@@ -6209,6 +6809,12 @@
   "matched": "870 28TH ST, GREELEY, CO, 80631",
   "method": "census-rooftop"
  },
+ "871 E 1ST STREET, AKRON, CO 80720": {
+  "lat": 40.159278,
+  "lon": -103.201664,
+  "matched": "871 E 1ST ST, AKRON, CO, 80720",
+  "method": "census-rooftop"
+ },
  "8745 COUNTY ROAD 9 SOUTH, ALAMOSA, CO 81101": {
   "lat": 37.44442,
   "lon": -105.878828,
@@ -6347,10 +6953,22 @@
   "matched": "901 US HWY 24, LEADVILLE, CO, 80461",
   "method": "census-rooftop"
  },
+ "901 S HWY 24, LEADVILLE, CO 80461": {
+  "lat": 39.251677,
+  "lon": -106.290669,
+  "matched": "901 US HWY 24, LEADVILLE, CO, 80461",
+  "method": "census-rooftop"
+ },
  "901 S. HIGHWAY 24, LEADVILLE, CO 80461": {
   "lat": 39.251677,
   "lon": -106.290669,
   "matched": "901 US HWY 24, LEADVILLE, CO, 80461",
+  "method": "census-rooftop"
+ },
+ "9075 E LOWRY BOULEVARD, DENVER, CO 80230": {
+  "lat": 39.724208,
+  "lon": -104.883376,
+  "matched": "9075 E LOWRY BLVD, DENVER, CO, 80230",
   "method": "census-rooftop"
  },
  "909 COURT ST, PUEBLO, CO 81003": {
@@ -6360,6 +6978,12 @@
   "method": "census-rooftop"
  },
  "910 S MAIN ST. YUMA, CO 80759": {
+  "lat": 40.117367,
+  "lon": -102.723968,
+  "matched": "910 S MAIN ST, YUMA, CO, 80759",
+  "method": "census-rooftop"
+ },
+ "910 S MAIN STREET, YUMA, CO 80759": {
   "lat": 40.117367,
   "lon": -102.723968,
   "matched": "910 S MAIN ST, YUMA, CO, 80759",
@@ -6412,6 +7036,12 @@
   "lon": null,
   "matched": "",
   "method": "unmatched"
+ },
+ "9235 CROWN CREST BOULEVARD, PARKER, CO": {
+  "lat": 39.550049,
+  "lon": -104.773035,
+  "matched": "9235 CROWN CREST BLVD, PARKER, CO, 80138",
+  "method": "census-rooftop"
  },
  "925 OAK STREET, SCRANTON, CO 18515": {
   "lat": 41.448292,
@@ -6495,6 +7125,18 @@
   "lat": 39.868478,
   "lon": -104.971802,
   "matched": "9471 DOROTHY BLVD, THORNTON, CO, 80229",
+  "method": "census-rooftop"
+ },
+ "9485 W COLFAX AVENUE, LAKEWOOD, CO 80215": {
+  "lat": 39.740328,
+  "lon": -105.103446,
+  "matched": "9485 W COLFAX AVE, LAKEWOOD, CO, 80215",
+  "method": "census-rooftop"
+ },
+ "95 FIRST AVENUE, MONTE VISTA, CO 81144": {
+  "lat": 37.580635,
+  "lon": -106.158,
+  "matched": "95 1ST AVE, MONTE VISTA, CO, 81144",
   "method": "census-rooftop"
  },
  "950 37TH AVENUE COURT, GREELEY, CO 80634": {
@@ -6640,6 +7282,12 @@
   "lon": -107.8766,
   "matched": "Durango, La Plata County, Colorado, United States",
   "method": "approx-city-center (OSM)"
+ },
+ "EAGLE COUNTY DRIVE, EL JEBEL, CO": {
+  "lat": null,
+  "lon": null,
+  "matched": "",
+  "method": "unmatched"
  },
  "EL JEBEL, COLORADO": {
   "lat": 39.395541,

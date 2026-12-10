@@ -76,9 +76,36 @@ PRIVATE = {   # CoreCivic prisons holding CDOC inmates under contract
  "CROWLEY COUNTY CORRECTIONAL FACILITY": ("6564 Highway 96", "https://www.corecivic.com/facilities/crowley-county-correctional-facility"),
 }
 STATUS_NOTES = {
- "RIFLE CORRECTIONAL CENTER": "Proposed for closure in state budget talks (2025); local officials opposed. Evacuated Aug 2025 due to wildfire. Confirm operating status.",
- "DELTA CORRECTIONAL CENTER": "Possible closure discussed in 2025 budget (KVNF, 2025-03-06). Confirm operating status.",
- "SKYLINE CORRECTIONAL CENTER": "Not on CDOC Mar 2025 address list; reported proposed for closure in 2025. Confirm status before publication.",
+ "RIFLE CORRECTIONAL CENTER": "Proposed for closure in 2025 budget talks; the Joint Budget Committee voted 2025-03-06 to keep Rifle and Delta open (KVNF). Evacuated Aug 2025 for the Lee Fire; inmates returned (CDOC press release). CDOC still lists it among its 19 state facilities.",
+ "DELTA CORRECTIONAL CENTER": "Possible closure discussed in 2025; the Joint Budget Committee voted 2025-03-06 to keep Delta and Rifle open (KVNF, 2025-03-06). CDOC still lists it among its facilities.",
+ "SKYLINE CORRECTIONAL CENTER": "Not on CDOC's Mar 2025 address list and proposed for closure in Jan 2025 budget talks; CDOC's facility page and Canon City facility list still show it (Dec 2026). Confirm status by phone.",
+ "FCI ENGLEWOOD CAMP": "A Dec 2024 BOP notice listed the FCI Englewood satellite camp for deactivation. Confirm whether the camp still operates.",
+}
+
+# CDOC facility web pages (2026-12-10). cdoc.colorado.gov blocks automated
+# tools, so these URLs were taken from web-search results that list the page
+# itself; where no facility page turned up, the CDOC group page is used.
+CDOC_WEB = "https://cdoc.colorado.gov/facilities/"
+WEB = {
+ "Arkansas Valley Correctional Facility": "arkansas-valley-correctional-facility",
+ "Arrowhead Correctional Center": "canon-city/arrowhead-correctional-center",
+ "Centennial Correctional Facility": "canon-city/centennial-correctional-facility",
+ "Colorado State Penitentiary": "canon-city/colorado-state-penitentiary",
+ "Colorado Territorial Correctional Facility": "canon-city/colorado-territorial-correctional-facility",
+ "Four Mile Correctional Center": "canon-city/four-mile-correctional-center",
+ "Fremont Correctional Facility": "canon-city/fremont-correctional-facility",
+ "The Beacon at Skyline Correctional Center": "canon-city/skyline-correctional-center",
+ "Denver Reception & Diagnostic Center": "denver-complex/denver-reception-diagnostic-center",
+ "Denver Women's Correctional Facility": "denver-complex/denver-womens-correctional-facility",
+ "La Vista Correctional Facility": "pueblo-campus/la-vista-correctional-facility",
+ "San Carlos Correctional Facility": "pueblo-campus",          # campus page (no facility page found)
+ "Youthful Offender System": "pueblo-campus",                  # campus page (no facility page found)
+ "Limon Correctional Facility": "limon-correctional-facility",
+ "Rifle Correctional Center": "rifle-correctional-center",
+ "Trinidad Correctional Facility": "trinidad-correctional-facility",
+ "Buena Vista Correctional Complex": "",                       # main Facilities page (no facility page found)
+ "Delta Correctional Center": "",
+ "Sterling Correctional Facility": "",
 }
 
 # Federal: BOP feed code for each HIFLD record (newer names, phones, pages)
@@ -181,6 +208,8 @@ for h in hifld:
                        website=("https://www.bop.gov" + b["url"]) if b.get("url", "").startswith("/") else b.get("url"))
             source += "; name, phone and web page from BOP locations feed"
 
+    if operator.startswith("Colorado Department") and rec["name"] in WEB:
+        rec["website"] = CDOC_WEB + WEB[rec["name"]]
     x, y = h["geometry"]["coordinates"][:2]
     check = None
     if rec["address"] and rec["address"][0].isdigit():

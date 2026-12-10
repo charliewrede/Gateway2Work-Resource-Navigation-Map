@@ -16,15 +16,15 @@
     "source_url": "https://search.211colorado.org/",
     "geocode": "census-rooftop",
     "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "agency": "Catholic Charities of Denver",
     "programs": "Shelter for Single Women",
     "eligibility": "Single women aged 18 and older",
     "area_served": "Adams, Arapahoe, Broomfield, Boulder, Denver, Douglas, Jefferson counties",
     "hours": "Monday - Thursday, 8 a.m. - 5 p.m.; Friday, 8:30 ...",
-    "county": "Denver",
     "org_type": "Faith-based",
-    "also_in_layer": "Homelessness and Housing Services"
+    "also_in_layer": "Homelessness and Housing Services",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -48,11 +48,11 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://www.coopminlc.com/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
-    "county": "Logan",
     "org_type": "Faith-based",
-    "also_in_layer": "Reentry and Transitional Services"
+    "also_in_layer": "Reentry and Transitional Services",
+    "county": "Logan"
    },
    "geometry": {
     "type": "Point",
@@ -75,10 +75,10 @@
     "source": "Address source: provider website",
     "source_url": "https://denverrescuemission.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
-    "county": "Denver",
+    "retrieved": "2026-12-10",
     "org_type": "Faith-based",
-    "also_in_layer": "Homelessness and Housing Services"
+    "also_in_layer": "Homelessness and Housing Services",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -101,10 +101,10 @@
     "source": "Address source: provider website",
     "source_url": "https://denverrescuemission.org/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
-    "county": "Larimer",
+    "retrieved": "2026-12-10",
     "org_type": "Faith-based",
-    "also_in_layer": "Homelessness and Housing Services"
+    "also_in_layer": "Homelessness and Housing Services",
+    "county": "Larimer"
    },
    "geometry": {
     "type": "Point",
@@ -128,11 +128,11 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/hazelbrook/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
-    "county": "El Paso",
     "org_type": "Community-based",
-    "also_in_layer": "Reentry and Transitional Services"
+    "also_in_layer": "Reentry and Transitional Services",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -156,11 +156,11 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/life-line-colorado/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
-    "county": "Denver",
     "org_type": "Community-based (peer mentoring)",
-    "also_in_layer": "Reentry and Transitional Services"
+    "also_in_layer": "Reentry and Transitional Services",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -184,12 +184,12 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/loaves-and-fishes/",
     "geocode": "osm-street-approx",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
-    "county": "Fremont",
-    "location_accuracy": "Approximate - on the correct street; exact building not confirmed",
     "org_type": "Faith-based",
-    "also_in_layer": "Reentry and Transitional Services"
+    "also_in_layer": "Reentry and Transitional Services",
+    "county": "Fremont",
+    "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
    "geometry": {
     "type": "Point",
@@ -213,11 +213,11 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/manna/",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
-    "county": "La Plata",
     "org_type": "Community-based (meals, reentry)",
-    "also_in_layer": "Reentry and Transitional Services"
+    "also_in_layer": "Reentry and Transitional Services",
+    "county": "La Plata"
    },
    "geometry": {
     "type": "Point",
@@ -239,12 +239,12 @@
     "source": "Address source: third-party directory (shelterlist.com) - confirm",
     "source_url": "https://www.shelterlist.com/state/colorado",
     "geocode": "census-rooftop",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "status_note": "Address from third-party directory only; confirm.",
-    "county": "Pueblo",
-    "location_accuracy": "Address unconfirmed - from a third-party shelter directory",
     "org_type": "Faith-based",
-    "also_in_layer": "Homelessness and Housing Services"
+    "also_in_layer": "Homelessness and Housing Services",
+    "county": "Pueblo",
+    "location_accuracy": "Address unconfirmed - from a third-party shelter directory"
    },
    "geometry": {
     "type": "Point",
@@ -268,11 +268,11 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/servicios-de-la-raza/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
-    "county": "Denver",
     "org_type": "Community-based (Latino services)",
-    "also_in_layer": "Reentry and Transitional Services"
+    "also_in_layer": "Reentry and Transitional Services",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -297,15 +297,15 @@
     "source_url": "https://search.211colorado.org/",
     "geocode": "census-rooftop",
     "verified": "Listed in 2-1-1 Colorado (copied by project staff 2026-12-01); address as listed by 2-1-1",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "agency": "Springs Rescue Mission",
     "programs": "Men's Shelter / Women's Shelter",
     "eligibility": "Men aged 18 and older who are experiencing homelessness",
     "area_served": "El Paso County",
     "hours": "Monday - Sunday, 8 a.m. - 4 p.m.",
-    "county": "El Paso",
     "org_type": "Faith-based",
-    "also_in_layer": "Homelessness and Housing Services"
+    "also_in_layer": "Homelessness and Housing Services",
+    "county": "El Paso"
    },
    "geometry": {
     "type": "Point",
@@ -329,11 +329,11 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/the-empowerment-program/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
-    "county": "Denver",
     "org_type": "Community-based (women)",
-    "also_in_layer": "Reentry and Transitional Services"
+    "also_in_layer": "Reentry and Transitional Services",
+    "county": "Denver"
    },
    "geometry": {
     "type": "Point",
@@ -357,11 +357,11 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/the-pinon-project/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
-    "county": "Montezuma",
     "org_type": "Community-based (family resource center)",
-    "also_in_layer": "Reentry and Transitional Services"
+    "also_in_layer": "Reentry and Transitional Services",
+    "county": "Montezuma"
    },
    "geometry": {
     "type": "Point",

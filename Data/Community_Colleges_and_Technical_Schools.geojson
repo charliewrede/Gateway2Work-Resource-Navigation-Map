@@ -18,7 +18,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 449454,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -45,13 +46,92 @@
     "school_type": "Public community/technical college",
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "ipeds_unitid": 126207,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.763415,
      40.409559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Aims Community College - Fort Lupton Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "260 College Avenue",
+    "city": "Fort Lupton",
+    "zip": "80621",
+    "website": "https://catalog.aims.edu/content.php?catoid=47&navoid=5792",
+    "source": "Aims Community College campus/locations page (college's own website)",
+    "source_url": "https://catalog.aims.edu/content.php?catoid=47&navoid=5792",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.782014,
+     40.083905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Aims Community College - Loveland Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "104 E 4th Street",
+    "city": "Loveland",
+    "zip": "80537",
+    "website": "https://www.aims.edu/locations/loveland-campus",
+    "source": "Aims Community College campus/locations page (college's own website)",
+    "source_url": "https://www.aims.edu/locations/loveland-campus",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.075781,
+     40.39542
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Aims Community College - Windsor Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "1130 Southgate Drive",
+    "city": "Windsor",
+    "zip": "80550",
+    "website": "https://www.aims.edu/locations/windsor-campus",
+    "source": "Aims Community College campus/locations page (college's own website)",
+    "source_url": "https://www.aims.edu/locations/windsor-campus",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.913481,
+     40.410561
     ]
    }
   },
@@ -72,7 +152,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 494986,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -100,13 +181,68 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 126289,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -105.018631,
      39.607505
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Arapahoe Community College - ACC at DCSD Legacy Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "10035 S Peoria Street",
+    "city": "Lone Tree",
+    "zip": "80134",
+    "phone": "303-734-3853",
+    "website": "https://www.arapahoe.edu/about-acc/locations",
+    "source": "Arapahoe Community College campus/locations page (college's own website)",
+    "source_url": "https://www.arapahoe.edu/about-acc/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.843275,
+     39.535258
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Arapahoe Community College - Sturm Collaboration Campus at Castle Rock",
+    "category": "Community Colleges and Technical Schools",
+    "address": "4500 Limelight Avenue",
+    "city": "Castle Rock",
+    "zip": "80109",
+    "phone": "303-660-3160",
+    "website": "https://www.arapahoe.edu/about-acc/locations",
+    "source": "Arapahoe Community College campus/locations page (college's own website)",
+    "source_url": "https://www.arapahoe.edu/about-acc/locations",
+    "geocode": "osm-nominatim",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.885318,
+     39.408417
     ]
    }
   },
@@ -127,7 +263,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 454810,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -154,7 +291,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 372356,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -181,7 +319,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 459277,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -208,7 +347,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 126359,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -227,11 +367,13 @@
     "city": "Grand Junction",
     "zip": "81505",
     "phone": "970-255-2600",
+    "website": "https://www.coloradomesa.edu/tech/index.html",
     "source": "Colorado Mesa University contact page; CMU Tech campus map (renamed from WCCC Aug 1, 2023)",
     "source_url": "https://www.coloradomesa.edu/campus-info/contact.html",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "school_type": "Public community/technical college",
+    "campus_type": "Main campus (IPEDS)",
     "county": "Mesa"
    },
    "geometry": {
@@ -259,7 +401,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 381699,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -286,7 +429,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 461953,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -313,7 +457,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 443632,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -340,13 +485,314 @@
     "school_type": "Public community/technical college",
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "ipeds_unitid": 126711,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -107.324441,
      39.54636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Aspen",
+    "category": "Community Colleges and Technical Schools",
+    "address": "0255 Sage Way",
+    "city": "Aspen",
+    "zip": "81611",
+    "phone": "970-925-7740",
+    "website": "https://coloradomtn.edu/campuses/aspen/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/aspen/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Pitkin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.864496,
+     39.223741
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Breckenridge",
+    "category": "Community Colleges and Technical Schools",
+    "address": "107 Denison Placer Road",
+    "city": "Breckenridge",
+    "zip": "80424",
+    "phone": "970-453-6757",
+    "website": "https://coloradomtn.edu/campuses/breckenridge-dillon/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/breckenridge-dillon/",
+    "geocode": "manual",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Summit",
+    "location_accuracy": "Approximate - placed by hand (address did not geocode; see layer write-up)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.051082,
+     39.513957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Carbondale",
+    "category": "Community Colleges and Technical Schools",
+    "address": "690 Colorado Avenue",
+    "city": "Carbondale",
+    "zip": "81623",
+    "phone": "970-963-2172",
+    "website": "https://coloradomtn.edu/campuses/carbondale/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/carbondale/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Garfield"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.214034,
+     39.401586
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Dillon",
+    "category": "Community Colleges and Technical Schools",
+    "address": "333 Fiedler Avenue",
+    "city": "Dillon",
+    "zip": "80435",
+    "phone": "970-468-5989",
+    "website": "https://coloradomtn.edu/campuses/breckenridge-dillon/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/breckenridge-dillon/",
+    "geocode": "osm-street-approx",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Summit",
+    "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.044659,
+     39.627744
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Glenwood Springs (Blake Avenue)",
+    "category": "Community Colleges and Technical Schools",
+    "address": "1402 Blake Avenue",
+    "city": "Glenwood Springs",
+    "zip": "81601",
+    "phone": "970-945-7486",
+    "website": "https://coloradomtn.edu/campuses/glenwood-springs/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/glenwood-springs/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Garfield"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.322764,
+     39.539009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Leadville",
+    "category": "Community Colleges and Technical Schools",
+    "address": "901 S Hwy 24",
+    "city": "Leadville",
+    "zip": "80461",
+    "phone": "719-486-2015",
+    "website": "https://coloradomtn.edu/campuses/leadville/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/leadville/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Lake"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.290669,
+     39.251677
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Rifle",
+    "category": "Community Colleges and Technical Schools",
+    "address": "3695 Airport Road",
+    "city": "Rifle",
+    "zip": "81650",
+    "phone": "970-625-6900",
+    "website": "https://coloradomtn.edu/campuses/rifle/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/rifle/",
+    "geocode": "osm-nominatim",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Garfield"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.734856,
+     39.520637
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Salida",
+    "category": "Community Colleges and Technical Schools",
+    "address": "349 E 9th Street",
+    "city": "Salida",
+    "zip": "81201",
+    "phone": "719-530-7900",
+    "website": "https://coloradomtn.edu/campuses/salida/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/salida/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Chaffee"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.99546,
+     38.527892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Spring Valley at Glenwood Springs",
+    "category": "Community Colleges and Technical Schools",
+    "address": "3000 County Road 114",
+    "city": "Glenwood Springs",
+    "zip": "81601",
+    "phone": "970-945-7481",
+    "website": "https://coloradomtn.edu/campuses/spring-valley/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/spring-valley/",
+    "geocode": "manual",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Garfield",
+    "location_accuracy": "Approximate - placed by hand (address did not geocode; see layer write-up)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.235148,
+     39.470113
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Steamboat Springs",
+    "category": "Community Colleges and Technical Schools",
+    "address": "1275 Crawford Avenue",
+    "city": "Steamboat Springs",
+    "zip": "80487",
+    "phone": "970-870-4444",
+    "website": "https://coloradomtn.edu/campuses/steamboat-springs/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/steamboat-springs/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Routt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.839038,
+     40.490347
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Mountain College - Vail Valley at Edwards",
+    "category": "Community Colleges and Technical Schools",
+    "address": "150 Miller Ranch Road",
+    "city": "Edwards",
+    "zip": "81632",
+    "phone": "970-569-2900",
+    "website": "https://coloradomtn.edu/campuses/vail-valley-edwards/",
+    "source": "Colorado Mountain College campus/locations page (college's own website)",
+    "source_url": "https://coloradomtn.edu/campuses/vail-valley-edwards/",
+    "geocode": "osm-nominatim",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": null,
+    "county": "Eagle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.587874,
+     39.645654
     ]
    }
   },
@@ -368,13 +814,41 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 126748,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -108.790048,
      40.081112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Northwestern Community College - Craig Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "2801 W 9th Street",
+    "city": "Craig",
+    "zip": "81625",
+    "phone": "800-562-1105",
+    "website": "https://www.cncc.edu/about/locations.php",
+    "source": "Colorado Northwestern Community College campus/locations page (college's own website)",
+    "source_url": "https://www.cncc.edu/about/locations.php",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Moffat"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.581787,
+     40.52121
     ]
    }
   },
@@ -395,7 +869,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 381732,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -422,7 +897,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 126784,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -450,13 +926,68 @@
     "ipeds_sector": "Public 2-year",
     "system": "Colorado Community College System",
     "ipeds_unitid": 126863,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.802673,
      39.71788
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Community College of Aurora - Centennial - Campus for Healthcare and First Responders",
+    "category": "Community Colleges and Technical Schools",
+    "address": "12650 E Arapahoe Road, Suite 100",
+    "city": "Centennial",
+    "zip": "80112",
+    "phone": "303-360-4700",
+    "website": "https://www.ccaurora.edu/",
+    "source": "Community College of Aurora campus/locations page (college's own website)",
+    "source_url": "https://www.ccaurora.edu/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.842107,
+     39.594997
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Community College of Aurora - Lowry Studios",
+    "category": "Community Colleges and Technical Schools",
+    "address": "9075 E Lowry Boulevard",
+    "city": "Denver",
+    "zip": "80230",
+    "phone": "303-360-4700",
+    "website": "https://www.ccaurora.edu/",
+    "source": "Community College of Aurora campus/locations page (college's own website)",
+    "source_url": "https://www.ccaurora.edu/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.883376,
+     39.724208
     ]
    }
   },
@@ -478,13 +1009,68 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 126942,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -105.001044,
      39.741413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Community College of Denver - Advanced Manufacturing Center",
+    "category": "Community Colleges and Technical Schools",
+    "address": "2570 31st Street",
+    "city": "Denver",
+    "zip": "80216",
+    "phone": "303-289-1249",
+    "website": "https://www.ccd.edu/about/campus-information",
+    "source": "Community College of Denver campus/locations page (college's own website)",
+    "source_url": "https://www.ccd.edu/about/campus-information",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.99194,
+     39.77284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Community College of Denver - Center for Health Sciences at Lowry",
+    "category": "Community Colleges and Technical Schools",
+    "address": "1070 Alton Way",
+    "city": "Denver",
+    "zip": "80230",
+    "phone": "303-365-8300",
+    "website": "https://www.ccd.edu/about/campus-information",
+    "source": "Community College of Denver campus/locations page (college's own website)",
+    "source_url": "https://www.ccd.edu/about/campus-information",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.883553,
+     39.730572
     ]
    }
   },
@@ -505,7 +1091,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private nonprofit less-than-2-year",
     "ipeds_unitid": 262466,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -532,7 +1119,8 @@
     "school_type": "Public community/technical college",
     "ipeds_sector": "Public less-than-2-year",
     "ipeds_unitid": 127158,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -559,7 +1147,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 447175,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -586,7 +1175,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 447166,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -613,7 +1203,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 128337,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -641,13 +1232,68 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 127200,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -105.038068,
      39.901452
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Front Range Community College - Boulder County Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "2190 Miller Drive",
+    "city": "Longmont",
+    "zip": "80501",
+    "phone": "303-678-3722",
+    "website": "https://www.frontrange.edu/campuses-online/index.html",
+    "source": "Front Range Community College campus/locations page (college's own website)",
+    "source_url": "https://www.frontrange.edu/campuses-online/index.html",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Boulder"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.129513,
+     40.138117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Front Range Community College - Larimer Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "4616 S Shields Street",
+    "city": "Fort Collins",
+    "zip": "80526",
+    "phone": "970-226-2500",
+    "website": "https://www.frontrange.edu/campuses-online/index.html",
+    "source": "Front Range Community College campus/locations page (college's own website)",
+    "source_url": "https://www.frontrange.edu/campuses-online/index.html",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.096066,
+     40.523052
     ]
    }
   },
@@ -668,7 +1314,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 372329,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -695,7 +1342,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 128179,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -722,7 +1370,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 128188,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -749,7 +1398,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 127316,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -777,7 +1427,8 @@
     "ipeds_sector": "Public 2-year",
     "system": "Colorado Community College System",
     "ipeds_unitid": 127389,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -804,7 +1455,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 126951,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -832,7 +1484,8 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 127617,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -859,7 +1512,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private nonprofit less-than-2-year",
     "ipeds_unitid": 496618,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -887,13 +1541,68 @@
     "ipeds_sector": "Public 2-year",
     "system": "Colorado Community College System",
     "ipeds_unitid": 127732,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -103.197329,
      40.637215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Northeastern Junior College - Applied Technology Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "318 Hagan Street",
+    "city": "Sterling",
+    "zip": "80751",
+    "phone": "970-521-6739",
+    "website": "https://www.njc.edu/locations/applied-technology-campus",
+    "source": "Northeastern Junior College campus/locations page (college's own website)",
+    "source_url": "https://www.njc.edu/locations/applied-technology-campus",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Logan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.196247,
+     40.646207
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Northeastern Junior College - Yuma Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "910 S Main Street",
+    "city": "Yuma",
+    "zip": "80759",
+    "phone": "970-526-5121",
+    "website": "https://www.njc.edu/locations/yuma-campus",
+    "source": "Northeastern Junior College campus/locations page (college's own website)",
+    "source_url": "https://www.njc.edu/locations/yuma-campus",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Yuma"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.723968,
+     40.117367
     ]
    }
   },
@@ -915,7 +1624,8 @@
     "ipeds_sector": "Public 2-year",
     "system": "Colorado Community College System",
     "ipeds_unitid": 127778,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -942,7 +1652,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 459286,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -969,7 +1680,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 482176,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -996,7 +1708,8 @@
     "school_type": "Public community/technical college",
     "ipeds_sector": "Public 2-year",
     "ipeds_unitid": 128151,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1024,13 +1737,95 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 127820,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.787261,
      38.764287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pikes Peak State College - Center for Healthcare Education & Simulation",
+    "category": "Community Colleges and Technical Schools",
+    "address": "1850 Cypress Semi Drive",
+    "city": "Colorado Springs",
+    "zip": "80921",
+    "phone": "719-502-2000",
+    "website": "https://www.pikespeak.edu/about/locations-maps.php",
+    "source": "Pikes Peak State College campus/locations page (college's own website)",
+    "source_url": "https://www.pikespeak.edu/about/locations-maps.php",
+    "geocode": "osm-nominatim",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.795803,
+     39.004245
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pikes Peak State College - Downtown Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "100 W Pikes Peak Avenue",
+    "city": "Colorado Springs",
+    "zip": "80903",
+    "phone": "719-502-2000",
+    "website": "https://www.pikespeak.edu/about/locations-maps.php",
+    "source": "Pikes Peak State College campus/locations page (college's own website)",
+    "source_url": "https://www.pikespeak.edu/about/locations-maps.php",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.826666,
+     38.834696
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pikes Peak State College - Rampart Range Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "2070 Interquest Parkway",
+    "city": "Colorado Springs",
+    "zip": "80921",
+    "phone": "719-502-2000",
+    "website": "https://www.pikespeak.edu/about/locations-maps.php",
+    "source": "Pikes Peak State College campus/locations page (college's own website)",
+    "source_url": "https://www.pikespeak.edu/about/locations-maps.php",
+    "geocode": "osm-nominatim",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.789916,
+     38.99224
     ]
    }
   },
@@ -1051,7 +1846,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 461689,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1078,7 +1874,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 442134,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1105,7 +1902,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 404912,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1133,13 +1931,96 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 127884,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.636258,
      38.262124
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pueblo Community College - Durango Site (Southwest)",
+    "category": "Community Colleges and Technical Schools",
+    "address": "701 Camino del Rio",
+    "city": "Durango",
+    "zip": "81301",
+    "phone": "970-385-2020",
+    "website": "https://www.pueblocc.edu/locations",
+    "source": "Pueblo Community College campus/locations page (college's own website)",
+    "source_url": "https://www.pueblocc.edu/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "La Plata"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.884208,
+     37.271754
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pueblo Community College - Fremont Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "51320 W Highway 50",
+    "city": "Canon City",
+    "zip": "81212",
+    "phone": "719-296-6101",
+    "website": "https://www.pueblocc.edu/locations",
+    "source": "Pueblo Community College campus/locations page (college's own website)",
+    "source_url": "https://www.pueblocc.edu/locations",
+    "geocode": "manual",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Fremont",
+    "location_accuracy": "Approximate - placed by hand (address did not geocode; see layer write-up)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.255721,
+     38.441959
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pueblo Community College - Teaching & Learning Center (Nursing and Allied Health)",
+    "category": "Community Colleges and Technical Schools",
+    "address": "1000 Minnequa Avenue",
+    "city": "Pueblo",
+    "zip": "81004",
+    "phone": "719-549-3200",
+    "website": "https://www.pueblocc.edu/locations",
+    "source": "Pueblo Community College campus/locations page (college's own website)",
+    "source_url": "https://www.pueblocc.edu/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Pueblo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.622041,
+     38.233155
     ]
    }
   },
@@ -1161,7 +2042,8 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 127909,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1174,17 +2056,48 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Red Rocks Community College - Arvada Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "10280 W 55th Avenue",
+    "city": "Arvada",
+    "zip": "80002",
+    "phone": "303-914-6010",
+    "website": "https://www.rrcc.edu/about/campuses",
+    "source": "Red Rocks Community College campus/locations page (college's own website)",
+    "source_url": "https://www.rrcc.edu/about/campuses",
+    "geocode": "census-nonexact",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Jefferson",
+    "location_accuracy": "Approximate - best match among several possible addresses"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.115896,
+     39.796234
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "San Juan Basin Technical College",
     "category": "Community Colleges and Technical Schools",
     "address": "33057 Highway 160",
     "city": "Mancos",
     "zip": "81328",
     "phone": "970-565-8457",
+    "website": "https://pueblocc.edu/Mancos",
     "source": "U.S. Dept. of Education DAPIP accreditation database (via SkillPlum listing)",
     "source_url": "https://skillplum.com/school/san-juan-basin-technical-college-mancos-co",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
+    "retrieved": "2026-12-10",
     "school_type": "Public community/technical college",
+    "status_note": "sjbtc.edu no longer loads (2026-12-10). Pueblo Community College Southwest now runs its Mancos campus at this same address (pueblocc.edu/Mancos, 970-564-6201); confirm whether SJBTC still operates separately.",
+    "campus_type": "Main campus (IPEDS)",
     "county": "Montezuma"
    },
    "geometry": {
@@ -1212,7 +2125,8 @@
     "school_type": "Private career/technical school",
     "ipeds_sector": "Private for-profit 2-year",
     "ipeds_unitid": 126605,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1239,7 +2153,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 491792,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1266,7 +2181,8 @@
     "school_type": "Public community/technical college",
     "ipeds_sector": "Public less-than-2-year",
     "ipeds_unitid": 126915,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1293,7 +2209,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 459295,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1320,7 +2237,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 443289,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1348,13 +2266,41 @@
     "ipeds_sector": "Public (IPEDS 4-year; primarily associate/certificate)",
     "system": "Colorado Community College System",
     "ipeds_unitid": 128258,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.513451,
      37.172059
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Trinidad State College - Valley Campus",
+    "category": "Community Colleges and Technical Schools",
+    "address": "1011 Main Street",
+    "city": "Alamosa",
+    "zip": "81101",
+    "phone": "719-589-7000",
+    "website": "https://www.trinidadstate.edu/locations/index.html",
+    "source": "Trinidad State College campus/locations page (college's own website)",
+    "source_url": "https://www.trinidadstate.edu/locations/index.html",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "school_type": "Public community/technical college",
+    "campus_type": "Branch campus (college website)",
+    "system": "Colorado Community College System",
+    "county": "Alamosa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.871749,
+     37.468217
     ]
    }
   },
@@ -1375,7 +2321,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 493910,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",
@@ -1402,7 +2349,8 @@
     "school_type": "Cosmetology/beauty school",
     "ipeds_sector": "Private for-profit less-than-2-year",
     "ipeds_unitid": 461810,
-    "retrieved": "2026-11-13"
+    "retrieved": "2026-12-10",
+    "campus_type": "Main campus (IPEDS)"
    },
    "geometry": {
     "type": "Point",

@@ -15,7 +15,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "El Paso"
    },
@@ -41,7 +41,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Alamosa"
    },
@@ -67,7 +67,7 @@
     "source_url": "https://www.va.gov/boulder-vet-center/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "Vet Center (readjustment counseling)",
     "county": "Boulder"
    },
@@ -93,7 +93,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Kit Carson"
    },
@@ -119,7 +119,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "osm-nominatim",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Douglas"
    },
@@ -145,7 +145,7 @@
     "source_url": "https://www.va.gov/colorado-springs-vet-center/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "Vet Center (readjustment counseling)",
     "county": "El Paso"
    },
@@ -171,7 +171,7 @@
     "source_url": "https://www.va.gov/denver-va-regional-benefit-office/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA benefits office (incl. Veteran Readiness & Employment)",
     "county": "Jefferson"
    },
@@ -197,7 +197,7 @@
     "source_url": "https://www.va.gov/denver-vet-center/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "Vet Center (readjustment counseling)",
     "county": "Arapahoe"
    },
@@ -223,7 +223,7 @@
     "source_url": "https://www.va.gov/new-mexico-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "La Plata"
    },
@@ -249,7 +249,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Arapahoe"
    },
@@ -275,7 +275,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "El Paso"
    },
@@ -301,7 +301,7 @@
     "source_url": "https://www.va.gov/cheyenne-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Larimer"
    },
@@ -327,7 +327,7 @@
     "source_url": "https://www.va.gov/fort-collins-vet-center/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "Vet Center (readjustment counseling)",
     "county": "Larimer"
    },
@@ -353,7 +353,7 @@
     "source_url": "https://www.cem.va.gov/cems/nchp/ftlogan.asp",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA national cemetery (burials and memorial benefits)",
     "county": "Denver"
    },
@@ -379,7 +379,7 @@
     "source_url": "https://www.cem.va.gov/cems/nchp/ftlyon.asp",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA national cemetery (burials and memorial benefits)",
     "county": "Bent"
    },
@@ -405,7 +405,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "El Paso"
    },
@@ -431,7 +431,7 @@
     "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Garfield"
    },
@@ -457,7 +457,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Jefferson"
    },
@@ -483,7 +483,7 @@
     "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Mesa"
    },
@@ -509,7 +509,7 @@
     "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA Medical Center",
     "county": "Mesa"
    },
@@ -535,7 +535,7 @@
     "source_url": "https://www.va.gov/grand-junction-vet-center/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "Vet Center (readjustment counseling)",
     "county": "Mesa"
    },
@@ -561,7 +561,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Arapahoe"
    },
@@ -587,7 +587,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Otero"
    },
@@ -613,7 +613,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Prowers"
    },
@@ -639,7 +639,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-nonexact",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Arapahoe",
     "location_accuracy": "Approximate - best match among several possible addresses"
@@ -666,7 +666,7 @@
     "source_url": "https://www.va.gov/cheyenne-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Larimer"
    },
@@ -692,7 +692,7 @@
     "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Moffat"
    },
@@ -718,7 +718,7 @@
     "source_url": "https://www.va.gov/western-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Montrose"
    },
@@ -744,7 +744,7 @@
     "source_url": "https://www.va.gov/cheyenne-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Larimer"
    },
@@ -770,7 +770,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "El Paso"
    },
@@ -796,7 +796,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Pueblo"
    },
@@ -822,7 +822,7 @@
     "source_url": "https://www.cem.va.gov/cems/nchp/pikespeak.asp",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA national cemetery (burials and memorial benefits)",
     "county": "El Paso"
    },
@@ -842,11 +842,13 @@
     "address": "2600 Oakshire Lane",
     "city": "Pueblo",
     "zip": "81001",
+    "phone": "719-295-7260",
+    "website": "https://www.va.gov/eastern-colorado-health-care/programs/geriatrics-and-extended-care/",
     "source": "U.S. Department of Veterans Affairs, VA Community Living Center Locations list; address from VA VAST",
     "source_url": "https://www.va.gov/Geriatrics/docs/VA_Community_Living_Center_Locations.pdf",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA Community Living Center (nursing home care)",
     "county": "Pueblo"
    },
@@ -872,7 +874,7 @@
     "source_url": "https://www.va.gov/pueblo-vet-center/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "Vet Center (readjustment counseling)",
     "county": "Pueblo"
    },
@@ -898,7 +900,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA Medical Center",
     "county": "Adams"
    },
@@ -924,7 +926,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "source (VA VAST)",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "Chaffee"
    },
@@ -950,7 +952,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "osm-nominatim",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "El Paso"
    },
@@ -976,7 +978,7 @@
     "source_url": "https://www.va.gov/cheyenne-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "status_note": "Inside Northeastern Junior College, Hays Student Center, 2nd floor",
     "county": "Logan"
@@ -1003,7 +1005,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "county": "El Paso"
    },
@@ -1023,11 +1025,13 @@
     "address": "7350 West Eastman Place",
     "city": "Lakewood",
     "zip": "80227",
+    "phone": "720-376-6100",
+    "website": "https://marketplace.va.gov/facilities/valor-point-domiciliary",
     "source": "U.S. Department of Veterans Affairs, VA Eastern Colorado news release (lists the Homeless Domiciliary at Valor Point); address from VA VAST",
     "source_url": "https://www.va.gov/eastern-colorado-health-care/news-releases/va-rocky-mountain-network-announces-new-healthcare-system-director-duane-gill-brings-leadership-proven/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA residential treatment for veterans experiencing homelessness (40 beds)",
     "county": "Jefferson"
    },
@@ -1053,7 +1057,7 @@
     "source_url": "https://www.va.gov/eastern-colorado-health-care/locations/",
     "geocode": "census-rooftop",
     "verified": "Listed on the VA's own website (va.gov / cem.va.gov), read 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "facility_type": "VA health clinic",
     "status_note": "Community Resource & Referral Center (CRRC): walk-in help for homeless and at-risk veterans",
     "county": "Denver"

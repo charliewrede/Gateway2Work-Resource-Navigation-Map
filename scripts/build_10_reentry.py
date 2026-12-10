@@ -60,7 +60,8 @@ feats, probs = [], []
 for name, a, city, z, ph, web, url, svc, wag in REENTRY:
     assert wag, f"Layer 10 maps WAGEES partners only: {name}"
     src = WSRC
-    f, p = geocoded_feature(dict(name=name, address=a, city=city, zip=z, phone=ph, website=web, services=svc),
+    # no website of its own found (searched 2026-12-10): link the WAGEES partner page
+    f, p = geocoded_feature(dict(name=name, address=a, city=city, zip=z, phone=ph, website=web or url, services=svc),
                             "Reentry and Transitional Services", src, url)
     if p: probs.append(p); continue
     f["properties"]["wagees_partner"] = "Yes" if wag else "No"

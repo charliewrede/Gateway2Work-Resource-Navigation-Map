@@ -13,9 +13,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Adams, Broomfield"
+    "counties_served": "Adams, Broomfield",
+    "judicial_district": "17th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -37,9 +39,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/alamosa-county/alamosa-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Alamosa"
+    "counties_served": "Alamosa",
+    "judicial_district": "12th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/alamosa-county/alamosa-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -62,8 +66,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "719-589-1981",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Brian Musso, Manager",
@@ -83,6 +88,32 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Arapahoe County - Aurora Probation Office",
+    "category": "Probation and Parole Offices",
+    "address": "15400 E 14th Place",
+    "city": "Aurora",
+    "zip": "80011",
+    "county": "Arapahoe",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Arapahoe",
+    "judicial_district": "18th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.808897,
+     39.738734
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Arapahoe County Probation",
     "category": "Probation and Parole Offices",
     "address": "7305 S. Potomac Street, 2nd Flr.",
@@ -92,9 +123,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Arapahoe"
+    "counties_served": "Arapahoe",
+    "judicial_district": "18th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -116,9 +149,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/archuleta-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Archuleta"
+    "counties_served": "Archuleta",
+    "judicial_district": "6th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/archuleta-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -141,8 +176,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "303-341-4505",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Connie Vaughan, Manager",
@@ -171,15 +207,43 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/bent-county/bent-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Bent"
+    "counties_served": "Bent",
+    "judicial_district": "16th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/bent-county/bent-county-probation"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -103.22006,
      38.065905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Boulder County Combined Court - Longmont (Probation)",
+    "category": "Probation and Parole Offices",
+    "address": "1035 Kimbark Street",
+    "city": "Longmont",
+    "zip": "80501",
+    "county": "Boulder",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/boulder-county/boulder-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Boulder",
+    "judicial_district": "20th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/boulder-county/boulder-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.101286,
+     40.176448
     ]
    }
   },
@@ -195,15 +259,69 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/boulder-county/boulder-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Boulder"
+    "counties_served": "Boulder",
+    "judicial_district": "20th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/boulder-county/boulder-county-probation"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -105.287299,
      40.013982
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Brighton Courthouse Probation Office",
+    "category": "Probation and Parole Offices",
+    "address": "1100 Judicial Center Drive, 3rd Floor",
+    "city": "Brighton",
+    "zip": "80601",
+    "county": "Adams",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Adams",
+    "judicial_district": "17th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.763257,
+     39.968289
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Brighton Probation Office",
+    "category": "Probation and Parole Offices",
+    "address": "332 N 19th Avenue",
+    "city": "Brighton",
+    "zip": "80601",
+    "county": "Adams",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Adams",
+    "judicial_district": "17th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.799276,
+     39.992895
     ]
    }
   },
@@ -220,8 +338,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "719-276-6941",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Brian Musso, Manager",
@@ -251,9 +370,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/chaffee-county/chaffee-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Chaffee"
+    "counties_served": "Chaffee",
+    "judicial_district": "11th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/chaffee-county/chaffee-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -275,9 +396,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/clear-creek-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Clear Creek"
+    "counties_served": "Clear Creek",
+    "judicial_district": "5th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/clear-creek-probation"
    },
    "geometry": {
     "type": "Point",
@@ -300,8 +423,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "719-633-1844",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Wendy Kendall, Manager",
@@ -321,6 +445,32 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Commerce City Probation Office",
+    "category": "Probation and Parole Offices",
+    "address": "4201 E 72nd Avenue",
+    "city": "Commerce City",
+    "zip": "80022",
+    "county": "Adams",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Adams",
+    "judicial_district": "17th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/adams-county/adams-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.937916,
+     39.827283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Conejos County Probation",
     "category": "Probation and Parole Offices",
     "address": "12987 CR G.6",
@@ -330,9 +480,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/conejos-county-probation",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Conejos"
+    "counties_served": "Conejos",
+    "judicial_district": "12th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/conejos-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -354,9 +506,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/costilla-county/costilla-county-probation",
     "geocode": "manual",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Costilla",
+    "judicial_district": "12th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/costilla-county/costilla-county-probation",
     "location_accuracy": "Approximate - placed by hand (address did not geocode; see layer write-up)"
    },
    "geometry": {
@@ -380,8 +534,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "970-824-6075",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Connie Vaughan, Interim Manager",
@@ -410,9 +565,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/crowley-county/crowley-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Crowley"
+    "counties_served": "Crowley",
+    "judicial_district": "16th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/crowley-county/crowley-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -434,9 +591,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/custer-county/custer-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Custer"
+    "counties_served": "Custer",
+    "judicial_district": "11th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/custer-county/custer-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -458,9 +617,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/delta-county/delta-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Delta"
+    "counties_served": "Delta",
+    "judicial_district": "7th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/delta-county/delta-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -483,8 +644,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "303-831-9015",
     "manager": "Dana Sweeney, Manager",
     "counties_served": "Denver",
@@ -513,9 +675,11 @@
     "source": "Colorado Judicial Branch, Denver Adult Probation location listing",
     "source_url": "https://www.coloradojudicial.gov/location/denver-adult-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Denver (district court); Denver County Court probation: 720-913-8300"
+    "counties_served": "Denver (district court); Denver County Court probation: 720-913-8300",
+    "judicial_district": "2nd Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/denver-adult-probation"
    },
    "geometry": {
     "type": "Point",
@@ -537,9 +701,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/dolores-county/dolores-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Dolores"
+    "counties_served": "Dolores",
+    "judicial_district": "22nd Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/dolores-county/dolores-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -561,15 +727,43 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/douglas-county/douglas-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Douglas"
+    "counties_served": "Douglas",
+    "judicial_district": "23rd Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/douglas-county/douglas-county-probation"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.866075,
      39.404293
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Douglas County Probation - Lansing Office",
+    "category": "Probation and Parole Offices",
+    "address": "11045 E Lansing Circle",
+    "city": "Englewood",
+    "zip": "80112",
+    "county": "Douglas",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/douglas-county/douglas-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Douglas",
+    "judicial_district": "23rd Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/douglas-county/douglas-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.86037,
+     39.549873
     ]
    }
   },
@@ -586,8 +780,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "970-247-0151",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Connie Vaughan, Interim Manager",
@@ -607,6 +802,33 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Eagle County - El Jebel Probation Office",
+    "category": "Probation and Parole Offices",
+    "address": "20 Eagle County Drive, Suite B",
+    "city": "Carbondale",
+    "zip": "81623",
+    "county": "Eagle",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/eagle-county/eagle-county-probation",
+    "geocode": "manual",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Eagle",
+    "judicial_district": "5th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/eagle-county/eagle-county-probation",
+    "location_accuracy": "Approximate - placed by hand (address did not geocode; see layer write-up)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.089984,
+     39.395541
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Eagle County Probation",
     "category": "Probation and Parole Offices",
     "address": "885 Chambers, Suite B",
@@ -616,9 +838,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/eagle-county/eagle-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Eagle"
+    "counties_served": "Eagle",
+    "judicial_district": "5th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/eagle-county/eagle-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -640,9 +864,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/el-paso-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "El Paso"
+    "counties_served": "El Paso",
+    "judicial_district": "4th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/el-paso-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -664,9 +890,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/elbert-county/elbert-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Elbert"
+    "counties_served": "Elbert",
+    "judicial_district": "23rd Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/elbert-county/elbert-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -689,8 +917,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "303-761-3703",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Dana Sweeney, Manager",
@@ -720,8 +949,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "970-226-1323",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Terry Benavidez, Manager",
@@ -741,6 +971,32 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Fort Lupton Probation Office",
+    "category": "Probation and Parole Offices",
+    "address": "2960 9th Street",
+    "city": "Fort Lupton",
+    "zip": "80621",
+    "county": "Weld",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/weld-county/weld-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Weld",
+    "judicial_district": "19th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/weld-county/weld-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.774404,
+     40.087287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Fremont County Probation",
     "category": "Probation and Parole Offices",
     "address": "136 Justice Center Road #104",
@@ -750,9 +1006,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/fremont-county/fremont-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Fremont"
+    "counties_served": "Fremont",
+    "judicial_district": "11th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/fremont-county/fremont-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -774,9 +1032,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/garfield-county/garfield-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Garfield"
+    "counties_served": "Garfield",
+    "judicial_district": "9th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/garfield-county/garfield-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -798,9 +1058,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/gilpin-county/gilpin-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Gilpin"
+    "counties_served": "Gilpin",
+    "judicial_district": "1st Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/gilpin-county/gilpin-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -822,9 +1084,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/grand-county/grand-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Grand"
+    "counties_served": "Grand",
+    "judicial_district": "14th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/grand-county/grand-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -847,8 +1111,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "970-255-9371",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Connie Vaughan, Interim Manager",
@@ -878,8 +1143,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "970-356-9553",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Terry Benavidez, Manager",
@@ -908,9 +1174,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/gunnison-county/gunnison-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Gunnison"
+    "counties_served": "Gunnison",
+    "judicial_district": "7th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/gunnison-county/gunnison-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -932,9 +1200,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/huerfano-county/huerfano-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Huerfano"
+    "counties_served": "Huerfano",
+    "judicial_district": "3rd Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/huerfano-county/huerfano-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -956,9 +1226,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/jefferson-county/jefferson-county-probation",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Jefferson"
+    "counties_served": "Jefferson",
+    "judicial_district": "1st Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/jefferson-county/jefferson-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -980,9 +1252,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/kit-carson-county/kit-carson-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Kit Carson"
+    "counties_served": "Kit Carson",
+    "judicial_district": "13th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/kit-carson-county/kit-carson-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1005,8 +1279,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "719-383-0405",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Brian Musso, Manager",
@@ -1026,6 +1301,35 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "La Junta Probation Office - Otero County (Main Office)",
+    "category": "Probation and Parole Offices",
+    "address": "13 W 3rd Street",
+    "city": "La Junta",
+    "zip": "81050",
+    "county": "Otero",
+    "phone": "719-384-5973",
+    "source": "Colorado Judicial Branch, La Junta Office - Otero County - Main Office location page",
+    "source_url": "https://www.coloradojudicial.gov/location/la-junta-office-otero-county-main-office",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Otero",
+    "fax": "719-384-2329",
+    "status_note": "Otero County Courthouse; Judicial listings give Room 201 and Room 207. The 16th Judicial District also has satellite offices in Las Animas, Ordway and Rocky Ford.",
+    "judicial_district": "16th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/la-junta-office-otero-county-main-office"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.543946,
+     37.985998
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "La Plata Probation",
     "category": "Probation and Parole Offices",
     "address": "1060 East Second Ave, Suite 107",
@@ -1035,9 +1339,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/la-plata-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "La Plata"
+    "counties_served": "La Plata",
+    "judicial_district": "6th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/la-plata-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1059,9 +1365,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/lake-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Lake"
+    "counties_served": "Lake",
+    "judicial_district": "5th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/lake-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1083,15 +1391,69 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/larimer-county/larimer-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Larimer"
+    "counties_served": "Larimer",
+    "judicial_district": "8th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/larimer-county/larimer-county-probation"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -105.033531,
      40.565368
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Larimer County Probation - Loveland Office",
+    "category": "Probation and Parole Offices",
+    "address": "810 E 10th Street, Suite 100",
+    "city": "Loveland",
+    "zip": "80537",
+    "county": "Larimer",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/larimer-county/larimer-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Larimer",
+    "judicial_district": "8th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/larimer-county/larimer-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.087991,
+     40.402
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Larimer County Probation - Midpoint Office",
+    "category": "Probation and Parole Offices",
+    "address": "2555 Midpoint Drive, Suite B",
+    "city": "Fort Collins",
+    "zip": "80525",
+    "county": "Larimer",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/larimer-county/larimer-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Larimer",
+    "judicial_district": "8th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/larimer-county/larimer-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.031514,
+     40.562069
     ]
    }
   },
@@ -1107,15 +1469,43 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/las-animas-county/las-animas-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Las Animas"
+    "counties_served": "Las Animas",
+    "judicial_district": "3rd Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/las-animas-county/las-animas-county-probation"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -104.503736,
      37.168422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lima Probation - Main Office",
+    "category": "Probation and Parole Offices",
+    "address": "6904 S Lima Street",
+    "city": "Centennial",
+    "zip": "80112",
+    "county": "Arapahoe",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Arapahoe",
+    "judicial_district": "18th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.857381,
+     39.592667
     ]
    }
   },
@@ -1131,15 +1521,43 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/lincoln-county/lincoln-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Lincoln"
+    "counties_served": "Lincoln",
+    "judicial_district": "23rd Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/lincoln-county/lincoln-county-probation"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -103.472498,
      39.132559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Littleton Probation Office",
+    "category": "Probation and Parole Offices",
+    "address": "1610 W Littleton Boulevard, 2nd Floor",
+    "city": "Littleton",
+    "zip": "80120",
+    "county": "Arapahoe",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Arapahoe",
+    "judicial_district": "18th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/arapahoe-county/arapahoe-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.00701,
+     39.613192
     ]
    }
   },
@@ -1155,9 +1573,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/logan-county/logan-county-probation",
     "geocode": "osm-street-approx",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
     "counties_served": "Logan",
+    "judicial_district": "13th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/logan-county/logan-county-probation",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
    "geometry": {
@@ -1181,8 +1601,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "303-678-9986",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Terry Benavidez, Manager",
@@ -1211,9 +1632,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/mesa-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Mesa"
+    "counties_served": "Mesa",
+    "judicial_district": "21st Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/mesa-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1235,15 +1658,43 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/moffat-county/moffat-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Moffat"
+    "counties_served": "Moffat",
+    "judicial_district": "14th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/moffat-county/moffat-county-probation"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -107.561595,
      40.514123
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Monte Vista Probation Office",
+    "category": "Probation and Parole Offices",
+    "address": "95 First Avenue",
+    "city": "Monte Vista",
+    "zip": "81144",
+    "county": "Rio Grande",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/rio-grande-county/rio-grande-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Rio Grande",
+    "judicial_district": "12th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/rio-grande-county/rio-grande-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.158,
+     37.580635
     ]
    }
   },
@@ -1259,9 +1710,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/montezuma-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Montezuma"
+    "counties_served": "Montezuma",
+    "judicial_district": "22nd Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/montezuma-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1283,9 +1736,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/montrose-county/montrose-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Montrose, Hinsdale, Ouray"
+    "counties_served": "Montrose, Hinsdale, Ouray",
+    "judicial_district": "7th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/montrose-county/montrose-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1308,8 +1763,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "970-249-5839",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Connie Vaughan, Interim Manager",
@@ -1339,9 +1795,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/morgan-county/morgan-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Morgan"
+    "counties_served": "Morgan",
+    "judicial_district": "13th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/morgan-county/morgan-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1363,15 +1821,43 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/park-county/park-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Park"
+    "counties_served": "Park",
+    "judicial_district": "11th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/park-county/park-county-probation"
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      -106.002546,
      39.226156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Park County Probation Office - Bailey",
+    "category": "Probation and Parole Offices",
+    "address": "59865 Hwy 285",
+    "city": "Bailey",
+    "zip": "80421",
+    "county": "Park",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/park-county/park-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Park",
+    "judicial_district": "11th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/park-county/park-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.492778,
+     39.408909
     ]
    }
   },
@@ -1387,9 +1873,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/phillips-county/phillips-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Phillips"
+    "counties_served": "Phillips",
+    "judicial_district": "13th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/phillips-county/phillips-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1411,9 +1899,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/pitkin-county/pitkin-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Pitkin"
+    "counties_served": "Pitkin",
+    "judicial_district": "9th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/pitkin-county/pitkin-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1435,9 +1925,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/prowers-county/prowers-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Prowers, Baca, Cheyenne, Kiowa"
+    "counties_served": "Prowers, Baca, Cheyenne, Kiowa",
+    "judicial_district": "15th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/prowers-county/prowers-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1459,9 +1951,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/pueblo-county/pueblo-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Pueblo"
+    "counties_served": "Pueblo",
+    "judicial_district": "10th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/pueblo-county/pueblo-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1484,8 +1978,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "719-545-0340",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Brian Musso, Manager",
@@ -1515,8 +2010,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "970-625-1223",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Connie Vaughan, Interim Manager",
@@ -1536,6 +2032,32 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Rifle Probation Department",
+    "category": "Probation and Parole Offices",
+    "address": "200 E 18th Street, Suite 105",
+    "city": "Rifle",
+    "zip": "81650",
+    "county": "Garfield",
+    "source": "Colorado Judicial Branch, county probation location page",
+    "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/garfield-county/garfield-county-probation",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "office_type": "Probation (Colorado Judicial Branch)",
+    "counties_served": "Garfield",
+    "judicial_district": "9th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/garfield-county/garfield-county-probation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.782396,
+     39.545891
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Rio Blanco County Probation",
     "category": "Probation and Parole Offices",
     "address": "555 Main Street",
@@ -1545,9 +2067,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/rio-blanco-county/rio-blanco-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Rio Blanco"
+    "counties_served": "Rio Blanco",
+    "judicial_district": "9th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/rio-blanco-county/rio-blanco-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1569,9 +2093,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/rio-grande-county/rio-grande-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Rio Grande"
+    "counties_served": "Rio Grande",
+    "judicial_district": "12th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/rio-grande-county/rio-grande-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1593,9 +2119,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/routt-county/routt-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Routt"
+    "counties_served": "Routt",
+    "judicial_district": "14th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/routt-county/routt-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1617,9 +2145,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/san-miguel-county/san-miguel-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "San Miguel"
+    "counties_served": "San Miguel",
+    "judicial_district": "7th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/san-miguel-county/san-miguel-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1642,8 +2172,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "970-522-7840",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Terry Benavidez, Manager",
@@ -1672,9 +2203,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/summit-county-probation",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Summit"
+    "counties_served": "Summit",
+    "judicial_district": "5th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/summit-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1696,9 +2229,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/location/teller-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Teller"
+    "counties_served": "Teller",
+    "judicial_district": "4th Judicial District",
+    "website": "https://www.coloradojudicial.gov/location/teller-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1720,9 +2255,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/washington-county/washington-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Washington"
+    "counties_served": "Washington",
+    "judicial_district": "13th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/washington-county/washington-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1744,9 +2281,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/weld-county/weld-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Weld"
+    "counties_served": "Weld",
+    "judicial_district": "19th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/weld-county/weld-county-probation"
    },
    "geometry": {
     "type": "Point",
@@ -1769,8 +2308,9 @@
     "source_url": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "geocode": "census-rooftop",
     "verified": "Official CDOC parole office list, copied from the CDOC page by project staff 2026-11-30",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Parole (CDOC Division of Adult Parole)",
+    "website": "https://cdoc.colorado.gov/parole-and-re-entry-services/general-information/parole-offices",
     "fax": "303-426-1354",
     "hours": "Monday - Friday 8:00 am - 5:00 pm",
     "manager": "Megan Zimmerman, Manager",
@@ -1799,9 +2339,11 @@
     "source": "Colorado Judicial Branch, county probation location page",
     "source_url": "https://www.coloradojudicial.gov/courts/trial-courts/yuma-county/yuma-county-probation",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "office_type": "Probation (Colorado Judicial Branch)",
-    "counties_served": "Yuma"
+    "counties_served": "Yuma",
+    "judicial_district": "13th Judicial District",
+    "website": "https://www.coloradojudicial.gov/courts/trial-courts/yuma-county/yuma-county-probation"
    },
    "geometry": {
     "type": "Point",

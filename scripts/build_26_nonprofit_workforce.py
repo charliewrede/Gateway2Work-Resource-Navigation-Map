@@ -136,7 +136,7 @@ ORGS = [
        services="Paid crew work on public lands in Mesa, Delta, Montrose and Gunnison counties",
        eligibility="Young adults ages 16-30, or veterans up to age 35", cost="Paid: weekly stipend plus AmeriCorps Education Award",
        how_to_apply="See positions at wcccpartners.org/positions-available", population="Young adults 16-30 and veterans")),
- ("Groundwork Colorado (Groundwork Denver) - GRIT Program", "3280 N. Downing Street, Unit E", "Denver", "80205", None,
+ ("Groundwork Colorado (Groundwork Denver) - GRIT Program", "3280 N. Downing Street, Unit E", "Denver", "80205", "303-455-5600",   # phone: groundworkcolorado.org/contact (2026-12-10)
   "https://groundworkcolorado.org/", "https://groundworkcolorado.org/programs/youth/",
   dict(program="GRIT: 2-month environmental career program (spring and fall cohorts); Green Teams for teens",
        services="Environmental career exploration, tree and rain-garden training, water conservation, certifications and a year of job support",

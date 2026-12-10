@@ -271,6 +271,9 @@ from build_15_homelessness import TO_LAYER_14, build as build_211
 sites_211, _ = two11.sites(two11.listings())
 f211, p211 = build_211([g for g in sites_211 if g["agency"] in TO_LAYER_14], CAT,
                        extra=dict(housing_type="Sober transitional housing (2-1-1 Colorado listing)"))
+for g in f211:   # website checked 2026-12-10 (RecoveryWorks: none found)
+    if g["properties"].get("agency") == "Providence Network" or g["properties"]["name"].startswith("Providence Network"):
+        g["properties"]["website"] = "https://providencenetwork.org/"
 feats += f211; probs += p211
 
 write_layer(OUT, feats, probs)

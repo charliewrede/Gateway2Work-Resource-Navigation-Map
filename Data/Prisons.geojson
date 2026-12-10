@@ -10,6 +10,7 @@
     "city": "Ordway",
     "zip": "81034",
     "phone": "719-267-3520",
+    "website": "https://cdoc.colorado.gov/facilities/arkansas-valley-correctional-facility",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -21,7 +22,7 @@
     "hifld_name": "ARKANSAS VALLEY CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Crowley"
    },
    "geometry": {
@@ -41,6 +42,7 @@
     "city": "Canon City",
     "zip": "81212",
     "phone": "719-269-5601",
+    "website": "https://cdoc.colorado.gov/facilities/canon-city/arrowhead-correctional-center",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -53,7 +55,7 @@
     "hifld_name": "ARROWHEAD CORRECTIONAL CENTER",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -85,7 +87,7 @@
     "hifld_name": "BENT COUNTY CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Bent"
    },
    "geometry": {
@@ -105,6 +107,7 @@
     "city": "Buena Vista",
     "zip": "81211",
     "phone": "719-395-2404",
+    "website": "https://cdoc.colorado.gov/facilities/",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -117,7 +120,7 @@
     "hifld_name": "BUENA VISTA CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Chaffee"
    },
    "geometry": {
@@ -137,6 +140,7 @@
     "city": "Canon City",
     "zip": "81212",
     "phone": "719-269-4810",
+    "website": "https://cdoc.colorado.gov/facilities/canon-city/centennial-correctional-facility",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -149,7 +153,7 @@
     "hifld_name": "CENTENNIAL CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -169,6 +173,7 @@
     "city": "Canon City",
     "zip": "81212",
     "phone": "719-269-5120",
+    "website": "https://cdoc.colorado.gov/facilities/canon-city/colorado-state-penitentiary",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -181,7 +186,7 @@
     "hifld_name": "COLORADO STATE PENITENTIARY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -201,6 +206,7 @@
     "city": "Canon City",
     "zip": "81212",
     "phone": "719-275-4181",
+    "website": "https://cdoc.colorado.gov/facilities/canon-city/colorado-territorial-correctional-facility",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -212,7 +218,7 @@
     "hifld_name": "COLORADO TERRITORIAL CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -244,7 +250,7 @@
     "hifld_name": "CROWLEY COUNTY CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Crowley"
    },
    "geometry": {
@@ -264,6 +270,7 @@
     "city": "Delta",
     "zip": "81416",
     "phone": "970-874-7614",
+    "website": "https://cdoc.colorado.gov/facilities/",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -271,11 +278,11 @@
     "facility_type": "State",
     "security_level": "Minimum",
     "capacity": 480,
-    "status_note": "Possible closure discussed in 2025 budget (KVNF, 2025-03-06). Confirm operating status.",
+    "status_note": "Possible closure discussed in 2025; the Joint Budget Committee voted 2025-03-06 to keep Delta and Rifle open (KVNF, 2025-03-06). CDOC still lists it among its facilities.",
     "hifld_name": "DELTA CORRECTIONAL CENTER",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Delta"
    },
    "geometry": {
@@ -295,6 +302,7 @@
     "city": "Denver",
     "zip": "80239",
     "phone": "303-371-4804",
+    "website": "https://cdoc.colorado.gov/facilities/denver-complex/denver-reception-diagnostic-center",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -306,7 +314,7 @@
     "hifld_name": "DENVER RECEPTION AND DIAGNOSTIC CENTER",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Denver"
    },
    "geometry": {
@@ -326,6 +334,7 @@
     "city": "Denver",
     "zip": "80239",
     "phone": "303-371-4804",
+    "website": "https://cdoc.colorado.gov/facilities/denver-complex/denver-womens-correctional-facility",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -337,7 +346,7 @@
     "hifld_name": "DENVER WOMENS CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Denver"
    },
    "geometry": {
@@ -369,7 +378,7 @@
     "hifld_name": "FCI ENGLEWOOD",
     "hifld_source_date": "2016-02-16",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Jefferson"
    },
    "geometry": {
@@ -401,7 +410,7 @@
     "hifld_name": "FCI ENGLEWOOD DETENTION CENTER",
     "hifld_source_date": "2016-02-16",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Jefferson"
    },
    "geometry": {
@@ -430,10 +439,11 @@
     "facility_type": "Federal",
     "security_level": "Minimum",
     "capacity": 126,
+    "status_note": "A Dec 2024 BOP notice listed the FCI Englewood satellite camp for deactivation. Confirm whether the camp still operates.",
     "hifld_name": "FCI ENGLEWOOD CAMP",
     "hifld_source_date": "2016-02-16",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Jefferson"
    },
    "geometry": {
@@ -465,7 +475,7 @@
     "hifld_name": "FCI FLORENCE",
     "hifld_source_date": "2016-02-16",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -497,7 +507,7 @@
     "hifld_name": "FCI FLORENCE CAMP",
     "hifld_source_date": "2016-02-16",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -517,6 +527,7 @@
     "city": "Canon City",
     "zip": "81212",
     "phone": "719-269-5601",
+    "website": "https://cdoc.colorado.gov/facilities/canon-city/four-mile-correctional-center",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -529,7 +540,7 @@
     "hifld_name": "FOUR MILE CORRECTIONAL CENTER",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -549,6 +560,7 @@
     "city": "Canon City",
     "zip": "81212",
     "phone": "719-269-5002",
+    "website": "https://cdoc.colorado.gov/facilities/canon-city/fremont-correctional-facility",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -561,7 +573,7 @@
     "hifld_name": "FREMONT CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -581,6 +593,7 @@
     "city": "Pueblo",
     "zip": "81003",
     "phone": "719-544-4800",
+    "website": "https://cdoc.colorado.gov/facilities/pueblo-campus/la-vista-correctional-facility",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -592,7 +605,7 @@
     "hifld_name": "LA VISTA CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Pueblo"
    },
    "geometry": {
@@ -612,6 +625,7 @@
     "city": "Limon",
     "zip": "80826",
     "phone": "719-775-9221",
+    "website": "https://cdoc.colorado.gov/facilities/limon-correctional-facility",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -623,7 +637,7 @@
     "hifld_name": "LIMON CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Lincoln"
    },
    "geometry": {
@@ -643,6 +657,7 @@
     "city": "Rifle",
     "zip": "81650",
     "phone": "970-625-7578",
+    "website": "https://cdoc.colorado.gov/facilities/rifle-correctional-center",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -650,11 +665,11 @@
     "facility_type": "State",
     "security_level": "Minimum",
     "capacity": 192,
-    "status_note": "Proposed for closure in state budget talks (2025); local officials opposed. Evacuated Aug 2025 due to wildfire. Confirm operating status.",
+    "status_note": "Proposed for closure in 2025 budget talks; the Joint Budget Committee voted 2025-03-06 to keep Rifle and Delta open (KVNF). Evacuated Aug 2025 for the Lee Fire; inmates returned (CDOC press release). CDOC still lists it among its 19 state facilities.",
     "hifld_name": "RIFLE CORRECTIONAL CENTER",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Garfield"
    },
    "geometry": {
@@ -674,6 +689,7 @@
     "city": "Pueblo",
     "zip": "81003",
     "phone": "719-544-4800",
+    "website": "https://cdoc.colorado.gov/facilities/pueblo-campus",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -685,7 +701,7 @@
     "hifld_name": "SAN CARLOS CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Pueblo"
    },
    "geometry": {
@@ -705,6 +721,7 @@
     "city": "Sterling",
     "zip": "80751",
     "phone": "970-521-5010",
+    "website": "https://cdoc.colorado.gov/facilities/",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -716,7 +733,7 @@
     "hifld_name": "STERLING CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Logan"
    },
    "geometry": {
@@ -736,6 +753,7 @@
     "city": "Canon City",
     "zip": "81212",
     "phone": "719-269-5601",
+    "website": "https://cdoc.colorado.gov/facilities/canon-city/skyline-correctional-center",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); current name from Wikipedia / Denver7 (2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -743,12 +761,12 @@
     "facility_type": "State",
     "security_level": "Minimum",
     "capacity": 252,
-    "status_note": "Not on CDOC Mar 2025 address list; reported proposed for closure in 2025. Confirm status before publication.",
+    "status_note": "Not on CDOC's Mar 2025 address list and proposed for closure in Jan 2025 budget talks; CDOC's facility page and Canon City facility list still show it (Dec 2026). Confirm status by phone.",
     "corrections_note": "name updated (HIFLD: Skyline Correctional Center). Reopened as 'The Beacon at Skyline' (Wikipedia 'Skyline Correctional Center'; Denver7, 2025). Not on CDOC's March 2025 address list (shares CTCF administration); reported proposed for closure in 2025.",
     "hifld_name": "SKYLINE CORRECTIONAL CENTER",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -768,6 +786,7 @@
     "city": "Model",
     "zip": "81059",
     "phone": "719-845-3226",
+    "website": "https://cdoc.colorado.gov/facilities/trinidad-correctional-facility",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -778,7 +797,7 @@
     "hifld_name": "TRINIDAD CORRECTIONAL FACILITY",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Las Animas"
    },
    "geometry": {
@@ -810,7 +829,7 @@
     "hifld_name": "USP FLORENCE HIGH",
     "hifld_source_date": "2016-02-16",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -842,7 +861,7 @@
     "hifld_name": "USP FLORENCE ADMAX",
     "hifld_source_date": "2016-02-16",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Fremont"
    },
    "geometry": {
@@ -862,6 +881,7 @@
     "city": "Pueblo",
     "zip": "81003",
     "phone": "719-544-4800",
+    "website": "https://cdoc.colorado.gov/facilities/pueblo-campus",
     "source": "HIFLD Prison Boundaries (Prison_Points, FEMA; item updated 2022-10-28); name/address checked against CDOC Facility Address List (Mar 2025)",
     "source_url": "https://services.arcgis.com/XG15cJAlne2vxtgt/ArcGIS/rest/services/Prison_Points/FeatureServer/0",
     "geocode": "HIFLD Prison Boundaries footprint centroid",
@@ -873,7 +893,7 @@
     "hifld_name": "YOUTHFUL OFFENDER SYSTEM",
     "hifld_source_date": "2017-09-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25",
+    "retrieved": "2026-12-10",
     "county": "Pueblo"
    },
    "geometry": {

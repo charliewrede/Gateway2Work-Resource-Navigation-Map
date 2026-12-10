@@ -15,10 +15,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Adams",
     "hours": "Monday-Friday, 7:30 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://adcogov.org/human-services",
     "county": "Adams"
    },
    "geometry": {
@@ -43,10 +44,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "APPROXIMATE - town center (street address did not geocode)",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Alamosa",
     "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.alamosacounty.org/171/Human-Services",
     "county": "Alamosa",
     "location_accuracy": "Approximate - town center (the street address could not be matched; the office is in this town)"
    },
@@ -72,10 +74,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Arapahoe",
     "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.arapahoeco.gov/Your-County/County-Departments/Human-Services",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -100,10 +103,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Archuleta",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://www.archuletacounty.gov/county-government/departments/department-of-human-services-dhs/",
     "county": "Archuleta"
    },
    "geometry": {
@@ -128,10 +132,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Baca",
     "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.bacacountyco.gov/departments/department-of-human-services/",
     "county": "Baca"
    },
    "geometry": {
@@ -156,10 +161,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Bent",
     "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://cdhs.colorado.gov/contact-your-county",
     "county": "Bent"
    },
    "geometry": {
@@ -184,10 +190,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Boulder",
     "hours": "Monday, Wednesday & Friday, 8 a.m.-4:30 PM",
     "office_type": "County human services",
+    "website": "https://bouldercounty.gov/departments/human-services/",
     "county": "Boulder"
    },
    "geometry": {
@@ -212,10 +219,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Boulder",
     "hours": "Tuesday & Thursday, 8 a.m.-1 p.m., 2 p.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://bouldercounty.gov/departments/human-services/",
     "county": "Boulder"
    },
    "geometry": {
@@ -240,10 +248,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Boulder",
     "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://bouldercounty.gov/departments/human-services/",
     "county": "Boulder"
    },
    "geometry": {
@@ -268,10 +277,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "osm-nominatim",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Broomfield",
     "hours": "Monday-Friday, 8:30 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://broomfield.org/260",
     "county": "Broomfield"
    },
    "geometry": {
@@ -296,10 +306,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "osm-street-approx",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Chaffee",
     "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.chaffeecounty.org/departments/human_services/index.php",
     "county": "Chaffee",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
@@ -325,10 +336,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Chaffee",
     "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.chaffeecounty.org/departments/human_services/index.php",
     "county": "Chaffee"
    },
    "geometry": {
@@ -353,10 +365,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Cheyenne",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://www.co.cheyenne.co.us/departments/human_services.html",
     "county": "Cheyenne"
    },
    "geometry": {
@@ -381,10 +394,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Clear Creek",
     "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.clearcreekcounty.us/113/Human-Services",
     "county": "Clear Creek"
    },
    "geometry": {
@@ -409,10 +423,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Clear Creek",
     "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.clearcreekcounty.us/113/Human-Services",
     "county": "Clear Creek"
    },
    "geometry": {
@@ -437,10 +452,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Conejos",
     "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://conejoscounty.colorado.gov/departments/department-of-social-services",
     "county": "Conejos"
    },
    "geometry": {
@@ -465,10 +481,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Costilla",
     "hours": "Monday-Thursday, 7 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "website": "https://cdhs.colorado.gov/contact-your-county",
     "county": "Costilla"
    },
    "geometry": {
@@ -493,10 +510,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Crowley",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://crowleycounty.colorado.gov/government-offices/human-services",
     "county": "Crowley"
    },
    "geometry": {
@@ -521,10 +539,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Custer",
     "hours": "Monday-Thursday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "http://dhs.custercountygov.com",
     "county": "Custer"
    },
    "geometry": {
@@ -549,10 +568,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Delta",
     "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.deltacountyco.gov/7/Human-Services",
     "county": "Delta"
    },
    "geometry": {
@@ -577,10 +597,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Denver",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services",
     "county": "Denver"
    },
    "geometry": {
@@ -605,10 +626,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Denver",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services",
     "county": "Denver"
    },
    "geometry": {
@@ -633,10 +655,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Denver",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services",
     "county": "Denver"
    },
    "geometry": {
@@ -661,10 +684,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Denver",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services",
     "county": "Denver"
    },
    "geometry": {
@@ -689,10 +713,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Dolores",
     "hours": "Monday-Thursday, 8 a.m.-4:30 p.m.; Friday, 8 a.m.-1:30 p.m.",
     "office_type": "County human services",
+    "website": "https://dolocnty.colorado.gov/social-services",
     "county": "Dolores"
    },
    "geometry": {
@@ -717,10 +742,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Douglas",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://www.douglasco.gov/human-services/",
     "county": "Douglas"
    },
    "geometry": {
@@ -745,10 +771,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Eagle",
     "hours": "Monday-Wednesday & Friday, 8:30-11:30 a.m., 12:30-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.eaglecounty.us/departments___services/human_services/index.php",
     "county": "Eagle"
    },
    "geometry": {
@@ -773,10 +800,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "osm-nominatim",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Eagle",
     "hours": "Monday-Wednesday & Friday, 8:30-11:30 a.m., 12:30-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.eaglecounty.us/departments___services/human_services/index.php",
     "county": "Eagle"
    },
    "geometry": {
@@ -801,10 +829,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "APPROXIMATE - town center (street address did not geocode)",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Eagle",
     "hours": "Monday-Wednesday & Friday, 8:30-11:30 a.m., 12:30-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.eaglecounty.us/departments___services/human_services/index.php",
     "county": "Eagle",
     "location_accuracy": "Approximate - town center (the street address could not be matched; the office is in this town)"
    },
@@ -830,10 +859,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "El Paso",
     "hours": "Monday-Friday, 7:30 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://humanservices.elpasoco.com/",
     "county": "El Paso"
    },
    "geometry": {
@@ -858,10 +888,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Elbert",
     "hours": "Monday-Thursday, 7:30 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://cdhs.colorado.gov/contact-your-county",
     "county": "Elbert"
    },
    "geometry": {
@@ -886,10 +917,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Fremont",
     "hours": "Monday-Friday, 7:30 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://fremontcountyco.gov/human-services/department-human-services",
     "county": "Fremont"
    },
    "geometry": {
@@ -914,10 +946,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Garfield",
     "hours": "Monday-Friday, 9 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://www.garfieldcountyco.gov/human-services/",
     "county": "Garfield"
    },
    "geometry": {
@@ -942,10 +975,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Garfield",
     "hours": "Monday-Friday, 9 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://www.garfieldcountyco.gov/human-services/",
     "county": "Garfield"
    },
    "geometry": {
@@ -970,10 +1004,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "osm-street-approx",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Gilpin",
     "hours": "Monday-Thursday, 7:30 a.m-5:30 p.m.",
     "office_type": "County human services",
+    "website": "https://gilpincounty.colorado.gov/departments-offices/human-services",
     "county": "Gilpin",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
@@ -999,11 +1034,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Grand",
     "hours": "Monday-Friday, 8:30 a.m.-12:30 p.m., 1:30-5 p.m.",
     "office_type": "County human services",
     "status_note": "Jackson and Grand counties share a human services department.",
+    "website": "https://www.co.grand.co.us/260/Human-Services",
     "county": "Grand"
    },
    "geometry": {
@@ -1028,11 +1064,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Gunnison",
     "hours": "Monday-Friday, 9 a.m.-4 p.m.",
     "office_type": "County human services",
     "status_note": "Gunnison and Hinsdale counties share a human services department.",
+    "website": "https://www.gunnisoncounty.org/149/Health-Human-Services",
     "county": "Gunnison"
    },
    "geometry": {
@@ -1057,12 +1094,13 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Hinsdale",
     "hours": "Monday-Friday, 9 a.m.-4 p.m.",
     "building": "Hinsdale County Public Health & Community Services",
     "office_type": "County human services",
     "status_note": "Gunnison and Hinsdale counties share a human services department.",
+    "website": "https://www.gunnisoncounty.org/149/Health-Human-Services",
     "county": "Hinsdale"
    },
    "geometry": {
@@ -1087,10 +1125,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Huerfano",
     "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "website": "https://huerfano.us/departments/human-services/",
     "county": "Huerfano"
    },
    "geometry": {
@@ -1115,11 +1154,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Jackson",
     "hours": "Monday-Thursday: 8:30 a.m.-5 p.m. (Closed for lunch 12:30-1:30 p.m.) Fridays: Walk-ins 8:30 a.m.-12:30 p.m. By appointment only 1:30-5 p.m.",
     "office_type": "County human services",
-    "status_note": "Jackson and Grand counties share a human services department.",
+    "status_note": "Jackson and Grand counties share a human services department.; CDHS notes that Jackson and Grand counties share a human services department; Grand County's page: https://www.co.grand.co.us/260/Human-Services",
+    "website": "https://cdhs.colorado.gov/contact-your-county",
     "county": "Jackson"
    },
    "geometry": {
@@ -1144,10 +1184,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Jefferson",
     "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.jeffco.us/4868/Human-Services",
     "county": "Jefferson"
    },
    "geometry": {
@@ -1172,10 +1213,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Kiowa",
     "hours": "Monday-Thursday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://kiowacounty.colorado.gov/government/departments/human-services",
     "county": "Kiowa"
    },
    "geometry": {
@@ -1200,10 +1242,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Kit Carson",
     "hours": "Monday-Thursday, 7:30 a.m.-4 p.m.; Friday, 7:30 a.m.-1 p.m.",
     "office_type": "County human services",
+    "website": "https://kitcarsoncounty.colorado.gov/departments/human-services",
     "county": "Kit Carson"
    },
    "geometry": {
@@ -1228,11 +1271,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "La Plata",
     "hours": "Monday - Friday, 8 a.m.-4:30 p.m.",
     "building": "Tech Center Plaza",
     "office_type": "County human services",
+    "website": "https://www.lpcgov.org/services/health_and_human_services/index.php",
     "county": "La Plata"
    },
    "geometry": {
@@ -1257,10 +1301,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Lake",
     "hours": "Monday-Friday, 8:30 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://www.lakecountyco.gov/503/Human-Services",
     "county": "Lake"
    },
    "geometry": {
@@ -1285,10 +1330,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Larimer",
     "hours": "Tuesday & Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.larimer.gov/humanservices",
     "county": "Larimer"
    },
    "geometry": {
@@ -1313,10 +1359,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Larimer",
     "hours": "Monday-Wednesday, Friday, 8:30 a.m.-4:30 p.m.; Thursday, 10 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.larimer.gov/humanservices",
     "county": "Larimer"
    },
    "geometry": {
@@ -1341,10 +1388,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Larimer",
     "hours": "Monday-Wednesday, Friday, 8:30 a.m.-4:30 p.m.; Thursday, 1 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://www.larimer.gov/humanservices",
     "county": "Larimer"
    },
    "geometry": {
@@ -1369,10 +1417,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Las Animas",
     "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://lasanimascounty.colorado.gov/department-of-human-services",
     "county": "Las Animas"
    },
    "geometry": {
@@ -1397,10 +1446,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Lincoln",
     "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://lincolncounty.colorado.gov/human-services",
     "county": "Lincoln"
    },
    "geometry": {
@@ -1425,10 +1475,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Logan",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://logancounty.colorado.gov/county-departments/human-services-assistance",
     "county": "Logan"
    },
    "geometry": {
@@ -1453,10 +1504,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Mesa",
     "hours": "Monday-Thursday, 7:30 am-4:30 p.m.; Friday 7:30-11:30 a.m.",
     "office_type": "County human services",
+    "website": "https://www.mesacounty.us/departments-and-services/human-services",
     "county": "Mesa"
    },
    "geometry": {
@@ -1481,11 +1533,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Mineral, Rio Grande",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
     "status_note": "Mineral and Rio Grande counties share a human services department.",
+    "website": "https://riograndecounty.colorado.gov/departments/social-services",
     "county": "Rio Grande"
    },
    "geometry": {
@@ -1510,10 +1563,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Moffat",
     "hours": "Monday-Friday, 9 a.m.-4 p.m.",
     "office_type": "County human services",
+    "status_note": "Moffat and Rio Blanco counties share one human services director.",
+    "website": "https://moffatcounty.colorado.gov/government/departments/department-of-human-services",
     "county": "Moffat"
    },
    "geometry": {
@@ -1538,10 +1593,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Montezuma",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://montezumacounty.gov/social-services/",
     "county": "Montezuma"
    },
    "geometry": {
@@ -1566,10 +1622,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Montrose",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://www.montrosecounty.net/107/Human-Services",
     "county": "Montrose"
    },
    "geometry": {
@@ -1594,10 +1651,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Morgan",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://morgancounty.colorado.gov/human-services",
     "county": "Morgan"
    },
    "geometry": {
@@ -1622,10 +1680,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Otero",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://oterocounty.colorado.gov/human-services",
     "county": "Otero"
    },
    "geometry": {
@@ -1650,10 +1709,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Ouray",
     "hours": "Monday-Thursday, 8:30 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://ouraycountyco.gov/153/Human-Services",
     "county": "Ouray"
    },
    "geometry": {
@@ -1678,10 +1738,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Park",
     "hours": "Monday-Thursday, 7 a.m.-12 p.m., 1-6 p.m.",
     "office_type": "County human services",
+    "website": "https://www.parkcountyco.gov/82/Human-Services",
     "county": "Park"
    },
    "geometry": {
@@ -1706,10 +1767,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Park",
     "hours": "Monday-Thursday, 7 a.m.-12 p.m., 1-6 p.m.",
     "office_type": "County human services",
+    "website": "https://www.parkcountyco.gov/82/Human-Services",
     "county": "Park"
    },
    "geometry": {
@@ -1734,10 +1796,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Phillips",
     "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://phillipscounty.colorado.gov/departments/human-services",
     "county": "Phillips"
    },
    "geometry": {
@@ -1762,10 +1825,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Pitkin",
     "hours": "Monday-Thursday, 9 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://pitkincounty.com/182/Human-Services",
     "county": "Pitkin"
    },
    "geometry": {
@@ -1790,10 +1854,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Prowers",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://www.prowersco.gov/departments/humanservices",
     "county": "Prowers"
    },
    "geometry": {
@@ -1818,10 +1883,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Pueblo",
     "hours": "Monday-Friday, 7:30 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://county.pueblo.org/human-services",
     "county": "Pueblo"
    },
    "geometry": {
@@ -1846,10 +1912,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Rio Blanco",
     "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "status_note": "Moffat and Rio Blanco counties share one human services director.",
+    "website": "https://rbc.us/554/Health-Human-Services",
     "county": "Rio Blanco"
    },
    "geometry": {
@@ -1874,10 +1942,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Rio Blanco",
     "hours": "Monday-Thursday, 7:30 a.m.-5:30 p.m.",
     "office_type": "County human services",
+    "status_note": "Moffat and Rio Blanco counties share one human services director.",
+    "website": "https://rbc.us/554/Health-Human-Services",
     "county": "Rio Blanco"
    },
    "geometry": {
@@ -1902,10 +1972,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Routt",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://www.co.routt.co.us/180/Human-Services",
     "county": "Routt"
    },
    "geometry": {
@@ -1930,10 +2001,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "osm-nominatim",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Saguache",
     "hours": "Monday - Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "status_note": "Saguache County's child support services moved to Rio Grande County DSS (May 2025).",
+    "website": "https://saguachecounty.colorado.gov/departments/social-services",
     "county": "Saguache"
    },
    "geometry": {
@@ -1958,10 +2031,12 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "San Juan",
     "hours": "Monday-Friday, 8 a.m.-12 p.m., 1-4 p.m.",
     "office_type": "County human services",
+    "status_note": "San Juan County contracts with La Plata County for child welfare and other social services.",
+    "website": "https://sanjuancounty.colorado.gov/index.php/social-services",
     "county": "San Juan"
    },
    "geometry": {
@@ -1986,10 +2061,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "San Miguel",
     "hours": "Monday-Friday, 8:30 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://sanmiguelcountyco.gov/202/Human-Services",
     "county": "San Miguel"
    },
    "geometry": {
@@ -2014,10 +2090,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Sedgwick",
     "hours": "Monday-Friday, 8 a.m.-4 p.m.",
     "office_type": "County human services",
+    "website": "https://sedgwickcounty.colorado.gov/departments/human-services",
     "county": "Sedgwick"
    },
    "geometry": {
@@ -2042,10 +2119,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "APPROXIMATE - town center (street address did not geocode)",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Southern Ute Indian Tribe",
     "building": "Mouache-Capote Building",
     "office_type": "Tribal social services",
+    "website": "https://southernute-nsn.gov/tribal-services/social-services",
     "county": "La Plata",
     "location_accuracy": "Approximate - town center (the street address could not be matched; the office is in this town)"
    },
@@ -2071,10 +2149,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "osm-nominatim",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Summit",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://www.summitcountyco.gov/services/health_human_services/human_services/index.php",
     "county": "Summit"
    },
    "geometry": {
@@ -2099,10 +2178,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Teller",
     "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://tellercounty.gov/Department-of-Human-Services",
     "county": "Teller"
    },
    "geometry": {
@@ -2127,10 +2207,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "osm-street-approx",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Ute Mountain Ute Tribe",
     "hours": "8 a.m.–4:30 p.m.",
     "office_type": "Tribal social services",
+    "website": "https://utemountainutetribe.com/social%20services.html",
     "county": "Montezuma",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
@@ -2156,10 +2237,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Washington",
     "hours": "Monday-Friday, 8 a.m.-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://washingtoncounty.colorado.gov/departments/human-services",
     "county": "Washington"
    },
    "geometry": {
@@ -2184,10 +2266,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Weld",
     "hours": "Monday-Friday, 8 a.m.-5 p.m.",
     "office_type": "County human services",
+    "website": "https://www.weld.gov/Government/Departments/Human-Services",
     "county": "Weld"
    },
    "geometry": {
@@ -2212,10 +2295,11 @@
     "source_url": "https://cdhs.colorado.gov/contact-your-county-human-services-department",
     "geocode": "census-rooftop",
     "verified": "Official CDHS county contact list, copied from the CDHS page by project staff 2026-12-01",
-    "retrieved": "2026-12-01",
+    "retrieved": "2026-12-10",
     "counties_served": "Yuma",
     "hours": "Monday-Friday, 8:30 AM-4:30 p.m.",
     "office_type": "County human services",
+    "website": "https://yumacounty.net/yuma-county-department-of-human-services/",
     "county": "Yuma"
    },
    "geometry": {

@@ -51,14 +51,15 @@ ADD = [
  dict(name="Asian Pacific Development Center (adult education, now via Aurora Mental Health & Recovery)",
       address="1537 Alton Street", city="Aurora", zip="80010", phone="303-923-6320",
       source="CDE 2024-28 AEFLA grantee list; address from Aurora Mental Health & Recovery program page",
-      source_url="https://auroramhr.org/?p=17271"),
+      source_url="https://auroramhr.org/?p=17271", website="https://auroramhr.org/?p=17271"),
  dict(name="Community Educational Outreach", address="7251 E 49th Avenue", city="Commerce City", zip="80022",
       phone="303-921-8600", source="CDE 2024-28 AEFLA grantee list; address from CDE adult ed program directory (2015)",
       source_url="https://www.cde.state.co.us/sites/default/files/docs/cdeadult/CO%20Adult%20Ed%20Programs_9%2025%2015%20(2).pdf",
-      status_note="Address from a 2015 CDE directory; confirm."),
+      status_note="Address from a 2015 CDE directory; confirm. No website found (2026-12-10); other listings give a Lakewood office at 1651 Kendall St."),
  dict(name="Larimer County Economic & Workforce Development (adult education)", address="200 W Oak Street, Suite 5000",
       city="Fort Collins", zip="80521", phone="970-498-6600",
-      source="CDE 2025-29 AELA grantee list; address from larimer.gov/ewd", source_url="https://www.larimer.gov/ewd"),
+      source="CDE 2025-29 AELA grantee list; address from larimer.gov/ewd", source_url="https://www.larimer.gov/ewd",
+      website="https://www.larimer.gov/ewd"),
 ]
 for r in ADD:
     note = r.pop("status_note", None)

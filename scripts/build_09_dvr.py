@@ -24,7 +24,7 @@ DIR = os.path.join(RAW, "dvr_2026-11-29")
 SRC = "Colorado Division of Vocational Rehabilitation (DVR), Contact Us page - Field Office Locations"
 URL = "https://dvr.colorado.gov/contact-us"
 VERIFIED = "Official DVR field office list, copied from the DVR Contact Us page by project staff 2026-11-29"
-WEBSITE = "https://dvr.colorado.gov/"
+WEBSITE = "https://dvr.colorado.gov/contact-us"   # lists every DVR field office (no per-office pages exist)
 HOURS = "Monday-Friday, 8:00 a.m.-5:00 p.m. (DVR: hours for all locations)"
 # Services, eligibility and waitlist: DVR describes these statewide (same at every
 # field office). Read from web-search summaries of DVR's own pages on 2026-11-30

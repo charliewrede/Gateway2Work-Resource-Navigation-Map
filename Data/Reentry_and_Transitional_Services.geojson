@@ -15,7 +15,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://www.coopminlc.com/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Logan"
    },
@@ -36,11 +36,12 @@
     "city": "Colorado Springs",
     "zip": "80909",
     "phone": "719-452-0393",
+    "website": "https://wageesco.org/community-partners/elk-meadow-enduring-connections/",
     "services": "Reentry services; WAGEES partner (Colorado Springs)",
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/elk-meadow-enduring-connections/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "El Paso"
    },
@@ -66,7 +67,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/hazelbrook/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "El Paso"
    },
@@ -92,7 +93,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/homeward-alliance/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Larimer"
    },
@@ -118,7 +119,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/life-line-colorado/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Denver"
    },
@@ -144,7 +145,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/loaves-and-fishes/",
     "geocode": "osm-street-approx",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Fremont",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
@@ -171,7 +172,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/manna/",
     "geocode": "osm-nominatim",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "La Plata"
    },
@@ -197,7 +198,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/second-chance-center/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Arapahoe"
    },
@@ -223,7 +224,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/servicios-de-la-raza/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Denver"
    },
@@ -249,7 +250,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/tdlbc/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Arapahoe"
    },
@@ -275,7 +276,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/the-empowerment-program/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Denver"
    },
@@ -296,11 +297,12 @@
     "city": "Grand Junction",
     "zip": "81501",
     "phone": "970-778-5558",
+    "website": "https://wageesco.org/community-partners/freedom-institute-grand-junction/",
     "services": "Reentry services; WAGEES partner (Grand Junction, Rifle, Craig by appointment)",
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/freedom-institute-grand-junction/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Mesa"
    },
@@ -321,11 +323,12 @@
     "city": "Montrose",
     "zip": "81401",
     "phone": "970-787-5972",
+    "website": "https://wageesco.org/community-partners/freedom-institute-montrose/",
     "services": "Reentry services; WAGEES partner (Montrose)",
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/freedom-institute-montrose/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Montrose"
    },
@@ -351,7 +354,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/the-pinon-project/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Montezuma"
    },
@@ -377,7 +380,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/the-reentry-initiative/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Boulder"
    },
@@ -403,7 +406,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/community-partners/the-rock-found/",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "county": "Weld"
    },
@@ -429,7 +432,7 @@
     "source": "Colorado WAGEES Community Partners roster (wageesco.org, LCCL)",
     "source_url": "https://wageesco.org/valley-wide",
     "geocode": "census-rooftop",
-    "retrieved": "2026-11-30",
+    "retrieved": "2026-12-10",
     "wagees_partner": "Yes",
     "verified": "WAGEES page printed ZIP as 80150 (typo); corrected to La Junta's 81050",
     "county": "Otero"

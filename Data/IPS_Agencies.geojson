@@ -4,6 +4,162 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "AllHealth Network (AHN) - Castle Rock",
+    "category": "IPS Agencies",
+    "address": "2356 Meadows Boulevard, Suite 230B",
+    "city": "Castle Rock",
+    "phone": "303-730-8858",
+    "website": "https://www.allhealthnetwork.org/locations/",
+    "source": "AllHealth Network (AHN) locations page (agency's own site)",
+    "source_url": "https://www.allhealthnetwork.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Arapahoe and Douglas counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.884683,
+     39.402072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "AllHealth Network (AHN) - Centennial (Arapahoe Medical Center)",
+    "category": "IPS Agencies",
+    "address": "13111 E Briarwood Avenue, Suite 260",
+    "city": "Centennial",
+    "phone": "303-730-8858",
+    "website": "https://www.allhealthnetwork.org/locations/",
+    "source": "AllHealth Network (AHN) locations page (agency's own site)",
+    "source_url": "https://www.allhealthnetwork.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Arapahoe and Douglas counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.835688,
+     39.59308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "AllHealth Network (AHN) - Crown Point Plaza (Parker)",
+    "category": "IPS Agencies",
+    "address": "9235 Crown Crest Boulevard, Suite 250",
+    "city": "Parker",
+    "phone": "303-730-8858",
+    "website": "https://www.allhealthnetwork.org/locations/",
+    "source": "AllHealth Network (AHN) locations page (agency's own site)",
+    "source_url": "https://www.allhealthnetwork.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Arapahoe and Douglas counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.773035,
+     39.550049
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "AllHealth Network (AHN) - DTC",
+    "category": "IPS Agencies",
+    "address": "155 Inverness Drive W, Suite 100",
+    "city": "Englewood",
+    "phone": "303-730-8858",
+    "website": "https://www.allhealthnetwork.org/locations/",
+    "source": "AllHealth Network (AHN) locations page (agency's own site)",
+    "source_url": "https://www.allhealthnetwork.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Arapahoe and Douglas counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.87337,
+     39.578909
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "AllHealth Network (AHN) - Dransfeldt (Parker)",
+    "category": "IPS Agencies",
+    "address": "10350 Dransfeldt Road",
+    "city": "Parker",
+    "phone": "303-730-8858",
+    "website": "https://www.allhealthnetwork.org/locations/",
+    "source": "AllHealth Network (AHN) locations page (agency's own site)",
+    "source_url": "https://www.allhealthnetwork.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Arapahoe and Douglas counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.771389,
+     39.528214
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "AllHealth Network (AHN) - Highlands Ranch",
+    "category": "IPS Agencies",
+    "address": "200 Plaza Drive, Suite 200",
+    "city": "Highlands Ranch",
+    "phone": "303-730-8858",
+    "website": "https://www.allhealthnetwork.org/locations/",
+    "source": "AllHealth Network (AHN) locations page (agency's own site)",
+    "source_url": "https://www.allhealthnetwork.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Arapahoe and Douglas counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Douglas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.990461,
+     39.558858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "AllHealth Network (AHN) - IPS",
     "category": "IPS Agencies",
     "address": "5500 S Sycamore Street",
@@ -15,8 +171,11 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Arapahoe and Douglas counties",
+    "website": "https://www.allhealthnetwork.org/news-updates/ips-at-allhealth-network-supporting-clients-on-the-path-to-employment/",
+    "program_info": "IPS run to fidelity: resume help, mock interviews, job development and placement. Clients must already be in AllHealth treatment beyond medication management alone.",
+    "site_type": "IPS provider (BHA list)",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -24,6 +183,193 @@
     "coordinates": [
      -105.014963,
      39.616828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "AllHealth Network (AHN) - Southwood (Littleton)",
+    "category": "IPS Agencies",
+    "address": "61 W Davies Avenue",
+    "city": "Littleton",
+    "phone": "303-730-8858",
+    "website": "https://www.allhealthnetwork.org/locations/",
+    "source": "AllHealth Network (AHN) locations page (agency's own site)",
+    "source_url": "https://www.allhealthnetwork.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Arapahoe and Douglas counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.988943,
+     39.58944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "AllHealth Network (AHN) - Wellness Center (Littleton)",
+    "category": "IPS Agencies",
+    "address": "5554 S Prince Street",
+    "city": "Littleton",
+    "phone": "303-730-8858",
+    "website": "https://www.allhealthnetwork.org/locations/",
+    "source": "AllHealth Network (AHN) locations page (agency's own site)",
+    "source_url": "https://www.allhealthnetwork.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Arapahoe and Douglas counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.016102,
+     39.616013
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Axis Health System - Cortez Integrated Healthcare",
+    "category": "IPS Agencies",
+    "address": "691 E Empire Street",
+    "city": "Cortez",
+    "zip": "81321",
+    "phone": "970-565-7946",
+    "website": "https://www.axishealthsystem.org/locations/cortez/cortez-integrated-healthcare/",
+    "source": "Axis Health System locations page (agency's own site)",
+    "source_url": "https://www.axishealthsystem.org/locations/cortez/cortez-integrated-healthcare/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Durango, Montrose, Gunnison, Crested Butte, Telluride, Pagosa Springs",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Montezuma"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.576218,
+     37.356107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Axis Health System - Delta",
+    "category": "IPS Agencies",
+    "address": "107 W 11th Street",
+    "city": "Delta",
+    "zip": "81416",
+    "phone": "970-252-3200",
+    "website": "https://www.axishealthsystem.org/locations/mental-health-delta/",
+    "source": "Axis Health System locations page (agency's own site)",
+    "source_url": "https://www.axishealthsystem.org/locations/mental-health-delta/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Durango, Montrose, Gunnison, Crested Butte, Telluride, Pagosa Springs",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Delta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.070846,
+     38.732601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Axis Health System - Dove Creek Integrated Healthcare",
+    "category": "IPS Agencies",
+    "address": "495 4th Street",
+    "city": "Dove Creek",
+    "zip": "81324",
+    "phone": "970-677-2291",
+    "website": "https://www.axishealthsystem.org/locations/dove-creek/dove-creek-integrated-healthcare/",
+    "source": "Axis Health System locations page (agency's own site)",
+    "source_url": "https://www.axishealthsystem.org/locations/dove-creek/dove-creek-integrated-healthcare/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Durango, Montrose, Gunnison, Crested Butte, Telluride, Pagosa Springs",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Dolores"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.911773,
+     37.764998
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Axis Health System - Durango Integrated Healthcare",
+    "category": "IPS Agencies",
+    "address": "150 Mercury Village Drive",
+    "city": "Durango",
+    "zip": "81303",
+    "phone": "970-335-2422",
+    "website": "https://www.axishealthsystem.org/locations/durango/durango-integrated/",
+    "source": "Axis Health System locations page (agency's own site)",
+    "source_url": "https://www.axishealthsystem.org/locations/durango/durango-integrated/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Durango, Montrose, Gunnison, Crested Butte, Telluride, Pagosa Springs",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "La Plata"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.868612,
+     37.239458
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Axis Health System - Gunnison",
+    "category": "IPS Agencies",
+    "address": "710 N Taylor Street",
+    "city": "Gunnison",
+    "zip": "81230",
+    "phone": "970-252-3200",
+    "website": "https://www.axishealthsystem.org/locations/mental-health-gunnison/",
+    "source": "Axis Health System locations page (agency's own site)",
+    "source_url": "https://www.axishealthsystem.org/locations/mental-health-gunnison/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Durango, Montrose, Gunnison, Crested Butte, Telluride, Pagosa Springs",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Gunnison"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.924247,
+     38.551138
     ]
    }
   },
@@ -41,8 +387,11 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Durango, Montrose, Gunnison, Crested Butte, Telluride, Pagosa Springs",
+    "website": "https://www.axishealthsystem.org/treatment-services/community-services/supported-employment-educational-services/",
+    "program_info": "IPS supported employment and education: a dedicated employment specialist, employer matching and follow-along check-ins. Call 970-252-3200 and ask for a Supported Employment Specialist.",
+    "site_type": "IPS provider (BHA list)",
     "county": "La Plata",
     "location_accuracy": "Address unconfirmed - sources list three different main offices"
    },
@@ -51,6 +400,60 @@
     "coordinates": [
      -107.824719,
      37.23491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Axis Health System - Montrose Behavioral Health",
+    "category": "IPS Agencies",
+    "address": "605 Miami Road",
+    "city": "Montrose",
+    "zip": "81401",
+    "phone": "970-252-3200",
+    "website": "https://www.axishealthsystem.org/locations/montrose/behavioral-health/",
+    "source": "Axis Health System locations page (agency's own site)",
+    "source_url": "https://www.axishealthsystem.org/locations/montrose/behavioral-health/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Durango, Montrose, Gunnison, Crested Butte, Telluride, Pagosa Springs",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Montrose"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.862571,
+     38.481815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Axis Health System - Pagosa Springs Integrated Healthcare",
+    "category": "IPS Agencies",
+    "address": "52 Village Drive",
+    "city": "Pagosa Springs",
+    "zip": "81147",
+    "phone": "970-264-2104",
+    "website": "https://www.axishealthsystem.org/pagosa-springs-integrated-healthcare/",
+    "source": "Axis Health System locations page (agency's own site)",
+    "source_url": "https://www.axishealthsystem.org/pagosa-springs-integrated-healthcare/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Durango, Montrose, Gunnison, Crested Butte, Telluride, Pagosa Springs",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Archuleta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.078051,
+     37.256507
     ]
    }
   },
@@ -68,8 +471,11 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Longmont and surrounding areas",
+    "website": "https://www.bhgrecovery.com/locations/longmont-co/",
+    "program_info": "Opioid treatment program (methadone, buprenorphine, naltrexone). BHG's site does not describe its IPS program; ask the Longmont clinic.",
+    "site_type": "IPS provider (BHA list)",
     "county": "Boulder"
    },
    "geometry": {
@@ -77,6 +483,168 @@
     "coordinates": [
      -105.105282,
      40.19958
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Akron",
+    "category": "IPS Agencies",
+    "address": "871 E 1st Street",
+    "city": "Akron",
+    "zip": "80720",
+    "phone": "970-345-2254",
+    "website": "https://www.centennialmhc.org/locations/akron/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/akron/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Washington"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.201664,
+     40.159278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Burlington",
+    "category": "IPS Agencies",
+    "address": "1291 Circle Drive",
+    "city": "Burlington",
+    "zip": "80807",
+    "phone": "719-346-8183",
+    "website": "https://www.centennialmhc.org/locations/burlington/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/burlington/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Kit Carson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.266931,
+     39.311419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Cheyenne Wells (by appointment)",
+    "category": "IPS Agencies",
+    "address": "80 E 1st Street N",
+    "city": "Cheyenne Wells",
+    "zip": "80810",
+    "phone": "719-346-8183",
+    "website": "https://www.centennialmhc.org/locations/cheyenne-wells/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/cheyenne-wells/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Cheyenne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.348528,
+     38.821297
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Elizabeth",
+    "category": "IPS Agencies",
+    "address": "650 E Walnut Street",
+    "city": "Elizabeth",
+    "zip": "80107",
+    "phone": "303-646-4519",
+    "website": "https://www.centennialmhc.org/locations/elizabeth/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/elizabeth/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Elbert"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.594444,
+     39.357084
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Fort Morgan",
+    "category": "IPS Agencies",
+    "address": "821 E Railroad Avenue",
+    "city": "Fort Morgan",
+    "zip": "80701",
+    "phone": "970-867-4924",
+    "website": "https://www.centennialmhc.org/locations/fortmorgan/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/fortmorgan/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Morgan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.7898,
+     40.248551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Holyoke",
+    "category": "IPS Agencies",
+    "address": "115 N Campbell Avenue",
+    "city": "Holyoke",
+    "zip": "80734",
+    "phone": "970-854-2114",
+    "website": "https://www.centennialmhc.org/locations/holyoke/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/holyoke/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Phillips"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.300752,
+     40.585911
     ]
    }
   },
@@ -94,8 +662,11 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "website": "https://www.centennialmhc.org/",
+    "program_info": "Community mental health center for 10 northeast Colorado counties. Its site does not describe IPS; ask any office.",
+    "site_type": "IPS provider (BHA list)",
     "county": "Logan"
    },
    "geometry": {
@@ -103,6 +674,141 @@
     "coordinates": [
      -103.214312,
      40.625371
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Julesburg",
+    "category": "IPS Agencies",
+    "address": "118 W 3rd Street",
+    "city": "Julesburg",
+    "zip": "80737",
+    "phone": "970-474-3769",
+    "website": "https://www.centennialmhc.org/locations/julesburg/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/julesburg/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Sedgwick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.264228,
+     40.988096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Limon",
+    "category": "IPS Agencies",
+    "address": "606 Main Street",
+    "city": "Limon",
+    "zip": "80828",
+    "phone": "719-775-2313",
+    "website": "https://www.centennialmhc.org/locations/limon/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/limon/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Lincoln"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -103.684033,
+     39.263083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Wray",
+    "category": "IPS Agencies",
+    "address": "365 W 2nd Street",
+    "city": "Wray",
+    "zip": "80758",
+    "phone": "970-332-3133",
+    "website": "https://www.centennialmhc.org/locations/wray/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/wray/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Yuma"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.225383,
+     40.079754
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Centennial Mental Health Center - Yuma",
+    "category": "IPS Agencies",
+    "address": "215 S Ash Street",
+    "city": "Yuma",
+    "zip": "80759",
+    "phone": "970-848-5412",
+    "website": "https://www.centennialmhc.org/locations/yuma/",
+    "source": "Centennial Mental Health Center locations page (agency's own site)",
+    "source_url": "https://www.centennialmhc.org/locations/yuma/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Cheyenne, Elbert, Kit Carson, Lincoln, Logan, Morgan, Phillips, Sedgwick, Washington, and Yuma Counties",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Yuma"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.725093,
+     40.124154
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Coalition for the Homeless - 48th Avenue Health Center (inside Denver Rescue Mission)",
+    "category": "IPS Agencies",
+    "address": "4600 E 48th Avenue",
+    "city": "Denver",
+    "zip": "80216",
+    "phone": "303-293-2220",
+    "website": "https://www.coloradocoalition.org/healthlocations",
+    "source": "Colorado Coalition for the Homeless locations page (agency's own site)",
+    "source_url": "https://www.coloradocoalition.org/healthlocations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Denver Metro Area",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.935109,
+     39.783353
     ]
    }
   },
@@ -119,8 +825,11 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Denver Metro Area",
+    "website": "https://employmentservices.coloradocoalition.org/",
+    "program_info": "Employment Services program of the Coalition; health centers at Stout Street, West End and 48th Avenue.",
+    "site_type": "IPS provider (BHA list)",
     "county": "Denver"
    },
    "geometry": {
@@ -128,6 +837,114 @@
     "coordinates": [
      -104.987789,
      39.751353
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Coalition for the Homeless - Stout Street Health Center",
+    "category": "IPS Agencies",
+    "address": "2130 Stout Street",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "303-293-2220",
+    "website": "https://www.coloradocoalition.org/healthlocations",
+    "source": "Colorado Coalition for the Homeless locations page (agency's own site)",
+    "source_url": "https://www.coloradocoalition.org/healthlocations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Denver Metro Area",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.98658,
+     39.750779
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Colorado Coalition for the Homeless - West End Health Center",
+    "category": "IPS Agencies",
+    "address": "5050 W Colfax Avenue",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "303-293-2220",
+    "website": "https://www.coloradocoalition.org/healthlocations",
+    "source": "Colorado Coalition for the Homeless locations page (agency's own site)",
+    "source_url": "https://www.coloradocoalition.org/healthlocations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Denver Metro Area",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.051504,
+     39.740271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Community Reach Center - Brighton",
+    "category": "IPS Agencies",
+    "address": "1850 E Egbert Street, Suite 200",
+    "city": "Brighton",
+    "zip": "80601",
+    "phone": "303-487-7240",
+    "website": "https://www.communityreachcenter.org/locations/",
+    "source": "Community Reach Center locations page (agency's own site)",
+    "source_url": "https://www.communityreachcenter.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Adams County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.799815,
+     39.983619
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Community Reach Center - Commerce City (opening soon)",
+    "category": "IPS Agencies",
+    "address": "18335 E 103rd Avenue, Suite 201",
+    "city": "Commerce City",
+    "zip": "80022",
+    "phone": "303-853-3500",
+    "website": "https://www.communityreachcenter.org/locations/",
+    "source": "Community Reach Center locations page (agency's own site)",
+    "source_url": "https://www.communityreachcenter.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Adams County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.775625,
+     39.884553
     ]
    }
   },
@@ -145,8 +962,11 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Adams County",
+    "website": "https://www.communityreachcenter.org/",
+    "program_info": "Adams County community mental health center. Its site does not describe IPS; ask any outpatient office.",
+    "site_type": "IPS provider (BHA list)",
     "county": "Adams"
    },
    "geometry": {
@@ -154,6 +974,114 @@
     "coordinates": [
      -104.99674,
      39.858849
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Community Reach Center - Northglenn",
+    "category": "IPS Agencies",
+    "address": "11285 Highline Drive",
+    "city": "Northglenn",
+    "zip": "80233",
+    "phone": "303-853-3500",
+    "website": "https://www.communityreachcenter.org/locations/",
+    "source": "Community Reach Center locations page (agency's own site)",
+    "source_url": "https://www.communityreachcenter.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Adams County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.984575,
+     39.901773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Community Reach Center - Westminster",
+    "category": "IPS Agencies",
+    "address": "3621 W 73rd Avenue",
+    "city": "Westminster",
+    "zip": "80030",
+    "phone": "303-853-3500",
+    "website": "https://www.communityreachcenter.org/locations/",
+    "source": "Community Reach Center locations page (agency's own site)",
+    "source_url": "https://www.communityreachcenter.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Adams County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.035401,
+     39.829149
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads' Turning Points - Alamosa Campus (outpatient)",
+    "category": "IPS Agencies",
+    "address": "2265 Lava Lane",
+    "city": "Alamosa",
+    "zip": "81101",
+    "phone": "719-589-5176",
+    "website": "https://www.crossroadstp.org/locations",
+    "source": "Crossroads' Turning Points locations page (agency's own site)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Pueblo and surrounding areas",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Alamosa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.869324,
+     37.449197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads' Turning Points - Bonforte Blvd (outpatient)",
+    "category": "IPS Agencies",
+    "address": "1615 Bonforte Boulevard",
+    "city": "Pueblo",
+    "zip": "81001",
+    "phone": "719-404-1992",
+    "website": "https://www.crossroadstp.org/locations",
+    "source": "Crossroads' Turning Points locations page (agency's own site)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Pueblo and surrounding areas",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Pueblo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.591766,
+     38.292957
     ]
    }
   },
@@ -171,10 +1099,13 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Pueblo and surrounding areas",
     "bha_name": "Crossroads Turning Point",
     "corrections_note": "BHA list spells it 'Crossroads Turning Point'; the agency's name is Crossroads' Turning Points.",
+    "website": "https://www.crossroadstp.org/",
+    "program_info": "Substance use treatment in Pueblo and southern Colorado. Its site does not describe IPS; ask the 13th Street campus.",
+    "site_type": "IPS provider (BHA list)",
     "county": "Pueblo"
    },
    "geometry": {
@@ -182,6 +1113,168 @@
     "coordinates": [
      -104.60107,
      38.279082
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads' Turning Points - Lamar (outpatient, DUI)",
+    "category": "IPS Agencies",
+    "address": "3501 S Main Street",
+    "city": "Lamar",
+    "zip": "81052",
+    "phone": "719-336-2600",
+    "website": "https://www.crossroadstp.org/locations",
+    "source": "Crossroads' Turning Points locations page (agency's own site)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Pueblo and surrounding areas",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Prowers"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -102.61666,
+     38.058267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads' Turning Points - Maxwell Street (outpatient)",
+    "category": "IPS Agencies",
+    "address": "1026 Maxwell Street",
+    "city": "Colorado Springs",
+    "zip": "80906",
+    "phone": "719-419-7959",
+    "website": "https://www.crossroadstp.org/locations",
+    "source": "Crossroads' Turning Points locations page (agency's own site)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Pueblo and surrounding areas",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.779916,
+     38.774554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads' Turning Points - Monte Vista (by appointment)",
+    "category": "IPS Agencies",
+    "address": "739 1st Avenue",
+    "city": "Monte Vista",
+    "zip": "81144",
+    "phone": "719-852-3955",
+    "website": "https://www.crossroadstp.org/locations",
+    "source": "Crossroads' Turning Points locations page (agency's own site)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Pueblo and surrounding areas",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Rio Grande"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.148939,
+     37.580569
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads' Turning Points - PIVOT (justice-involved treatment)",
+    "category": "IPS Agencies",
+    "address": "121 E Northern Avenue",
+    "city": "Pueblo",
+    "zip": "81006",
+    "phone": "719-696-9345",
+    "website": "https://www.crossroadstp.org/locations",
+    "source": "Crossroads' Turning Points locations page (agency's own site)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Pueblo and surrounding areas",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Pueblo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.610513,
+     38.244183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads' Turning Points - Trinidad",
+    "category": "IPS Agencies",
+    "address": "1004 Carbon Place",
+    "city": "Trinidad",
+    "zip": "81082",
+    "phone": "719-846-4481",
+    "website": "https://www.crossroadstp.org/locations",
+    "source": "Crossroads' Turning Points locations page (agency's own site)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Pueblo and surrounding areas",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Las Animas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.509768,
+     37.163955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Crossroads' Turning Points - Walsenburg",
+    "category": "IPS Agencies",
+    "address": "615 Russell Avenue",
+    "city": "Walsenburg",
+    "zip": "81089",
+    "phone": "719-738-2076",
+    "website": "https://www.crossroadstp.org/locations",
+    "source": "Crossroads' Turning Points locations page (agency's own site)",
+    "source_url": "https://www.crossroadstp.org/locations",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Pueblo and surrounding areas",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Huerfano"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.779026,
+     37.623642
     ]
    }
   },
@@ -199,8 +1292,11 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Colorado Springs, El Paso, Park, Teller",
+    "website": "https://diversushealth.org/",
+    "program_info": "Pikes Peak region community mental health center (formerly AspenPointe). Its site does not list IPS or clinic addresses; call 844-493-8255.",
+    "site_type": "IPS provider (BHA list)",
     "county": "El Paso"
    },
    "geometry": {
@@ -208,6 +1304,115 @@
     "coordinates": [
      -104.785503,
      38.829893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson Center for Mental Health - Alameda Office",
+    "category": "IPS Agencies",
+    "address": "5801 W Alameda Avenue",
+    "city": "Lakewood",
+    "zip": "80226",
+    "phone": "303-425-0300",
+    "website": "https://www.jcmh.org/locations/",
+    "source": "Jefferson Center for Mental Health locations page (agency's own site)",
+    "source_url": "https://www.jcmh.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Jefferson County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.060353,
+     39.711228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson Center for Mental Health - Clear Creek County Health and Wellness Center (by appointment)",
+    "category": "IPS Agencies",
+    "address": "1969 Miner Street",
+    "city": "Idaho Springs",
+    "zip": "80452",
+    "phone": "303-425-0300",
+    "website": "https://www.jcmh.org/locations/",
+    "source": "Jefferson Center for Mental Health locations page (agency's own site)",
+    "source_url": "https://www.jcmh.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Jefferson County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Clear Creek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.511806,
+     39.742098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson Center for Mental Health - Evergreen Office",
+    "category": "IPS Agencies",
+    "address": "31207 Keats Way, Suite 202",
+    "city": "Evergreen",
+    "zip": "80439",
+    "phone": "303-425-0300",
+    "website": "https://www.jcmh.org/locations/",
+    "source": "Jefferson Center for Mental Health locations page (agency's own site)",
+    "source_url": "https://www.jcmh.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Jefferson County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.353637,
+     39.659774
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson Center for Mental Health - Gilpin County Public Health Building (by appointment)",
+    "category": "IPS Agencies",
+    "address": "15193 Highway 119",
+    "city": "Black Hawk",
+    "zip": "80422",
+    "phone": "303-425-0300",
+    "website": "https://www.jcmh.org/locations/",
+    "source": "Jefferson Center for Mental Health locations page (agency's own site)",
+    "source_url": "https://www.jcmh.org/locations/",
+    "geocode": "osm-street-approx",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Jefferson County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Gilpin",
+    "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.493463,
+     39.802031
     ]
    }
   },
@@ -225,8 +1430,11 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Jefferson County",
+    "website": "https://www.jcmh.org/supporting-mental-health-through-vocational-services/",
+    "program_info": "Vocational services free to anyone in Jefferson Center treatment; refer through your therapist or by phone (303-425-0300).",
+    "site_type": "IPS provider (BHA list)",
     "county": "Jefferson"
    },
    "geometry": {
@@ -240,19 +1448,209 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "North Range Behavioral Health - IPS",
+    "name": "Jefferson Center for Mental Health - North Wadsworth Office",
+    "category": "IPS Agencies",
+    "address": "7828 Vance Drive",
+    "city": "Arvada",
+    "zip": "80003",
+    "phone": "303-425-0300",
+    "website": "https://www.jcmh.org/locations/",
+    "source": "Jefferson Center for Mental Health locations page (agency's own site)",
+    "source_url": "https://www.jcmh.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Jefferson County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.079344,
+     39.839185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson Center for Mental Health - Union Square Health Plaza",
+    "category": "IPS Agencies",
+    "address": "12055 W 2nd Place",
+    "city": "Lakewood",
+    "zip": "80228",
+    "phone": "303-425-0300",
+    "website": "https://www.jcmh.org/locations/",
+    "source": "Jefferson Center for Mental Health locations page (agency's own site)",
+    "source_url": "https://www.jcmh.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Jefferson County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.134028,
+     39.718509
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jefferson Center for Mental Health - West Colfax Office",
+    "category": "IPS Agencies",
+    "address": "9485 W Colfax Avenue",
+    "city": "Lakewood",
+    "zip": "80215",
+    "phone": "303-425-0300",
+    "website": "https://www.jcmh.org/locations/",
+    "source": "Jefferson Center for Mental Health locations page (agency's own site)",
+    "source_url": "https://www.jcmh.org/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Jefferson County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.103446,
+     39.740328
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health - Counseling Center at Carbon Valley",
+    "category": "IPS Agencies",
+    "address": "5901 Majestic Street",
+    "city": "Frederick",
+    "zip": "80504",
+    "phone": "970-347-2126",
+    "website": "https://northrange.org/about-us/locations/",
+    "source": "North Range Behavioral Health locations page (agency's own site)",
+    "source_url": "https://northrange.org/about-us/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Weld County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.944867,
+     40.10954
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health - Counseling Center at Fort Lupton",
+    "category": "IPS Agencies",
+    "address": "145 1st Street",
+    "city": "Fort Lupton",
+    "zip": "80621",
+    "phone": "970-347-2129",
+    "website": "https://northrange.org/about-us/locations/",
+    "source": "North Range Behavioral Health locations page (agency's own site)",
+    "source_url": "https://northrange.org/about-us/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Weld County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.817509,
+     40.080217
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health - Counseling Center at West Greeley",
+    "category": "IPS Agencies",
+    "address": "7251 W 20th Street, Building C",
+    "city": "Greeley",
+    "zip": "80634",
+    "phone": "970-347-2123",
+    "website": "https://northrange.org/about-us/locations/",
+    "source": "North Range Behavioral Health locations page (agency's own site)",
+    "source_url": "https://northrange.org/about-us/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Weld County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.797039,
+     40.406916
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health - Counseling Center at Windsor",
+    "category": "IPS Agencies",
+    "address": "1170 W Ash Street, Suite 100",
+    "city": "Windsor",
+    "zip": "80550",
+    "phone": "970-347-2320",
+    "website": "https://northrange.org/about-us/locations/",
+    "source": "North Range Behavioral Health locations page (agency's own site)",
+    "source_url": "https://northrange.org/about-us/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Weld County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.919388,
+     40.480736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health - Dale Peterson Building (adult intensive services)",
     "category": "IPS Agencies",
     "address": "1306 11th Avenue",
     "city": "Greeley",
     "zip": "80631",
     "phone": "970-347-2120",
-    "services": "IPS supported employment (rapid job search, competitive jobs, integrated with treatment)",
-    "source": "Colorado Behavioral Health Administration (BHA), Individual Placement and Support page - Colorado IPS Providers; address: main office (Layer 23)",
-    "source_url": "https://bha.colorado.gov/behavioral-health/ips",
+    "website": "https://northrange.org/about-us/locations/",
+    "source": "North Range Behavioral Health locations page (agency's own site)",
+    "source_url": "https://northrange.org/about-us/locations/",
     "geocode": "census-rooftop",
-    "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
     "area_served": "Weld County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
     "county": "Weld"
    },
    "geometry": {
@@ -260,6 +1658,172 @@
     "coordinates": [
      -104.696226,
      40.418312
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health - Frontier House (clubhouse; vocational and educational services)",
+    "category": "IPS Agencies",
+    "address": "1407 8th Avenue",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-347-2128",
+    "website": "https://northrange.org/about-us/locations/",
+    "source": "North Range Behavioral Health locations page (agency's own site)",
+    "source_url": "https://northrange.org/about-us/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Weld County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.690979,
+     40.416899
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health - IPS",
+    "category": "IPS Agencies",
+    "address": "1260 H Street",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-347-2120",
+    "services": "IPS supported employment (rapid job search, competitive jobs, integrated with treatment)",
+    "source": "Colorado Behavioral Health Administration (BHA), Individual Placement and Support page - Colorado IPS Providers; address: North Range locations page: IPS is offered at the Island Grove Center/H Street Building",
+    "source_url": "https://bha.colorado.gov/behavioral-health/ips",
+    "geocode": "census-rooftop",
+    "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
+    "retrieved": "2026-12-10",
+    "area_served": "Weld County",
+    "bha_name": "North Range Behavioral Health",
+    "corrections_note": "Moved 2026-12-10 from the 1306 11th Ave main office to 1260 H St, the site North Range's own locations page names for IPS.",
+    "website": "https://northrange.org/network-of-services/adult-services/",
+    "program_info": "Supported Employment through IPS for people with mental illness and/or substance use disorders, at the Island Grove Center/H Street Building. Frontier House clubhouse (1407 8th Ave) also offers vocational and educational help.",
+    "site_type": "IPS provider (BHA list)",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.699104,
+     40.44542
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "North Range Behavioral Health - Main Center",
+    "category": "IPS Agencies",
+    "address": "1300 N 17th Avenue",
+    "city": "Greeley",
+    "zip": "80631",
+    "phone": "970-347-2120",
+    "website": "https://northrange.org/about-us/locations/",
+    "source": "North Range Behavioral Health locations page (agency's own site)",
+    "source_url": "https://northrange.org/about-us/locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Weld County",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Weld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.70039,
+     40.449907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SummitStone Health Partners - Estes Park",
+    "category": "IPS Agencies",
+    "address": "1950 Red Tail Hawk Drive",
+    "city": "Estes Park",
+    "zip": "80517",
+    "phone": "970-586-9105",
+    "website": "https://www.summitstone.org/all-locations/",
+    "source": "SummitStone Health Partners locations page (agency's own site)",
+    "source_url": "https://www.summitstone.org/all-locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Fort Collins, Loveland, Estes Park",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.489963,
+     40.388924
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SummitStone Health Partners - Fort Collins - Bristlecone",
+    "category": "IPS Agencies",
+    "address": "114 Bristlecone Drive",
+    "city": "Fort Collins",
+    "zip": "80524",
+    "phone": "970-494-4200",
+    "website": "https://www.summitstone.org/all-locations/",
+    "source": "SummitStone Health Partners locations page (agency's own site)",
+    "source_url": "https://www.summitstone.org/all-locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Fort Collins, Loveland, Estes Park",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.076249,
+     40.60705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SummitStone Health Partners - Fort Collins - Centre",
+    "category": "IPS Agencies",
+    "address": "700 Centre Avenue",
+    "city": "Fort Collins",
+    "zip": "80526",
+    "phone": "970-494-4200",
+    "website": "https://www.summitstone.org/all-locations/",
+    "source": "SummitStone Health Partners locations page (agency's own site)",
+    "source_url": "https://www.summitstone.org/all-locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Fort Collins, Loveland, Estes Park",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.089022,
+     40.556657
     ]
    }
   },
@@ -277,10 +1841,13 @@
     "source_url": "https://bha.colorado.gov/behavioral-health/ips",
     "geocode": "census-rooftop",
     "verified": "Official BHA IPS provider list, copied from the BHA page by project staff 2026-11-29",
-    "retrieved": "2026-11-29",
+    "retrieved": "2026-12-10",
     "area_served": "Fort Collins, Loveland, Estes Park",
     "bha_name": "Summit Stone Health Partners",
     "corrections_note": "BHA list spells it 'Summit Stone'; the agency's name is SummitStone Health Partners.",
+    "website": "https://www.summitstone.org/",
+    "program_info": "Larimer County mental health center. Its site does not describe IPS; Spirit Crossing Clubhouse offers employment assistance (970-786-2002).",
+    "site_type": "IPS provider (BHA list)",
     "county": "Larimer"
    },
    "geometry": {
@@ -288,6 +1855,60 @@
     "coordinates": [
      -105.055029,
      40.576205
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SummitStone Health Partners - Loveland - Orchards",
+    "category": "IPS Agencies",
+    "address": "221 E 29th Street, Suite 101",
+    "city": "Loveland",
+    "zip": "80538",
+    "phone": "970-494-4200",
+    "website": "https://www.summitstone.org/all-locations/",
+    "source": "SummitStone Health Partners locations page (agency's own site)",
+    "source_url": "https://www.summitstone.org/all-locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Fort Collins, Loveland, Estes Park",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.075551,
+     40.421746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "SummitStone Health Partners - Loveland - Wilson",
+    "category": "IPS Agencies",
+    "address": "1250 N Wilson Avenue",
+    "city": "Loveland",
+    "zip": "80537",
+    "phone": "970-494-4200",
+    "website": "https://www.summitstone.org/all-locations/",
+    "source": "SummitStone Health Partners locations page (agency's own site)",
+    "source_url": "https://www.summitstone.org/all-locations/",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-12-10",
+    "site_type": "Other location of an IPS agency (ask about IPS)",
+    "area_served": "Fort Collins, Loveland, Estes Park",
+    "program_info": "Outpatient site of a BHA-listed IPS agency. The agency's site does not say IPS is offered here; ask staff to be referred to the IPS team.",
+    "county": "Larimer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.110299,
+     40.406822
     ]
    }
   }

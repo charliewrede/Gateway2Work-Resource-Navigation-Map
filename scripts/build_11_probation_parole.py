@@ -78,6 +78,76 @@ for c, host in SERVED.items():
 print("probation offices:", len(feats))
 print("counties with no office page address:", no_office)
 
+# Additional probation offices listed on the same county pages (the parse
+# above keeps only each page's first office). Added 2026-12-10 after a
+# county-by-county read of Data/raw/judicial/*.html.
+EXTRA = [  # (county page key, office name, street, city, zip)
+ ("adams", "Commerce City Probation Office", "4201 E 72nd Avenue", "Commerce City", "80022"),
+ ("adams", "Brighton Probation Office", "332 N 19th Avenue", "Brighton", "80601"),
+ ("adams", "Brighton Courthouse Probation Office", "1100 Judicial Center Drive, 3rd Floor", "Brighton", "80601"),
+ ("arapahoe", "Lima Probation - Main Office", "6904 S Lima Street", "Centennial", "80112"),
+ ("arapahoe", "Littleton Probation Office", "1610 W Littleton Boulevard, 2nd Floor", "Littleton", "80120"),
+ ("arapahoe", "Arapahoe County - Aurora Probation Office", "15400 E 14th Place", "Aurora", "80011"),
+ ("boulder", "Boulder County Combined Court - Longmont (Probation)", "1035 Kimbark Street", "Longmont", "80501"),
+ ("douglas", "Douglas County Probation - Lansing Office", "11045 E Lansing Circle", "Englewood", "80112"),
+ ("eagle", "Eagle County - El Jebel Probation Office", "20 Eagle County Drive, Suite B", "Carbondale", "81623"),
+ ("garfield", "Rifle Probation Department", "200 E 18th Street, Suite 105", "Rifle", "81650"),
+ ("larimer", "Larimer County Probation - Midpoint Office", "2555 Midpoint Drive, Suite B", "Fort Collins", "80525"),
+ ("larimer", "Larimer County Probation - Loveland Office", "810 E 10th Street, Suite 100", "Loveland", "80537"),
+ ("park", "Park County Probation Office - Bailey", "59865 Hwy 285", "Bailey", "80421"),
+ ("rio-grande", "Monte Vista Probation Office", "95 First Avenue", "Monte Vista", "81144"),
+ ("weld", "Fort Lupton Probation Office", "2960 9th Street", "Fort Lupton", "80621"),
+]
+# El Jebel (Eagle County Community Center, 20 Eagle County Dr) does not
+# geocode; placed at El Jebel's center, as the county human services office
+# in the same building is on Layer 19.
+from common import set_manual
+set_manual("20 Eagle County Drive, Carbondale, CO 81623", -107.089984, 39.395541,
+           "APPROXIMATE - El Jebel town center (street address did not geocode)")
+for ckey, oname, street, city, z in EXTRA:
+    cname = ckey.replace("-", " ").title()
+    f, p = geocoded_feature(dict(name=oname, address=street, city=city, zip=z, county=cname), CAT,
+                            "Colorado Judicial Branch, county probation location page", found[ckey])
+    if p: probs.append(p); continue
+    f["properties"].update(office_type="Probation (Colorado Judicial Branch)", counties_served=cname)
+    feats.append(f)
+# Otero County: the county page names no office; the Judicial "La Junta
+# Office - Otero County - Main Office" location page gives the courthouse
+# (Room 201 there; another Judicial listing says Room 207).
+f, p = geocoded_feature(dict(name="La Junta Probation Office - Otero County (Main Office)", address="13 W 3rd Street",
+                             city="La Junta", zip="81050", county="Otero", phone="719-384-5973"), CAT,
+                        "Colorado Judicial Branch, La Junta Office - Otero County - Main Office location page",
+                        "https://www.coloradojudicial.gov/location/la-junta-office-otero-county-main-office")
+if not p:
+    f["properties"].update(office_type="Probation (Colorado Judicial Branch)", counties_served="Otero",
+                           fax="719-384-2329",
+                           status_note="Otero County Courthouse; Judicial listings give Room 201 and Room 207. "
+                                       "The 16th Judicial District also has satellite offices in Las Animas, Ordway and Rocky Ford.")
+    feats.append(f)
+else:
+    probs.append(p)
+
+# Judicial district for every probation office (C.R.S. 13-5-101 ff.; 23rd
+# district, split from the 18th, in effect since Jan 2025). The district
+# also appears on each county probation page.
+JD = {}
+for d, cs in {"1st": "Gilpin Jefferson", "2nd": "Denver", "3rd": "Huerfano Las_Animas", "4th": "El_Paso Teller",
+              "5th": "Clear_Creek Eagle Lake Summit", "6th": "Archuleta La_Plata San_Juan",
+              "7th": "Delta Gunnison Hinsdale Montrose Ouray San_Miguel", "8th": "Jackson Larimer",
+              "9th": "Garfield Pitkin Rio_Blanco", "10th": "Pueblo", "11th": "Chaffee Custer Fremont Park",
+              "12th": "Alamosa Conejos Costilla Mineral Rio_Grande Saguache",
+              "13th": "Kit_Carson Logan Morgan Phillips Sedgwick Washington Yuma", "14th": "Grand Moffat Routt",
+              "15th": "Baca Cheyenne Kiowa Prowers", "16th": "Bent Crowley Otero", "17th": "Adams Broomfield",
+              "18th": "Arapahoe", "19th": "Weld", "20th": "Boulder", "21st": "Mesa", "22nd": "Dolores Montezuma",
+              "23rd": "Douglas Elbert Lincoln"}.items():
+    for c in cs.split():
+        JD[c.replace("_", " ")] = d + " Judicial District"
+for f in feats:
+    pr = f["properties"]
+    pr["judicial_district"] = JD.get(pr.get("county"))
+    pr["website"] = pr.get("source_url")          # the office's own Judicial Branch page
+print("probation offices incl. extra offices:", len(feats))
+
 # ---- CDOC Adult Parole -------------------------------------------------------
 # Office list, addresses, phones and hours: CDOC Division of Adult Parole,
 # "Parole Offices" page. cdoc.colorado.gov blocks automated tools, so project
@@ -157,7 +227,7 @@ for o in parole:
         probs.append(p); continue
     f["properties"]["zip"] = z                        # show the ZIP as CDOC lists it
     f["properties"].update({k: v for k, v in dict(
-        office_type="Parole (CDOC Division of Adult Parole)", fax=o.get("fax"), hours=o.get("hours"),
+        office_type="Parole (CDOC Division of Adult Parole)", website=PAROLE_URL, fax=o.get("fax"), hours=o.get("hours"),
         manager=o.get("manager"),
         counties_served=COVER.get(o["city"]), counties_served_source="WAGEES Adult Parole Locations page" if o["city"] in COVER else None,
         corrections_note=note,

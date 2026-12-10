@@ -95,6 +95,86 @@ for r in recs:
         s["depts"].append(r["dept"]); s["counties"].append(r["county"].replace(" County", ""))
         if r["note"]: s["notes"].append(r["note"])
 
+# Each department's own web page (found 2026-12-10 from each county's site or
+# from search results that list the county page). Counties marked "CDHS" have
+# no department page that could be found; they link to the CDHS county list.
+CDHS_LIST = "https://cdhs.colorado.gov/contact-your-county"
+WEB = {
+ "Adams": "https://adcogov.org/human-services",
+ "Alamosa": "https://www.alamosacounty.org/171/Human-Services",
+ "Arapahoe": "https://www.arapahoeco.gov/Your-County/County-Departments/Human-Services",
+ "Archuleta": "https://www.archuletacounty.gov/county-government/departments/department-of-human-services-dhs/",
+ "Baca": "https://www.bacacountyco.gov/departments/department-of-human-services/",
+ "Bent": "CDHS",
+ "Boulder": "https://bouldercounty.gov/departments/human-services/",
+ "Broomfield": "https://broomfield.org/260",
+ "Chaffee": "https://www.chaffeecounty.org/departments/human_services/index.php",
+ "Cheyenne": "https://www.co.cheyenne.co.us/departments/human_services.html",
+ "Clear Creek": "https://www.clearcreekcounty.us/113/Human-Services",
+ "Conejos": "https://conejoscounty.colorado.gov/departments/department-of-social-services",
+ "Costilla": "CDHS",
+ "Crowley": "https://crowleycounty.colorado.gov/government-offices/human-services",
+ "Custer": "http://dhs.custercountygov.com",
+ "Delta": "https://www.deltacountyco.gov/7/Human-Services",
+ "Denver": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services",
+ "Dolores": "https://dolocnty.colorado.gov/social-services",
+ "Douglas": "https://www.douglasco.gov/human-services/",
+ "Eagle": "https://www.eaglecounty.us/departments___services/human_services/index.php",
+ "El Paso": "https://humanservices.elpasoco.com/",
+ "Elbert": "CDHS",
+ "Fremont": "https://fremontcountyco.gov/human-services/department-human-services",
+ "Garfield": "https://www.garfieldcountyco.gov/human-services/",
+ "Gilpin": "https://gilpincounty.colorado.gov/departments-offices/human-services",
+ "Grand": "https://www.co.grand.co.us/260/Human-Services",
+ "Gunnison": "https://www.gunnisoncounty.org/149/Health-Human-Services",
+ "Hinsdale": "https://www.gunnisoncounty.org/149/Health-Human-Services",
+ "Huerfano": "https://huerfano.us/departments/human-services/",
+ "Jackson": "CDHS",
+ "Jefferson": "https://www.jeffco.us/4868/Human-Services",
+ "Kiowa": "https://kiowacounty.colorado.gov/government/departments/human-services",
+ "Kit Carson": "https://kitcarsoncounty.colorado.gov/departments/human-services",
+ "La Plata": "https://www.lpcgov.org/services/health_and_human_services/index.php",
+ "Lake": "https://www.lakecountyco.gov/503/Human-Services",
+ "Larimer": "https://www.larimer.gov/humanservices",
+ "Las Animas": "https://lasanimascounty.colorado.gov/department-of-human-services",
+ "Lincoln": "https://lincolncounty.colorado.gov/human-services",
+ "Logan": "https://logancounty.colorado.gov/county-departments/human-services-assistance",
+ "Mesa": "https://www.mesacounty.us/departments-and-services/human-services",
+ "Mineral": "https://riograndecounty.colorado.gov/departments/social-services",
+ "Rio Grande": "https://riograndecounty.colorado.gov/departments/social-services",
+ "Moffat": "https://moffatcounty.colorado.gov/government/departments/department-of-human-services",
+ "Montezuma": "https://montezumacounty.gov/social-services/",
+ "Montrose": "https://www.montrosecounty.net/107/Human-Services",
+ "Morgan": "https://morgancounty.colorado.gov/human-services",
+ "Otero": "https://oterocounty.colorado.gov/human-services",
+ "Ouray": "https://ouraycountyco.gov/153/Human-Services",
+ "Park": "https://www.parkcountyco.gov/82/Human-Services",
+ "Phillips": "https://phillipscounty.colorado.gov/departments/human-services",
+ "Pitkin": "https://pitkincounty.com/182/Human-Services",
+ "Prowers": "https://www.prowersco.gov/departments/humanservices",
+ "Pueblo": "https://county.pueblo.org/human-services",
+ "Rio Blanco": "https://rbc.us/554/Health-Human-Services",
+ "Routt": "https://www.co.routt.co.us/180/Human-Services",
+ "Saguache": "https://saguachecounty.colorado.gov/departments/social-services",
+ "San Juan": "https://sanjuancounty.colorado.gov/index.php/social-services",
+ "San Miguel": "https://sanmiguelcountyco.gov/202/Human-Services",
+ "Sedgwick": "https://sedgwickcounty.colorado.gov/departments/human-services",
+ "Summit": "https://www.summitcountyco.gov/services/health_human_services/human_services/index.php",
+ "Teller": "https://tellercounty.gov/Department-of-Human-Services",
+ "Washington": "https://washingtoncounty.colorado.gov/departments/human-services",
+ "Weld": "https://www.weld.gov/Government/Departments/Human-Services",
+ "Yuma": "https://yumacounty.net/yuma-county-department-of-human-services/",
+ "Southern Ute Indian Tribe": "https://southernute-nsn.gov/tribal-services/social-services",
+ "Ute Mountain Ute Tribe": "https://utemountainutetribe.com/social%20services.html",
+}
+NOTES = {
+ "Jackson": "CDHS notes that Jackson and Grand counties share a human services department; Grand County's page: https://www.co.grand.co.us/260/Human-Services",
+ "Moffat": "Moffat and Rio Blanco counties share one human services director.",
+ "Rio Blanco": "Moffat and Rio Blanco counties share one human services director.",
+ "San Juan": "San Juan County contracts with La Plata County for child welfare and other social services.",
+ "Saguache": "Saguache County's child support services moved to Rio Grande County DSS (May 2025).",
+}
+
 feats, probs, skipped = [], [], []
 multi = {}
 for s in sites.values():
@@ -127,7 +207,12 @@ for s in sites.values():
     f["properties"].update({k: v for k, v in dict(
         counties_served=", ".join(dict.fromkeys(s["counties"])), hours=s["hours"], building=s["building"],
         office_type="Tribal social services" if tribal else "County human services",
-        status_note="; ".join(dict.fromkeys(s["notes"])) or None).items() if v})
+        status_note="; ".join(dict.fromkeys(s["notes"] + [NOTES[c] for c in s["counties"] if c in NOTES])) or None).items() if v})
+    key = next((c for c in s["counties"] if c in WEB), None)
+    if key is None:
+        probs.append(f"NO WEBSITE KEY: {s['counties']}")
+    else:
+        f["properties"]["website"] = CDHS_LIST if WEB[key] == "CDHS" else WEB[key]
     feats.append(f)
 for x in skipped:
     print("  not mapped:", x)
