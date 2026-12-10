@@ -22,7 +22,8 @@
     "hifld_name": "ADAMS COUNTY DETENTION FACILITY",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://adamssheriffco.gov/"
    },
    "geometry": {
     "type": "Point",
@@ -51,7 +52,8 @@
     "hifld_name": "ALAMOSA COUNTY DETENTION CENTER",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.alamosacounty.org/244/County-Jail"
    },
    "geometry": {
     "type": "Point",
@@ -82,7 +84,8 @@
     "hifld_name": "ARAPAHOE COUNTY DETENTION FACILITY",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.arapahoeco.gov/Your-County/County-Departments/Sheriffs-Office"
    },
    "geometry": {
     "type": "Point",
@@ -105,7 +108,8 @@
     "source_url": "https://www.pagosasun.com/stories/archuleta-county-jail-now-operating,14769",
     "geocode": "census-rooftop",
     "operator": "County Sheriff",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://sheriff.archuletacounty.gov/"
    },
    "geometry": {
     "type": "Point",
@@ -135,7 +139,8 @@
     "hifld_name": "AURORA CITY DETENTION & JAIL",
     "hifld_source_date": "2018-05-17",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.auroragov.org/residents/public_safety/courts___detention/detention___jail_general_info"
    },
    "geometry": {
     "type": "Point",
@@ -164,7 +169,8 @@
     "hifld_name": "BACA COUNTY JAIL",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.bacacountyco.gov/departments/sheriffs-office/"
    },
    "geometry": {
     "type": "Point",
@@ -188,7 +194,8 @@
     "source_url": "https://bentsheriff.gov/contact-us/",
     "geocode": "census-rooftop",
     "operator": "County Sheriff",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://bentsheriff.gov/"
    },
    "geometry": {
     "type": "Point",
@@ -219,7 +226,8 @@
     "hifld_name": "BOULDER COUNTY JAIL",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://bouldercounty.gov/safety/jail/boulder-county-jail/"
    },
    "geometry": {
     "type": "Point",
@@ -249,7 +257,8 @@
     "hifld_name": "BROOMFIELD DETENTION CENTER",
     "hifld_source_date": "2018-05-17",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.broomfield.org/299/Broomfield-Detention-Center"
    },
    "geometry": {
     "type": "Point",
@@ -279,7 +288,8 @@
     "hifld_name": "CHAFFEE COUNTY DETENTION FACILITY",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.chaffeecounty.org/departments/sheriff/about/index.php"
    },
    "geometry": {
     "type": "Point",
@@ -309,7 +319,8 @@
     "hifld_name": "CLEAR CREEK COUNTY SHERIFFS OFFICE JAIL",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.clearcreekcounty.us/761/Clear-Creek-County-Sheriffs-Office"
    },
    "geometry": {
     "type": "Point",
@@ -338,7 +349,8 @@
     "hifld_name": "CONEJOS COUNTY JAIL",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://conejoscounty.colorado.gov/elected-officials/sheriff-announcement"
    },
    "geometry": {
     "type": "Point",
@@ -367,7 +379,8 @@
     "hifld_name": "COSTILLA COUNTY JAIL",
     "hifld_source_date": "2019-12-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "status_note": "April 2026: a grand jury indicted half of the Costilla County Sheriff's Office; the interim sheriff was reported as the office's only employee (Gazette, KOAA). Confirm whether this jail is holding inmates."
    },
    "geometry": {
     "type": "Point",
@@ -397,7 +410,8 @@
     "hifld_name": "CROWLEY COUNTY SHERIFFS OFFICE JAIL",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://crowleycountysheriff.com/"
    },
    "geometry": {
     "type": "Point",
@@ -428,7 +442,8 @@
     "hifld_name": "DELTA COUNTY DETENTION FACILITY",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.deltacountyco.gov/12/Sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -458,7 +473,8 @@
     "hifld_name": "DENVER COUNTY JAIL",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.denvergov.org/Public-Safety/Sheriff-Department"
    },
    "geometry": {
     "type": "Point",
@@ -489,7 +505,8 @@
     "hifld_name": "DOUGLAS COUNTY SHERIFFS OFFICE JAIL",
     "hifld_source_date": "2016-02-15",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://dcsheriff.net/"
    },
    "geometry": {
     "type": "Point",
@@ -519,7 +536,8 @@
     "hifld_name": "EAGLE COUNTY DETENTION FACILITY",
     "hifld_source_date": "2016-02-15",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.eaglesheriff.com/"
    },
    "geometry": {
     "type": "Point",
@@ -550,7 +568,8 @@
     "hifld_name": "EL PASO COUNTY CRIMINAL JUSTICE CENTER",
     "hifld_source_date": "2016-06-30",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://epcsheriffsoffice.com/sections/detention-bureau/operations-division"
    },
    "geometry": {
     "type": "Point",
@@ -579,7 +598,8 @@
     "hifld_name": "EL PASO COUNTY METRO DETENTION FACILITY",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://epcsheriffsoffice.com/sections/detention-bureau/operations-division"
    },
    "geometry": {
     "type": "Point",
@@ -609,7 +629,7 @@
     "hifld_name": "ELBERT COUNTY JAIL / SHERIFF",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -640,7 +660,8 @@
     "hifld_name": "FREMONT COUNTY DETENTION CENTER",
     "hifld_source_date": "2016-10-25",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://fremontsheriff.org"
    },
    "geometry": {
     "type": "Point",
@@ -671,7 +692,8 @@
     "hifld_name": "GARFIELD COUNTY DETENTION FACILITY",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.garcosheriff.com/"
    },
    "geometry": {
     "type": "Point",
@@ -701,7 +723,8 @@
     "hifld_name": "GILPIN COUNTY JUSTICE CENTER",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://gilpincounty.colorado.gov/detentions"
    },
    "geometry": {
     "type": "Point",
@@ -730,7 +753,8 @@
     "hifld_name": "GRAND COUNTY JAIL",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.co.grand.co.us/259/Detentions"
    },
    "geometry": {
     "type": "Point",
@@ -759,7 +783,8 @@
     "hifld_name": "GUNNISON COUNTY DETENTION CENTER",
     "hifld_source_date": "2018-02-16",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://gunnisoncounty.org/1125"
    },
    "geometry": {
     "type": "Point",
@@ -788,7 +813,8 @@
     "hifld_name": "HUERFANO COUNTY JAIL",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://huerfano.us/sheriff/"
    },
    "geometry": {
     "type": "Point",
@@ -812,7 +838,7 @@
     "source_url": "https://jacksoncounty.colorado.gov/sheriff-jail",
     "geocode": "census-rooftop",
     "operator": "County Sheriff",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10"
    },
    "geometry": {
     "type": "Point",
@@ -843,7 +869,8 @@
     "hifld_name": "JEFFERSON COUNTY DETENTION FACILITY",
     "hifld_source_date": "2016-02-15",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.jeffco.us/5184/Jefferson-County-Sheriffs-Office"
    },
    "geometry": {
     "type": "Point",
@@ -872,7 +899,8 @@
     "hifld_name": "KIT CARSON COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://kitcarsoncounty.colorado.gov/kcc-sheriff/detention-center"
    },
    "geometry": {
     "type": "Point",
@@ -902,7 +930,8 @@
     "hifld_name": "LA PLATA COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.lpcgov.org/sheriff.php"
    },
    "geometry": {
     "type": "Point",
@@ -932,7 +961,8 @@
     "hifld_name": "LARIMER COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.larimer.gov/sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -961,7 +991,8 @@
     "hifld_name": "LAS ANIMAS COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://lasanimascounty.colorado.gov/elected-officials/sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -991,7 +1022,8 @@
     "hifld_name": "LINCOLN COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://lincolncounty.colorado.gov/department-directory"
    },
    "geometry": {
     "type": "Point",
@@ -1021,7 +1053,8 @@
     "hifld_name": "LOGAN COUNTY DETENTION CENTER",
     "hifld_source_date": "2016-02-15",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://logancounty.colorado.gov/logan-county-sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1051,7 +1084,8 @@
     "hifld_name": "MESA COUNTY JAIL / SHERIFF",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.mesacounty.us/departments-and-services/sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1081,7 +1115,8 @@
     "hifld_name": "MOFFAT COUNTY DETENTION FACILITY",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://moffatcounty.colorado.gov/government/elected-officials/county-sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1111,7 +1146,8 @@
     "hifld_name": "MONTEZUMA COUNTY DETENTION CENTER",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://montezumacounty.gov/sheriffoffice/"
    },
    "geometry": {
     "type": "Point",
@@ -1140,7 +1176,8 @@
     "hifld_name": "MONTROSE COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://montrosecountysheriffsoffice.com/"
    },
    "geometry": {
     "type": "Point",
@@ -1170,7 +1207,8 @@
     "hifld_name": "MORGAN COUNTY JAIL / SHERIFF",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://morgancounty.colorado.gov/detention-division"
    },
    "geometry": {
     "type": "Point",
@@ -1200,7 +1238,8 @@
     "hifld_name": "OTERO COUNTY JAIL / SHERIFF",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://oterocounty.colorado.gov/sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1229,7 +1268,8 @@
     "hifld_name": "PARK COUNTY JAIL / SHERIFF",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://parkcountyco.gov/150/Park-County-Jail"
    },
    "geometry": {
     "type": "Point",
@@ -1258,7 +1298,9 @@
     "hifld_name": "PITKIN COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://pitkincounty.com/395/Jail",
+    "status_note": "A 2023 county release says Pitkin inmates are housed at the Eagle County jail under a sheriff-to-sheriff hold; the Aspen jail handles intake and work release. Confirm current arrangement."
    },
    "geometry": {
     "type": "Point",
@@ -1289,7 +1331,8 @@
     "hifld_name": "PROWERS COUNTY JAIL / SHERIFF",
     "hifld_source_date": "2019-12-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.prowersco.gov/departments/sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1320,7 +1363,8 @@
     "hifld_name": "PUEBLO COUNTY DETENTION CENTER",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.pueblosheriff.org/"
    },
    "geometry": {
     "type": "Point",
@@ -1349,7 +1393,8 @@
     "hifld_name": "PUEBLO COUNTY WORK RELEASE FACILITY",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.pueblosheriff.org/"
    },
    "geometry": {
     "type": "Point",
@@ -1378,7 +1423,9 @@
     "hifld_name": "RIO GRANDE COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://riograndecounty.colorado.gov/rio-grande-county-sheriff",
+    "status_note": "Also holds Saguache County inmates (Rio Grande County Sheriff)."
    },
    "geometry": {
     "type": "Point",
@@ -1409,7 +1456,8 @@
     "hifld_name": "ROUTT COUNTY JAIL / SHERIFF",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://co.routt.co.us/204/Sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1439,7 +1487,8 @@
     "hifld_name": "SAN MIGUEL COUNTY JAIL",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.sanmiguelcountyco.gov/802/Sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1469,7 +1518,8 @@
     "hifld_name": "SUMMIT COUNTY JAIL / SHERIFF",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.summitsheriffcolorado.gov/"
    },
    "geometry": {
     "type": "Point",
@@ -1500,7 +1550,8 @@
     "hifld_name": "TELLER COUNTY JAIL",
     "hifld_source_date": "2016-02-15",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.tellercounty.gov/Sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1530,7 +1581,8 @@
     "hifld_name": "VAN CISE-SIMONET DETENTION CENTER",
     "hifld_source_date": "2018-02-19",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.denvergov.org/Public-Safety/Sheriff-Department"
    },
    "geometry": {
     "type": "Point",
@@ -1561,7 +1613,8 @@
     "hifld_name": "WASHINGTON COUNTY JUSTICE CENTER",
     "hifld_source_date": "2016-08-04",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://washingtoncounty.colorado.gov/washington-county-sheriff"
    },
    "geometry": {
     "type": "Point",
@@ -1591,7 +1644,8 @@
     "hifld_name": "WELD COUNTY NORTH JAIL COMPLEX",
     "hifld_source_date": "2018-02-20",
     "hifld_validated": "2019-12-20",
-    "retrieved": "2026-11-25"
+    "retrieved": "2026-12-10",
+    "website": "https://www.weld.gov/Government/Departments/Sheriff"
    },
    "geometry": {
     "type": "Point",

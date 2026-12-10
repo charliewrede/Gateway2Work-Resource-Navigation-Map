@@ -120,6 +120,76 @@ for r in ADD:
         continue
     feats.append(make_feature(lon, lat, category=CAT, operator="County Sheriff", geocode=gm, **r))
 
+# Web page for each jail (2026-12-10): the sheriff's (or city's) own jail or
+# detention page where one exists, otherwise the sheriff's office page.
+# Found from each county's homepage links or from search results listing the
+# page; each URL was loaded and its title checked where the site allows it.
+WEB = {
+ "Adams": "https://adamssheriffco.gov/",
+ "Alamosa": "https://www.alamosacounty.org/244/County-Jail",
+ "Arapahoe": "https://www.arapahoeco.gov/Your-County/County-Departments/Sheriffs-Office",
+ "Archuleta": "https://sheriff.archuletacounty.gov/",
+ "Baca": "https://www.bacacountyco.gov/departments/sheriffs-office/",
+ "Bent": "https://bentsheriff.gov/",
+ "Boulder": "https://bouldercounty.gov/safety/jail/boulder-county-jail/",
+ "Chaffee": "https://www.chaffeecounty.org/departments/sheriff/about/index.php",
+ "Clear Creek": "https://www.clearcreekcounty.us/761/Clear-Creek-County-Sheriffs-Office",
+ "Conejos": "https://conejoscounty.colorado.gov/elected-officials/sheriff-announcement",
+ "Crowley": "https://crowleycountysheriff.com/",
+ "Delta": "https://www.deltacountyco.gov/12/Sheriff",
+ "Denver": "https://www.denvergov.org/Public-Safety/Sheriff-Department",
+ "Douglas": "https://dcsheriff.net/",
+ "Eagle": "https://www.eaglesheriff.com/",
+ "El Paso": "https://epcsheriffsoffice.com/sections/detention-bureau/operations-division",
+ "Fremont": "https://fremontsheriff.org",
+ "Garfield": "https://www.garcosheriff.com/",
+ "Gilpin": "https://gilpincounty.colorado.gov/detentions",
+ "Grand": "https://www.co.grand.co.us/259/Detentions",
+ "Gunnison": "https://gunnisoncounty.org/1125",
+ "Huerfano": "https://huerfano.us/sheriff/",
+ "Jefferson": "https://www.jeffco.us/5184/Jefferson-County-Sheriffs-Office",
+ "Kit Carson": "https://kitcarsoncounty.colorado.gov/kcc-sheriff/detention-center",
+ "La Plata": "https://www.lpcgov.org/sheriff.php",
+ "Larimer": "https://www.larimer.gov/sheriff",
+ "Las Animas": "https://lasanimascounty.colorado.gov/elected-officials/sheriff",
+ "Lincoln": "https://lincolncounty.colorado.gov/department-directory",
+ "Logan": "https://logancounty.colorado.gov/logan-county-sheriff",
+ "Mesa": "https://www.mesacounty.us/departments-and-services/sheriff",
+ "Moffat": "https://moffatcounty.colorado.gov/government/elected-officials/county-sheriff",
+ "Montezuma": "https://montezumacounty.gov/sheriffoffice/",
+ "Montrose": "https://montrosecountysheriffsoffice.com/",
+ "Morgan": "https://morgancounty.colorado.gov/detention-division",
+ "Otero": "https://oterocounty.colorado.gov/sheriff",
+ "Park": "https://parkcountyco.gov/150/Park-County-Jail",
+ "Pitkin": "https://pitkincounty.com/395/Jail",
+ "Prowers": "https://www.prowersco.gov/departments/sheriff",
+ "Pueblo": "https://www.pueblosheriff.org/",
+ "Rio Grande": "https://riograndecounty.colorado.gov/rio-grande-county-sheriff",
+ "Routt": "https://co.routt.co.us/204/Sheriff",
+ "San Miguel": "https://www.sanmiguelcountyco.gov/802/Sheriff",
+ "Summit": "https://www.summitsheriffcolorado.gov/",
+ "Teller": "https://www.tellercounty.gov/Sheriff",
+ "Washington": "https://washingtoncounty.colorado.gov/washington-county-sheriff",
+ "Weld": "https://www.weld.gov/Government/Departments/Sheriff",
+}
+BY_NAME = {   # city-run jails
+ "Aurora City Detention & Jail": "https://www.auroragov.org/residents/public_safety/courts___detention/detention___jail_general_info",
+ "Broomfield Detention Center": "https://www.broomfield.org/299/Broomfield-Detention-Center",
+}
+NOTE = {
+ "Costilla": "April 2026: a grand jury indicted half of the Costilla County Sheriff's Office; the interim sheriff was reported as the office's only employee (Gazette, KOAA). Confirm whether this jail is holding inmates.",
+ "Pitkin": "A 2023 county release says Pitkin inmates are housed at the Eagle County jail under a sheriff-to-sheriff hold; the Aspen jail handles intake and work release. Confirm current arrangement.",
+ "Rio Grande": "Also holds Saguache County inmates (Rio Grande County Sheriff).",
+}
+for f in feats:
+    pr = f["properties"]
+    web = BY_NAME.get(pr["name"]) or WEB.get(pr.get("county") or "")
+    if web:
+        pr["website"] = web
+    n = NOTE.get(pr.get("county") or "")
+    if n and pr["name"] not in BY_NAME:
+        pr["status_note"] = "; ".join(x for x in (pr.get("status_note"), n) if x)
+
 write_layer("Jails.geojson", feats, problems)
 print("\nExcluded HIFLD records:")
 for e in excluded:
