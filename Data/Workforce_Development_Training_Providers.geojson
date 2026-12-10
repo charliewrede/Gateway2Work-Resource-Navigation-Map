@@ -17,7 +17,8 @@
     "main_fields": "Ground Transportation",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "website": "https://www.160drivingacademy.com/",
     "county": "Adams"
    },
    "geometry": {
@@ -318,7 +319,9 @@
     "main_fields": "Mental and Social Health Services and Allied Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "status_note": "Denver Health's Behavioral Health Services counselor training center (1155 Cherokee St)",
+    "website": "https://www.denverhealth.org/bhstraining",
     "county": "Denver"
    },
    "geometry": {
@@ -372,7 +375,8 @@
     "main_fields": "Electrical/Electronics Maintenance and Repair Technologies/Technicians",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "website": "https://www.blackfox.com/",
     "county": "Boulder"
    },
    "geometry": {
@@ -567,7 +571,8 @@
     "entity_type": "Private Non-Profit",
     "apprenticeship_programs": "Yes",
     "apprenticeship_program_names": "Health Careers Pre-Apprentice Academy (HCPA)",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "website": "https://www.coloradonursingcenter.org/",
     "county": "Denver"
    },
    "geometry": {
@@ -621,7 +626,8 @@
     "main_fields": "Somatic Bodywork and Related Therapeutic Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "website": "https://www.cimt.edu/",
     "county": "El Paso"
    },
    "geometry": {
@@ -984,7 +990,9 @@
     "main_fields": "Allied Health Diagnostic, Intervention, and Treatment Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "status_note": "Now the Diagnostic Medical Sonography Program at UCHealth University of Colorado Hospital",
+    "website": "https://www.uchealth.org/DMSprogram",
     "county": "Adams"
    },
    "geometry": {
@@ -1207,7 +1215,8 @@
     "main_fields": "Computer Engineering",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "website": "https://www.galvanize.com/",
     "status_note": "Status unconfirmed: Galvanize consolidated its Colorado sites in 2023; a map listing shows this location closed. Call before referring.",
     "county": "Boulder"
    },
@@ -1256,7 +1265,7 @@
     "address": "3525 W. Oxford Ave. Bldg. H",
     "city": "Denver",
     "zip": "80236",
-    "website": null,
+    "website": "https://teamhwh.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1265,6 +1274,7 @@
     "main_fields": "Culinary Arts and Related Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "Found by web search 2026-12-09 (site checked)",
     "county": "Denver"
    },
    "geometry": {
@@ -1450,7 +1460,7 @@
     "address": "27900 County Rd 319",
     "city": "Buena Vista",
     "zip": "81211",
-    "website": null,
+    "website": "https://www.mtnboces.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1459,6 +1469,7 @@
     "main_fields": "Educational Administration and Supervision, Education, General",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "Found by web search 2026-12-09 (site checked)",
     "county": "Chaffee"
    },
    "geometry": {
@@ -1780,7 +1791,7 @@
     "address": "3601 W. Pennsylvania Street",
     "city": "Englewood",
     "zip": "80113",
-    "website": null,
+    "website": "https://phoenixstrategiescolorado.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1789,6 +1800,8 @@
     "main_fields": "Dispute Resolution",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "status_note": "A map listing shows the Englewood office closed; the firm also lists a Colorado Springs address. Call first.",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -2069,7 +2082,8 @@
     "main_fields": "Mental and Social Health Services and Allied Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "website": "https://7cedarstraining.com/",
     "county": "Mesa"
    },
    "geometry": {
@@ -2340,7 +2354,7 @@
     "address": "3050 67th Ave. Suite 101",
     "city": "Greeley",
     "zip": "80634",
-    "website": null,
+    "website": "https://www.truesafetyservices.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2349,6 +2363,7 @@
     "main_fields": "Ground Transportation",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "Found by web search 2026-12-09 (site checked)",
     "county": "Weld"
    },
    "geometry": {
@@ -2432,7 +2447,9 @@
     "main_fields": "Computer/Information Technology Administration and Management, Business Administration, Management and Operations, Computer Software and Media Applications",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "status_note": "United Training is now part of New Horizons (unitedtraining.com redirects there); Colorado location unconfirmed",
+    "website": "https://www.newhorizons.com/",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -2459,7 +2476,9 @@
     "main_fields": "Business Administration, Management and Operations, Computer/Information Technology Administration and Management, Computer and Information Sciences, General",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
-    "website": null,
+    "website_source": "Found by web search 2026-12-09 (site checked)",
+    "status_note": "United Training is now part of New Horizons (unitedtraining.com redirects there); Colorado location unconfirmed",
+    "website": "https://www.newhorizons.com/",
     "county": "El Paso"
    },
    "geometry": {

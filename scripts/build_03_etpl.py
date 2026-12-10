@@ -100,6 +100,29 @@ STATUS = {
 }
 # Removed: closed according to news coverage (kept in Data/raw/etpl_CO.csv).
 REMOVE = {"Galvanize Inc. - Denver Platte": "Galvanize closed its remaining Denver location in August 2023 (BusinessDen, 2023-08-16)"}
+# Websites found by individual web searches on 2026-12-09 for providers the ETPL gave no usable
+# link for; each site was loaded and checked to name the provider. Optional note shown in popup.
+FOUND = {
+ "160 Driving Academy": ("https://www.160drivingacademy.com/", None),
+ "Behavioral Health Training": ("https://www.denverhealth.org/bhstraining",
+    "Denver Health's Behavioral Health Services counselor training center (1155 Cherokee St)"),
+ "Blackfox Training Institute LLC": ("https://www.blackfox.com/", None),
+ "Colorado Center for Nursing Excellence": ("https://www.coloradonursingcenter.org/", None),
+ "Colorado Institute of Massage Therapy": ("https://www.cimt.edu/", None),
+ "Diagnostic Medical Sonography Program of Denver": ("https://www.uchealth.org/DMSprogram",
+    "Now the Diagnostic Medical Sonography Program at UCHealth University of Colorado Hospital"),
+ "Galvanize Inc. - Boulder": ("https://www.galvanize.com/", None),
+ "Housed Working and Healthy": ("https://teamhwh.org/", None),
+ "Mountain BOCES": ("https://www.mtnboces.org/", None),
+ "Phoenix Strategies Inc.": ("https://phoenixstrategiescolorado.com/",
+    "A map listing shows the Englewood office closed; the firm also lists a Colorado Springs address. Call first."),
+ "Seven Cedars Live & Online Training": ("https://7cedarstraining.com/", None),
+ "True Safety Services": ("https://www.truesafetyservices.com/", None),
+ "United Training Academy - Aurora": ("https://www.newhorizons.com/",
+    "United Training is now part of New Horizons (unitedtraining.com redirects there); Colorado location unconfirmed"),
+ "United Training Academy - CS": ("https://www.newhorizons.com/",
+    "United Training is now part of New Horizons (unitedtraining.com redirects there); Colorado location unconfirmed"),
+}
 # Same organization as another ETPL entry that gives a website.
 SIBLING = {"ACI Learning Tech Academy - Centennial": "https://acilearning.com/"}
 BAD_DOMAINS = {"www.colorado.gov", "colorado.gov"}   # retired colorado.gov/pacific pages, not the provider's site
@@ -140,6 +163,11 @@ for f in list(feats3):
         u = ipeds[IPEDS_NAME[p["name"]]]
         site = (u if u.startswith("http") else "https://" + u)
         p["website_source"] = "IPEDS directory 2024"
+    if not site and p["name"] in FOUND:
+        site, note = FOUND[p["name"]]
+        p["website_source"] = "Found by web search 2026-12-09 (site checked)"
+        if note:
+            p["status_note"] = note
     p["website"] = site
     if p["name"] in STATUS or orig in STATUS:
         p["status_note"] = STATUS.get(p["name"], STATUS.get(orig))

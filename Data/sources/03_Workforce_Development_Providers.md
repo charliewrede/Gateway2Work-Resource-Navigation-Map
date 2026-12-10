@@ -22,7 +22,23 @@ Census geocoder (93) and OpenStreetMap (2–3). The file's own lat/long are roun
   - The ETPL "program URL" field held junk ("NULL", "Network+", "Galvanize Website", "Paramedic to Nursing") or deep links to one program page. `website` is now the provider's **homepage**, and any program link is kept in `program_url`.
   - Retired colorado.gov/pacific links were dropped.
   - Public colleges and universities with no usable link got their website from the federal IPEDS directory (`website_source` = "IPEDS directory 2024").
-  - Providers without a website: 25 → 24. Most remaining ones are small private schools.
+  - **Website search (2026-12-09):** each provider still without a website was searched individually. A site was accepted only if it loaded and named the provider (`website_source` = "Found by web search 2026-12-09 (site checked)"). 14 were found:
+    - 160 Driving Academy, Blackfox Training Institute, Colorado Center for Nursing Excellence, Colorado Institute of Massage Therapy, Galvanize (Boulder), Housed Working & Healthy (teamhwh.org), Mountain BOCES, Seven Cedars, True Safety Services
+    - **Behavioral Health Training:** Denver Health's counselor training center at 1155 Cherokee St
+    - **Diagnostic Medical Sonography Program of Denver:** now UCHealth University of Colorado Hospital's program
+    - **Phoenix Strategies:** a map listing shows its Englewood office closed, so it's flagged "call first"
+    - **United Training Academy (2):** unitedtraining.com now redirects to New Horizons; the Colorado locations are unconfirmed
+  - **No website found (10):**
+    - Assist To Succeed – Pueblo (the BBB lists a different address, 332 S Orchard Springs Dr)
+    - Career Coders LLC
+    - Colorado Trucking College LLC
+    - Cuttin Up Beauty Academy
+    - Foundation Billing and Medical Coding LLC
+    - National School of Dental Assisting – Broomfield (listings also call it "Colorado School of Dental Assisting", at another Broomfield address)
+    - Next Step (nextstep.com is now an unrelated AI course platform)
+    - NuAge Para-Medical Esthetics & Laser College
+    - TechNation careers (a refugee and immigrant tech apprenticeship nonprofit; no site found)
+    - Western Slope Plumbers & Pipefitters Joint Apprenticeship (UA Local 145, 3168 Pipe Ct, 970-245-2012 per directories; no official site)
 - **Current names** (original kept in `etpl_name`): Western Colorado Community College → **CMU Tech**; Trinidad State Junior College → **Trinidad State College**; Otero Junior College → **Otero College**. The two Colorado Northwestern CC entries are now labeled **Rangely** and **Craig**.
 - **Removed:** Galvanize Inc. – Denver Platte. Galvanize closed its remaining Denver location in August 2023 (BusinessDen).
 - **Flagged "status unconfirmed"** (map listings show these closed, but no official confirmation was found): Galvanize Boulder, General Assembly Denver, Flatiron School Denver (2 entries).
