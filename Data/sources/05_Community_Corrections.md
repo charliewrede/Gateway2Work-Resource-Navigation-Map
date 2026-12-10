@@ -54,14 +54,35 @@ The earlier layer (2026-11-13) was built from DCJ's 2017 program list, re-checke
 
 The old version is in git history.
 
+## 3b. Websites and program details (added 2026-12-09)
+Each program now has a `website`. Most also have `program_info` (who it serves and what it offers), `capacity`, and `program_phone` where the program's own number differs from the DCJ list's. All were taken from the **operator's own site**, read 2026-12-09:
+- **Advantage Treatment Centers:** a location page for each of the 5 sites (atreatmentcenters.com).
+- **EMBRAVE:** embrave.org/facilities.
+- **CoreCivic:** a facility page for each of the 4 sites.
+- **ICCS** (Intervention, Inc.): int-cjs.org location pages, plus Weld and Jefferson County's oversight pages.
+- **Independence House:** ind-house.com/pecos.
+- **Denver:** its Community Corrections Facilities page, for IMPACT, Moore and Project: Elevate.
+- **County pages:** Boulder County (Joe Pelle Center), Larimer County, Mesa County and Garfield County.
+
+**Notes:**
+- **GEO** publishes no page for its two Colorado programs, so `website` is GEO's main site and the popup says so.
+- **Project: Elevate's** old domain (projectelevate.org) is for sale.
+- **Conflicts with the DCJ list** (recorded in `status_note`; the map still uses the DCJ list's values):
+  - Advantage Alamosa: 2017 vs 2255 Lava Lane.
+  - EMBRAVE: 719-473-4460 is its corporate office; the facility is 719-473-3033.
+  - ICCS Pueblo: phone 719-569-3020 vs 719-569-3044.
+  - Moore Center: phone 720-913-8243.
+  - ICCS Adams: the street is called "I-76 Frontage Rd".
+- **Renamed:** Advantage Durango is now ATC-Hilltop Durango (April 2026).
+
 ## 4. Coordinates
 - **Census geocoder:** 22.
 - **OpenStreetMap:** 2, both matching the house number: 1050 Avenida del Sol, Durango, and 4101 Pecos St, Denver.
 - **Manual:** 1. Garfield County, from its HIFLD facility footprint.
 
 ## 5. Remaining questions
-- **Garfield County:** is the street number 0224 or 0244 County Rd 333A? The map position doesn't depend on it.
-- **Embrave 3950 N Nevada:** Embrave's own site listed two residential buildings. HIFLD Prison_Points (FEMA, item updated 2022-10-28) also lists "3808 Residential Facility" (3808 N Nevada Ave, 135 beds, record dated 2020) and "Colorado Correction Inc 3905 Residential Facility" (3950 N Nevada Ave) as separate residential sites besides Roberts Road. Ask the 4th JD board (719-520-6987) whether 3950 N Nevada should be mapped as a second site of ComCor/EMBRAVE.
+- **Garfield County:** resolved 2026-12-09. Garfield County's own page gives **0244** County Road 333A, which is now shown. The DCJ list's 0224 is recorded in `corrections_note`.
+- **Embrave 3950 N Nevada:** Embrave's own site listed two residential buildings. HIFLD Prison_Points (FEMA, item updated 2022-10-28) also lists "3808 Residential Facility" (3808 N Nevada Ave, 135 beds, record dated 2020) and "Colorado Correction Inc 3905 Residential Facility" (3950 N Nevada Ave) as separate residential sites besides Roberts Road. Ask the 4th JD board (719-520-6987) whether 3950 N Nevada should be mapped as a second site of ComCor/EMBRAVE. **Update 2026-12-09:** EMBRAVE's own facilities page lists the "3950 Residential Facility, 3950 N Nevada Avenue" (719-260-8002; 135 beds; federal probation, diversion, transition, female IRT, sex offenders) as a current facility. It could be added as a second EMBRAVE point if wanted.
 - **Joe Pelle Center:** the only phone on the DCJ list is the director's (970-449-2781). For referrals, the list gives 303-441-4711, which appears as the board's referral line.
 - **Updating:** when the DCJ page changes, copy it into a new `Data/raw/dcj_occ_<date>/` folder with the same three file names, change `DIR` in the build script, and run `python3 scripts/run_all.py`.
 - Federal BOP Residential Reentry Centers (halfway houses under federal contract) are in Layer 14 (formerly Layer 12), not here.

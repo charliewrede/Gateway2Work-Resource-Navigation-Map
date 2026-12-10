@@ -1805,6 +1805,12 @@
   "matched": "1606 S LEMAY AVE, FORT COLLINS, CO, 80525",
   "method": "census-rooftop"
  },
+ "1620 GAYLORD STREET, DENVER, CO 80206": {
+  "lat": 39.741982,
+  "lon": -104.960936,
+  "matched": "1620 GAYLORD ST, DENVER, CO, 80206",
+  "method": "census-rooftop"
+ },
  "1630 S ACOMA ST, DENVER, CO": {
   "lat": 39.687001,
   "lon": -104.988673,
@@ -1857,6 +1863,12 @@
   "lat": 39.302354,
   "lon": -102.271363,
   "matched": "1650 DONELAN AVE, BURLINGTON, CO, 80807",
+  "method": "census-rooftop"
+ },
+ "1650 S COLORADO BLVD., DENVER, CO 80222": {
+  "lat": 39.68657,
+  "lon": -104.940501,
+  "matched": "1650 S COLORADO BLVD, DENVER, CO, 80222",
   "method": "census-rooftop"
  },
  "1650 WEWATTA ST, DENVER, CO 80202": {
@@ -2007,6 +2019,12 @@
   "lat": 39.684662,
   "lon": -104.941896,
   "matched": "1777 S HARRISON ST, DENVER, CO, 80210",
+  "method": "census-rooftop"
+ },
+ "1780 S. BELLAIRE ST., DENVER, CO 80222": {
+  "lat": 39.684555,
+  "lon": -104.937249,
+  "matched": "1780 S BELLAIRE ST, DENVER, CO, 80222",
   "method": "census-rooftop"
  },
  "1801 FEDERAL BLVD., DENVER, CO 80204": {
@@ -2909,6 +2927,12 @@
   "matched": "236 MAIN ST, LONGMONT, CO, 80501",
   "method": "census-rooftop"
  },
+ "2373 CENTRAL PARK BLVD #201, DENVER, CO 80238": {
+  "lat": 39.751315,
+  "lon": -104.889541,
+  "matched": "2373 N CENTRAL PARK BLVD, DENVER, CO, 80238",
+  "method": "census-rooftop"
+ },
  "240 ELIZABETH STREET, ELIZABETH, CO 80107": {
   "lat": 39.360049,
   "lon": -104.608357,
@@ -3155,6 +3179,12 @@
   "matched": "26861 US HWY 34, AKRON, CO, 80720",
   "method": "census-rooftop"
  },
+ "2696 S COLORADO BLVD, DENVER, CO 80222": {
+  "lat": 39.668414,
+  "lon": -104.940606,
+  "matched": "2696 S COLORADO BLVD, DENVER, CO, 80222",
+  "method": "census-rooftop"
+ },
  "2696 SOUTH COLORADO BOULEVARD, SUITE 445, DENVER, CO 80222": {
   "lat": 39.668414,
   "lon": -104.940606,
@@ -3273,6 +3303,12 @@
   "lat": 38.459373,
   "lon": -105.204947,
   "matched": "2880 CENTRAL AVE, CANON CITY, CO, 81212",
+  "method": "census-rooftop"
+ },
+ "2880 W HOLDEN PL, DENVER, CO 80204": {
+  "lat": 39.735612,
+  "lon": -105.023145,
+  "matched": "2880 W HOLDEN PL, DENVER, CO, 80204",
   "method": "census-rooftop"
  },
  "2900 SOUTH COLLEGE AVENUE, SUITE 3-D, FORT COLLINS, CO 80525": {
@@ -3528,6 +3564,12 @@
   "method": "census-rooftop"
  },
  "3131 W 14TH AVENUE, DENVER, CO 80204": {
+  "lat": 39.738349,
+  "lon": -105.026771,
+  "matched": "3131 W 14TH AVE, DENVER, CO, 80204",
+  "method": "census-rooftop"
+ },
+ "3131 W. 14TH AVE, DENVER, CO 80204": {
   "lat": 39.738349,
   "lon": -105.026771,
   "matched": "3131 W 14TH AVE, DENVER, CO, 80204",
@@ -4013,6 +4055,12 @@
   "matched": "3645 W 112TH AVE, WESTMINSTER, CO, 80031",
   "method": "census-rooftop"
  },
+ "3680 W. PRINCETON CIRCLE, DENVER, CO 80236": {
+  "lat": 39.639374,
+  "lon": -105.037255,
+  "matched": "3680 W PRINCETON CIR, DENVER, CO, 80236",
+  "method": "census-rooftop"
+ },
  "3738 WEST PRINCETON CIRCLE, DENVER, CO 80236": {
   "lat": 39.63944,
   "lon": -105.039114,
@@ -4457,6 +4505,12 @@
   "matched": "4400 W KENYON AVE, DENVER, CO, 80236",
   "method": "census-rooftop"
  },
+ "4401 S. QUEBEC ST., DENVER, CO 80237": {
+  "lat": 39.636245,
+  "lon": -104.903229,
+  "matched": "4401 S QUEBEC ST, DENVER, CO, 80237",
+  "method": "census-rooftop"
+ },
  "443 NORTH 6TH STREET, GRAND JUNCTION, CO 81501": {
   "lat": 39.070787,
   "lon": -108.562843,
@@ -4467,6 +4521,12 @@
   "lat": 40.513227,
   "lon": -107.553006,
   "matched": "445 RANNEY ST, CRAIG, CO, 81625",
+  "method": "census-rooftop"
+ },
+ "4455 E 12TH AVE, DENVER, CO 80220": {
+  "lat": 39.734737,
+  "lon": -104.93553,
+  "matched": "4455 E 12TH AVE, DENVER, CO, 80220",
   "method": "census-rooftop"
  },
  "4460 AARON PLACE, BOULDER, CO 80303": {
