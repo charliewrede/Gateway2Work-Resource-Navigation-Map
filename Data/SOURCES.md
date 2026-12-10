@@ -5,7 +5,7 @@
 
 Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Development Ecosystem: Proposed statewide GIS categories* (Gateway2Work). Built 2026-11-13.
 
-**Totals:** 22 layers built, **1,310 mapped locations**. L21 was removed on 2026-12-01 (covered by L1, L25, L10 and L2). L12 was retired on 2026-11-30 and its 3 sites moved into L14. L17 was removed on 2026-12-01, to be rebuilt.
+**Totals:** 23 layers built (22 framework layers + project-added L26), **1,332 mapped locations**. L21 was removed on 2026-12-01 (covered by L1, L25, L10 and L2). L12 was retired on 2026-11-30 and its 3 sites moved into L14. L17 was removed on 2026-12-01, to be rebuilt.
 
 > **The framework's own caveat applies:** *"This is a proposed classification framework, not a verified statewide inventory. Organization participation, service areas, and current program status should be confirmed before GIS publication."* Every record carries its source so it can be checked.
 
@@ -19,7 +19,7 @@ Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Dev
 |---|---|---|---|---|---|---|
 | 1 | Recovery-Friendly Employers | Recovery_Friendly_Employers.geojson | 151 | **Yes** | CO Recovery Friendly Workplace Initiative participant list (published sheet) | [01](sources/01_Recovery_Friendly_Employers.md) |
 | 2 | Workforce Centers | Workforce_Centers.geojson | 44 | **Yes** (official CDLE list, copied by project staff 2026-11-24) | CDLE Workforce Centers contact list | [02](sources/02_Workforce_Centers.md) |
-| 3 | Workforce Development Providers | Workforce_Development_Training_Providers.geojson | 96 | **Yes** | US DOL TrainingProviderResults.gov, Colorado WIOA ETPL (2024) | [03](sources/03_Workforce_Development_Providers.md) |
+| 3 | Workforce Development Providers | Workforce_Development_Training_Providers.geojson | 95 | **Yes** | US DOL TrainingProviderResults.gov, Colorado WIOA ETPL (2024); cleaned and spot-checked 2026-12-09 (homepage websites, current college names, 1 closed site removed, 4 flagged) | [03](sources/03_Workforce_Development_Providers.md) |
 | 4 | Substance Use Treatment & Mental Health | Substance_Use_and_Mental_Health_Treatment.geojson | 350 | **Yes** | SAMHSA FindTreatment.gov export API | [04](sources/04_Treatment_and_Mental_Health.md) |
 | 5 | Community Corrections | Community_Corrections.geojson | 25 | **Yes** (official DCJ OCC list, copied by project staff 2026-11-24) | DCJ OCC Community Corrections Boards, Program & Specialized Programs page | [05](sources/05_Community_Corrections.md) |
 | 6 | Jails | Jails.geojson | 54 | **Yes** (authoritative base, records 2016–19) | HIFLD Prison_Points (FEMA, 2022) + DCJ HB19-1297 county jail list + closure news | [06](sources/06_Jails.md) |
@@ -42,12 +42,13 @@ Statewide GeoJSON layers for the 25 categories in TSRG's *Colorado Workforce Dev
 | 23 | Community Mental Health & Disability Employment | Community_Mental_Health_Providers.geojson | 17 | Roster | CBHC provider-by-county list + provider sites | [23](sources/23_Community_Mental_Health.md) |
 | 24 | Veterans Services (all VA facilities) | Veterans_Employment_and_Reentry.geojson | 41 | **Yes** (VA's own pages, read 2026-12-01) | va.gov health care location lists (Eastern CO, Western CO, Cheyenne, New Mexico), Vet Center pages, Denver benefits office, cem.va.gov national cemeteries | [24](sources/24_Veterans.md) |
 | 25 | Social Enterprises & Transitional Employment | Social_Enterprises_and_Transitional_Employment.geojson | 66 | Partial (Goodwill: **Yes**, own map) | All 59 Goodwill of Colorado locations (Goodwill's own map); ReHire Colorado partners (CDHS page, copied 2026-12-02): Catholic Charities Pueblo, CEO Denver & Colorado Springs; Bayaud, Women's Bean Project, Mile High WorkShop, Bridge House | [25](sources/25_Social_Enterprises.md) |
+| 26 | Nonprofit Workforce Development Programs (added 2026-12-09) | Nonprofit_Workforce_Development_Programs.geojson | 23 | No (no statewide list) | 18 nonprofits (CrossPurpose, CWEE, Mi Casa, Work Options, refugee employment agencies, conservation corps, etc.); details from each organization's own website | [26](sources/26_Nonprofit_Workforce.md) |
 
 ## How locations were found (`geocode` property)
 | Method | Count | Meaning |
 |---|---|---|
 | Source coordinates | 531 | Supplied by the dataset itself (SAMHSA, IPEDS, VA, BOP, Goodwill) or HIFLD facility-footprint centroids (prisons and jails, each checked against a Census geocode) |
-| `census-rooftop` | 716 | U.S. Census Bureau geocoder, exact address match |
+| `census-rooftop` | 738 | U.S. Census Bureau geocoder, exact address match |
 | `census-nonexact` | 2 | Census geocoder, best of several candidates |
 | `osm-nominatim` | 39 | OpenStreetMap, matched the house number (used only when Census failed) |
 | approximate | 20 | `osm-street-approx` (on the right street, no house number) and town or ZIP centers for places with no physical location |

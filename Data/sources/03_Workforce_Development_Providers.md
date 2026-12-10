@@ -1,6 +1,6 @@
 # Layer 3 — Competitors / Workforce Development Providers
 
-**Output:** `Data/Workforce_Development_Training_Providers.geojson` (96 provider locations) · **Build scripts:** `scripts/extract_etpl_colorado.py`, `scripts/build_03_etpl.py` · **Built:** 2026-11-13
+**Output:** `Data/Workforce_Development_Training_Providers.geojson` (95 provider locations) · **Build scripts:** `scripts/extract_etpl_colorado.py`, `scripts/build_03_etpl.py` · **Built:** 2026-11-13
 
 ## 1. Is there a statewide dataset?
 **Yes:** Colorado's **WIOA Eligible Training Provider List (ETPL)**. These are the training providers approved to receive WIOA Individual Training Account funds through workforce centers. The CWDC's ETPL platform is on a blocked colorado.gov host, but the U.S. Department of Labor publishes every state's ETPL in one national file:
@@ -17,10 +17,25 @@
 ## 3. Coordinates
 Census geocoder (93) and OpenStreetMap (2–3). The file's own lat/long are rounded to 2 decimals (~1 km) and weren't used.
 
+## 3b. Spot check and data cleaning (2026-12-09)
+- **Websites cleaned:**
+  - The ETPL "program URL" field held junk ("NULL", "Network+", "Galvanize Website", "Paramedic to Nursing") or deep links to one program page. `website` is now the provider's **homepage**, and any program link is kept in `program_url`.
+  - Retired colorado.gov/pacific links were dropped.
+  - Public colleges and universities with no usable link got their website from the federal IPEDS directory (`website_source` = "IPEDS directory 2024").
+  - Providers without a website: 25 → 24. Most remaining ones are small private schools.
+- **Current names** (original kept in `etpl_name`): Western Colorado Community College → **CMU Tech**; Trinidad State Junior College → **Trinidad State College**; Otero Junior College → **Otero College**. The two Colorado Northwestern CC entries are now labeled **Rangely** and **Craig**.
+- **Removed:** Galvanize Inc. – Denver Platte. Galvanize closed its remaining Denver location in August 2023 (BusinessDen).
+- **Flagged "status unconfirmed"** (map listings show these closed, but no official confirmation was found): Galvanize Boulder, General Assembly Denver, Flatiron School Denver (2 entries).
+- **Context notes added:** Embry-Riddle is on Schriever Space Force Base (base access required); CSU Global is an online university mapped at its administrative address.
+- **Why spot checking matters here:** DOL lists Colorado among states with known data-quality concerns for this file, and it is as of June 2024.
+- **Manual checks recommended:**
+  1. **CDHE's closed-schools list** (https://cdhe.colorado.gov/sites/highered/files/10.10.2024%20School%20Closures.pdf) blocks automated tools. Open it and compare it with the private schools on this layer.
+  2. **The current Colorado ETPL** (CWDC, colorado.gov) is newer than the June 2024 federal file. A copy of it would let the layer be refreshed.
+
 ## 4. Scope note (important for "Competitors")
 The ETPL covers **training** providers. The PDF also means nonprofit **employment, coaching and placement** providers, which aren't on the ETPL. Those are in:
 - Layer 10 (Reentry: CEO, Second Chance Center, WAGEES partners).
 - Layer 25 (Social enterprises).
 - Layer 8 (IPS).
 
-A dedicated list of placement-focused nonprofits (e.g., Goodwill of Colorado, Bayaud Enterprises, CWEE, Mi Casa, Work Options for Women) is a **recommended follow-up**.
+Placement-focused nonprofits are now in **Layer 26 (Nonprofit Workforce Development Programs)**, added 2026-12-09: CrossPurpose, CWEE, Mi Casa, Work Options and others. Goodwill and Bayaud are in Layer 25.

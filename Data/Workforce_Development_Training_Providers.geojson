@@ -17,6 +17,7 @@
     "main_fields": "Ground Transportation",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Adams"
    },
    "geometry": {
@@ -35,7 +36,7 @@
     "address": "6855 S Havana St Suite 230",
     "city": "Centennial",
     "zip": "80112",
-    "website": "https://acilearning.com/it-certification-programs/itil-comptia-computer-user-support-specialist-cuss",
+    "website": "https://acilearning.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -44,6 +45,7 @@
     "main_fields": "Computer/Information Technology Administration and Management, Computer and Information Sciences, General",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://acilearning.com/it-certification-programs/itil-comptia-computer-user-support-specialist-cuss",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -62,7 +64,7 @@
     "address": "6855 S Havana St Suite 230",
     "city": "Centennial",
     "zip": "80112",
-    "website": "Network+",
+    "website": "https://acilearning.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -89,7 +91,7 @@
     "address": "2011 Ken Pratt Blvd. Suite 200",
     "city": "Longmont",
     "zip": "80501",
-    "website": "www.academyfordentalassistingcareers.com",
+    "website": "https://www.academyfordentalassistingcareers.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -116,7 +118,7 @@
     "address": "2590 Welton St Suite 200",
     "city": "Denver",
     "zip": "80205",
-    "website": "www.themedicalcodingclass.com",
+    "website": "https://www.themedicalcodingclass.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -143,7 +145,7 @@
     "address": "1391 Speer Blvd 720",
     "city": "Denver",
     "zip": "80204",
-    "website": "https://myadvanceedu.org/degrees/",
+    "website": "https://myadvanceedu.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -152,6 +154,7 @@
     "main_fields": "Liberal Arts and Sciences, General Studies and Humanities, Health and Medical Administrative Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://myadvanceedu.org/degrees/",
     "county": "Denver"
    },
    "geometry": {
@@ -170,7 +173,7 @@
     "address": "14162 W 4th Ave",
     "city": "Golden",
     "zip": "80401",
-    "website": "https://www.agility11.com/training",
+    "website": "https://www.agility11.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -179,6 +182,7 @@
     "main_fields": "Business Administration, Management and Operations",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.agility11.com/training",
     "county": "Jefferson"
    },
    "geometry": {
@@ -197,7 +201,7 @@
     "address": "5401 West 20th Attn: Cwdi",
     "city": "Greeley",
     "zip": "80634",
-    "website": "http://www.aims.edu/ced/commercial-drivers-license.php",
+    "website": "https://www.aims.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -206,6 +210,7 @@
     "main_fields": "Ground Transportation, Legal Support Services, Computer Software and Media Applications",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://www.aims.edu/ced/commercial-drivers-license.php",
     "county": "Weld"
    },
    "geometry": {
@@ -224,7 +229,7 @@
     "address": "1920 Vindicator Dr Ste 209",
     "city": "Colorado Springs",
     "zip": "80919",
-    "website": "www.dentalassistanco.com",
+    "website": "https://www.dentalassistanco.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -251,7 +256,7 @@
     "address": "830 W. Abriendo Avenue",
     "city": "Pueblo",
     "zip": "81004",
-    "website": "NULL",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -278,7 +283,7 @@
     "address": "22026 E Ridge Trail Cir",
     "city": "Aurora",
     "zip": "80016",
-    "website": "www.AuroraCollege.us",
+    "website": "https://www.AuroraCollege.us/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -313,6 +318,7 @@
     "main_fields": "Mental and Social Health Services and Allied Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Denver"
    },
    "geometry": {
@@ -331,7 +337,7 @@
     "address": "2015 Ionosphere Street Unit 101",
     "city": "Longmont",
     "zip": "80504",
-    "website": "www.berkanainstitute.com",
+    "website": "https://www.berkanainstitute.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -366,6 +372,7 @@
     "main_fields": "Electrical/Electronics Maintenance and Repair Technologies/Technicians",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Boulder"
    },
    "geometry": {
@@ -384,7 +391,7 @@
     "address": "3890 South Us Hwy 85/87",
     "city": "Colorado Springs",
     "zip": "80906",
-    "website": "www.cdlcertifiers.com",
+    "website": "https://www.cdlcertifiers.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -411,7 +418,7 @@
     "address": "2801 Grand Ave",
     "city": "Grand Junction",
     "zip": "81501",
-    "website": "www.cdlcertifiers.com",
+    "website": "https://www.cdlcertifiers.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -438,7 +445,7 @@
     "address": "5142 South Oak Way",
     "city": "Littleton",
     "zip": "80127",
-    "website": "http://www.cdlsafetyschool.com/class-a/",
+    "website": "https://www.cdlsafetyschool.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -447,6 +454,7 @@
     "main_fields": "Ground Transportation",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://www.cdlsafetyschool.com/class-a/",
     "county": "Jefferson"
    },
    "geometry": {
@@ -454,6 +462,36 @@
     "coordinates": [
      -105.11985,
      39.623231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "CMU Tech (formerly Western Colorado Community College)",
+    "category": "Workforce Development / Training Providers",
+    "address": "2508 Blichmann Ave",
+    "city": "Grand Junction",
+    "zip": "81505",
+    "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
+    "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-11-13",
+    "program_count": 51,
+    "main_fields": "Business Administration, Management and Operations, Precision Metal Working, Allied Health Diagnostic, Intervention, and Treatment Professions",
+    "entity_type": "Other",
+    "apprenticeship_programs": "Yes",
+    "apprenticeship_program_names": "(apprenticeship named in description)",
+    "etpl_name": "Western Colorado Community College",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.coloradomesa.edu/",
+    "county": "Mesa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.586812,
+     39.096896
     ]
    }
   },
@@ -473,6 +511,7 @@
     "main_fields": "Health and Medical Administrative Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Larimer"
    },
    "geometry": {
@@ -491,7 +530,7 @@
     "address": "1540 Royal Gorge Blvd Ste B",
     "city": "Canon City",
     "zip": "81212",
-    "website": "https://www.facebook.com/coloradocnaacademy/",
+    "website": "https://www.facebook.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "osm-nominatim",
@@ -500,6 +539,7 @@
     "main_fields": "Practical Nursing, Vocational Nursing and Nursing Assistants",
     "entity_type": "Private Non-Profit",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.facebook.com/coloradocnaacademy/",
     "county": "Fremont"
    },
    "geometry": {
@@ -527,6 +567,7 @@
     "entity_type": "Private Non-Profit",
     "apprenticeship_programs": "Yes",
     "apprenticeship_program_names": "Health Careers Pre-Apprentice Academy (HCPA)",
+    "website": null,
     "county": "Denver"
    },
    "geometry": {
@@ -545,7 +586,7 @@
     "address": "1017 Knobcone Pl",
     "city": "Loveland",
     "zip": "80538",
-    "website": "www.coloradocounselortraining.com",
+    "website": "https://www.coloradocounselortraining.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -580,6 +621,7 @@
     "main_fields": "Somatic Bodywork and Related Therapeutic Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "El Paso"
    },
    "geometry": {
@@ -598,7 +640,7 @@
     "address": "802 Grand Avenue",
     "city": "Glenwood Springs",
     "zip": "81601",
-    "website": "http://catalog.coloradomtn.edu/preview_program.php?catoid=8&poid=841&_ga=1.209011090.1442955121.1458243191",
+    "website": "https://catalog.coloradomtn.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -608,6 +650,7 @@
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
     "apprenticeship_program_names": "(apprenticeship named in description)",
+    "program_url": "http://catalog.coloradomtn.edu/preview_program.php?catoid=8&poid=841&_ga=1.209011090.1442955121.1458243191",
     "county": "Garfield"
    },
    "geometry": {
@@ -621,39 +664,12 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Colorado Northwestern Community College",
-    "category": "Workforce Development / Training Providers",
-    "address": "500 Kennedy Drive",
-    "city": "Rangely",
-    "zip": "81648",
-    "website": "http://www.cncc.edu/academics/degrees-programs/emergency-medical-services/",
-    "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
-    "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
-    "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
-    "program_count": 27,
-    "main_fields": "Vehicle Maintenance and Repair Technologies/Technicians, Allied Health Diagnostic, Intervention, and Treatment Professions, Cosmetology and Related Personal Grooming Services",
-    "entity_type": "Other",
-    "apprenticeship_programs": "No",
-    "county": "Rio Blanco"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -108.786444,
-     40.087514
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Colorado Northwestern Community College",
+    "name": "Colorado Northwestern Community College - Craig",
     "category": "Workforce Development / Training Providers",
     "address": "2801 W 9th Street",
     "city": "Craig",
     "zip": "81625",
-    "website": "http://www.cncc.edu/academics/degrees-programs/seasonal-park-ranger/",
+    "website": "https://www.cncc.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -662,6 +678,8 @@
     "main_fields": "Natural Resources Conservation and Research",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "etpl_name": "Colorado Northwestern Community College",
+    "program_url": "http://www.cncc.edu/academics/degrees-programs/seasonal-park-ranger/",
     "county": "Moffat"
    },
    "geometry": {
@@ -675,12 +693,41 @@
   {
    "type": "Feature",
    "properties": {
+    "name": "Colorado Northwestern Community College - Rangely",
+    "category": "Workforce Development / Training Providers",
+    "address": "500 Kennedy Drive",
+    "city": "Rangely",
+    "zip": "81648",
+    "website": "https://www.cncc.edu/",
+    "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
+    "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
+    "geocode": "census-rooftop",
+    "retrieved": "2026-11-13",
+    "program_count": 27,
+    "main_fields": "Vehicle Maintenance and Repair Technologies/Technicians, Allied Health Diagnostic, Intervention, and Treatment Professions, Cosmetology and Related Personal Grooming Services",
+    "entity_type": "Other",
+    "apprenticeship_programs": "No",
+    "etpl_name": "Colorado Northwestern Community College",
+    "program_url": "http://www.cncc.edu/academics/degrees-programs/emergency-medical-services/",
+    "county": "Rio Blanco"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.786444,
+     40.087514
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "name": "Colorado River BOCES",
     "category": "Workforce Development / Training Providers",
     "address": "0460 Stone Quarry Rd Po",
     "city": "Parachute",
     "zip": "80102",
-    "website": "www.crboces.org",
+    "website": "https://www.crboces.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -715,6 +762,8 @@
     "main_fields": "Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.csupueblo.edu/",
     "county": "Pueblo"
    },
    "geometry": {
@@ -733,7 +782,7 @@
     "address": "585 Salida Way",
     "city": "Aurora",
     "zip": "80011",
-    "website": "https://csuglobal.edu/graduate/certificates/project-management",
+    "website": "https://csuglobal.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -742,6 +791,8 @@
     "main_fields": "Business Administration, Management and Operations, Human Resources Management and Services, Computer/Information Technology Administration and Management",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://csuglobal.edu/graduate/certificates/project-management",
+    "status_note": "Online university; this is its administrative address.",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -760,7 +811,7 @@
     "address": "12445 East 39th Ave Unit B400",
     "city": "Denver",
     "zip": "80239",
-    "website": "NULL",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -795,6 +846,8 @@
     "main_fields": "Film/Video and Photographic Arts, Business Administration, Management and Operations, Criminal Justice and Corrections",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.ccaurora.edu/",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -813,7 +866,7 @@
     "address": "800 Curtis Street 800 Curtis",
     "city": "Denver",
     "zip": "80204",
-    "website": "https://www.ccd.edu/program/machine-technologies",
+    "website": "https://www.ccd.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -822,6 +875,7 @@
     "main_fields": "Precision Metal Working, Architectural Sciences and Technology, Allied Health and Medical Assisting Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.ccd.edu/program/machine-technologies",
     "county": "Denver"
    },
    "geometry": {
@@ -840,7 +894,7 @@
     "address": "108 West Baseline Rd",
     "city": "Lafayette",
     "zip": "80026",
-    "website": "http://compasscna.com/Home.html",
+    "website": "https://compasscna.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -849,6 +903,7 @@
     "main_fields": "Practical Nursing, Vocational Nursing and Nursing Assistants",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://compasscna.com/Home.html",
     "county": "Boulder"
    },
    "geometry": {
@@ -867,7 +922,7 @@
     "address": "111 N. Havana Street",
     "city": "Aurora",
     "zip": "80010",
-    "website": "www.concorde.edu",
+    "website": "https://www.concorde.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -894,7 +949,7 @@
     "address": "8101 E. Colfax Avenue",
     "city": "Denver",
     "zip": "80220",
-    "website": "NULL",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -929,6 +984,7 @@
     "main_fields": "Allied Health Diagnostic, Intervention, and Treatment Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Adams"
    },
    "geometry": {
@@ -947,7 +1003,7 @@
     "address": "324 Remington Street Suite 130",
     "city": "Fort Collins",
     "zip": "80524",
-    "website": "https://digitalworkshopcenter.com/class/business-soft-skills/",
+    "website": "https://digitalworkshopcenter.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -956,6 +1012,7 @@
     "main_fields": "Business Administration, Management and Operations, Design and Applied Arts, Film/Video and Photographic Arts",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://digitalworkshopcenter.com/class/business-soft-skills/",
     "county": "Larimer"
    },
    "geometry": {
@@ -974,7 +1031,7 @@
     "address": "210 Falcon Parkway",
     "city": "Schriever",
     "zip": "80912",
-    "website": "https://erau.edu/degrees/bachelor/engineering-technology",
+    "website": "https://erau.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "osm-nominatim",
@@ -983,6 +1040,8 @@
     "main_fields": "Aerospace, Aeronautical, and Astronautical/Space Engineering, Air Transportation, Mechanical Engineering Related Technologies/Technicians",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://erau.edu/degrees/bachelor/engineering-technology",
+    "status_note": "Located on Schriever Space Force Base (base access required).",
     "county": "El Paso"
    },
    "geometry": {
@@ -1001,7 +1060,7 @@
     "address": "9695 Brighton Road",
     "city": "Henderson",
     "zip": "80640",
-    "website": "www.exceldriverservices.com",
+    "website": "https://www.exceldriverservices.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1028,7 +1087,7 @@
     "address": "2228 Blake Street Suite 100",
     "city": "Denver",
     "zip": "80205",
-    "website": "flatironschool.com",
+    "website": "https://flatironschool.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1037,6 +1096,7 @@
     "main_fields": "Computer Programming, Computer Software and Media Applications",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "status_note": "Status unconfirmed: a map listing shows the Denver campus closed; Flatiron also teaches online. Call before referring.",
     "county": "Denver"
    },
    "geometry": {
@@ -1055,7 +1115,7 @@
     "address": "2228 Blake St",
     "city": "Denver",
     "zip": "80205",
-    "website": "https://secureset.com/program_types/path-part-time/",
+    "website": "https://secureset.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1064,6 +1124,8 @@
     "main_fields": "Computer/Information Technology Administration and Management",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://secureset.com/program_types/path-part-time/",
+    "status_note": "Status unconfirmed: a map listing shows the Denver campus closed; Flatiron also teaches online. Call before referring.",
     "county": "Denver"
    },
    "geometry": {
@@ -1082,7 +1144,7 @@
     "address": "3936 Heatherwood Cir",
     "city": "Johnstown",
     "zip": "80534",
-    "website": "NULL",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1109,7 +1171,7 @@
     "address": "3645 West 112th Avenue",
     "city": "Westminster",
     "zip": "80031",
-    "website": "https://www.frontrange.edu/programs-and-courses/a-z-program-list/early-childhood-education",
+    "website": "https://www.frontrange.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1118,6 +1180,7 @@
     "main_fields": "Precision Metal Working, Graphic Communications, Business Administration, Management and Operations",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.frontrange.edu/programs-and-courses/a-z-program-list/early-childhood-education",
     "county": "Adams"
    },
    "geometry": {
@@ -1144,6 +1207,8 @@
     "main_fields": "Computer Engineering",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
+    "status_note": "Status unconfirmed: Galvanize consolidated its Colorado sites in 2023; a map listing shows this location closed. Call before referring.",
     "county": "Boulder"
    },
    "geometry": {
@@ -1157,39 +1222,12 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Galvanize Inc. - Denver Platte",
-    "category": "Workforce Development / Training Providers",
-    "address": "1644 Platte Street",
-    "city": "Denver",
-    "zip": "80202",
-    "website": "Galvanize Website",
-    "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
-    "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
-    "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
-    "program_count": 2,
-    "main_fields": "Computer Engineering",
-    "entity_type": "Other",
-    "apprenticeship_programs": "No",
-    "county": "Denver"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -105.007486,
-     39.757778
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "name": "General Assembly",
     "category": "Workforce Development / Training Providers",
     "address": "3858 Walnut St",
     "city": "Denver",
     "zip": "80205",
-    "website": "https://generalassemb.ly/education/web-development-immersive/denver",
+    "website": "https://generalassemb.ly/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1198,6 +1236,8 @@
     "main_fields": "Computer Software and Media Applications, Design and Applied Arts",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://generalassemb.ly/education/web-development-immersive/denver",
+    "status_note": "Status unconfirmed: a map listing shows the Denver campus closed; GA also teaches online. Call before referring.",
     "county": "Denver"
    },
    "geometry": {
@@ -1216,7 +1256,7 @@
     "address": "3525 W. Oxford Ave. Bldg. H",
     "city": "Denver",
     "zip": "80236",
-    "website": "NULL",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1243,7 +1283,7 @@
     "address": "9000 E Nichols Ave Suite 200",
     "city": "Centennial",
     "zip": "80112",
-    "website": "https://www.kaplanfinancial.com/insurance/colorado/property-casualty/",
+    "website": "https://www.kaplanfinancial.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1252,6 +1292,7 @@
     "main_fields": "Insurance",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.kaplanfinancial.com/insurance/colorado/property-casualty/",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -1270,7 +1311,7 @@
     "address": "9000 E Nichols Ave Suite 200",
     "city": "Centennial",
     "zip": "80112",
-    "website": "https://www.kapre.com/real-estate-courses/colorado",
+    "website": "https://www.kapre.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1279,6 +1320,7 @@
     "main_fields": "Real Estate",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.kapre.com/real-estate-courses/colorado",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -1305,6 +1347,8 @@
     "main_fields": "Construction Trades, General, Agricultural and Domestic Animal Services, Allied Health and Medical Assisting Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.lamarcc.edu/",
     "county": "Prowers"
    },
    "geometry": {
@@ -1323,7 +1367,7 @@
     "address": "11315 Cranston Dr",
     "city": "Peyton",
     "zip": "80831",
-    "website": "www.aapc.com",
+    "website": "https://www.aapc.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1350,7 +1394,7 @@
     "address": "890 Auraria Parkway",
     "city": "Denver",
     "zip": "80204",
-    "website": "http://www.msudenver.edu/extendedcampus/ccmls/",
+    "website": "https://www.msudenver.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1359,6 +1403,7 @@
     "main_fields": "Legal Support Services, Clinical/Medical Laboratory Science/Research and Allied Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://www.msudenver.edu/extendedcampus/ccmls/",
     "county": "Denver"
    },
    "geometry": {
@@ -1377,7 +1422,7 @@
     "address": "500 Discovery Pkwy #125",
     "city": "Superior",
     "zip": "80027",
-    "website": "https://www.milehighshrm.org/page/2021SHRMCertPrepCourse",
+    "website": "https://www.milehighshrm.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1386,6 +1431,7 @@
     "main_fields": "Human Resources Management and Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.milehighshrm.org/page/2021SHRMCertPrepCourse",
     "county": "Boulder"
    },
    "geometry": {
@@ -1404,7 +1450,7 @@
     "address": "27900 County Rd 319",
     "city": "Buena Vista",
     "zip": "81211",
-    "website": "https://www.colorado.gov/pacific/mountainboces",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1431,7 +1477,7 @@
     "address": "3303 W 144th Ave Ste 100",
     "city": "Broomfield",
     "zip": "80020",
-    "website": "NULL",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1466,6 +1512,7 @@
     "main_fields": "Health Aides/Attendants/Orderlies",
     "entity_type": "Private Non-Profit",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Denver"
    },
    "geometry": {
@@ -1492,6 +1539,8 @@
     "main_fields": "Vehicle Maintenance and Repair Technologies/Technicians, Business Administration, Management and Operations, Agricultural Business and Management",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.njc.edu/",
     "county": "Logan"
    },
    "geometry": {
@@ -1518,6 +1567,7 @@
     "main_fields": "Cosmetology and Related Personal Grooming Services, Health Professions and Related Clinical Sciences, Other",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Arapahoe"
    },
    "geometry": {
@@ -1536,7 +1586,7 @@
     "address": "1130 W. Woodmen Rd.",
     "city": "Colorado Springs",
     "zip": "80919",
-    "website": "https://cnaschool.ntsoc.com",
+    "website": "https://cnaschool.ntsoc.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1563,7 +1613,7 @@
     "address": "5613 Olde Wadsworth Blvd.",
     "city": "Arvada",
     "zip": "80002",
-    "website": "https://ntischool.com/programs/natural-food-chef-program/",
+    "website": "https://ntischool.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1572,6 +1622,7 @@
     "main_fields": "Agriculture, General, Nutrition Sciences",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://ntischool.com/programs/natural-food-chef-program/",
     "county": "Jefferson"
    },
    "geometry": {
@@ -1585,7 +1636,7 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Otero Junior College",
+    "name": "Otero College",
     "category": "Workforce Development / Training Providers",
     "address": "1802 Colorado Avenue",
     "city": "La Junta",
@@ -1598,6 +1649,9 @@
     "main_fields": "Precision Metal Working, Agricultural Production Operations, Criminal Justice and Corrections",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "etpl_name": "Otero Junior College",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.otero.edu/",
     "county": "Otero"
    },
    "geometry": {
@@ -1616,7 +1670,7 @@
     "address": "405 S. Teller Street",
     "city": "Denver",
     "zip": "80226",
-    "website": "NULL",
+    "website": "https://paulmitchell.edu/denver",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1625,6 +1679,7 @@
     "main_fields": "Cosmetology and Related Personal Grooming Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
     "county": "Jefferson"
    },
    "geometry": {
@@ -1643,7 +1698,7 @@
     "address": "105 Edwards Village Boulevard Unit A101",
     "city": "Edwards",
     "zip": "81632",
-    "website": "https://peakbusiness.org/disciplined-agile/",
+    "website": "https://peakbusiness.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1652,6 +1707,7 @@
     "main_fields": "Business Administration, Management and Operations",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://peakbusiness.org/disciplined-agile/",
     "county": "Eagle"
    },
    "geometry": {
@@ -1670,7 +1726,7 @@
     "address": "720 South Colorado Blvd Penthouse North",
     "city": "Denver",
     "zip": "80246",
-    "website": "http://www.pharmakeiaschool.com/",
+    "website": "https://www.pharmakeiaschool.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1724,7 +1780,7 @@
     "address": "3601 W. Pennsylvania Street",
     "city": "Englewood",
     "zip": "80113",
-    "website": "NULL",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1759,6 +1815,8 @@
     "main_fields": "Cosmetology and Related Personal Grooming Services, Precision Metal Working, Vehicle Maintenance and Repair Technologies/Technicians",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.pickenstech.org/",
     "county": "Arapahoe"
    },
    "geometry": {
@@ -1777,7 +1835,7 @@
     "address": "5675 South Academy Blvd",
     "city": "Colorado Springs",
     "zip": "80906",
-    "website": "https://www.ppcc.edu/programs/computer-aided-drafting/",
+    "website": "https://www.ppcc.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1787,6 +1845,7 @@
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
     "apprenticeship_program_names": "(apprenticeship named in description)",
+    "program_url": "https://www.ppcc.edu/programs/computer-aided-drafting/",
     "county": "El Paso"
    },
    "geometry": {
@@ -1805,7 +1864,7 @@
     "address": "3607 Martin Luther King Jr. Blvd",
     "city": "Denver",
     "zip": "80205",
-    "website": "https://www.pebc.org/teacher-preparation/",
+    "website": "https://www.pebc.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1814,6 +1873,7 @@
     "main_fields": "Education, General",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.pebc.org/teacher-preparation/",
     "county": "Denver"
    },
    "geometry": {
@@ -1832,7 +1892,7 @@
     "address": "900 W Orman Ave",
     "city": "Pueblo",
     "zip": "81004",
-    "website": "Paramedic to Nursing",
+    "website": "https://www.pueblocc.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1841,6 +1901,7 @@
     "main_fields": "Precision Metal Working, Computer and Information Sciences, General, Fire Protection",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
     "county": "Pueblo"
    },
    "geometry": {
@@ -1868,6 +1929,8 @@
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
     "apprenticeship_program_names": "(apprenticeship named in description)",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.rrcc.edu/",
     "county": "Jefferson",
     "location_accuracy": "Approximate - on the correct street; exact building not confirmed"
    },
@@ -1887,7 +1950,7 @@
     "address": "3333 Regis Blvd.",
     "city": "Denver",
     "zip": "80221",
-    "website": "http://www.regis.edu/RHCHP/Academics/Degrees-and-Programs/Graduate-and-Doctorate-Programs/Doctor-of-Nursing-Practice-Advanced-Practice.aspx",
+    "website": "https://www.regis.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1896,6 +1959,7 @@
     "main_fields": "Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing, Computer and Information Sciences, General, Business Administration, Management and Operations",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://www.regis.edu/RHCHP/Academics/Degrees-and-Programs/Graduate-and-Doctorate-Programs/Doctor-of-Nursing-Practice-Advanced-Practice.aspx",
     "county": "Denver"
    },
    "geometry": {
@@ -1914,7 +1978,7 @@
     "address": "8015 W. Alameda Avenue Suite 220",
     "city": "Lakewood",
     "zip": "80226",
-    "website": "http://rockymountainlasercollege.com/college/certified-laser-specialist/",
+    "website": "https://rockymountainlasercollege.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1923,6 +1987,7 @@
     "main_fields": "Cosmetology and Related Personal Grooming Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://rockymountainlasercollege.com/college/certified-laser-specialist/",
     "county": "Jefferson"
    },
    "geometry": {
@@ -1941,7 +2006,7 @@
     "address": "9661 Havana Street",
     "city": "Henderson",
     "zip": "80640",
-    "website": "www.sageschools.com",
+    "website": "https://www.sageschools.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1968,7 +2033,7 @@
     "address": "1319 Alpine Ave #33",
     "city": "Boulder",
     "zip": "80304",
-    "website": "https://www.naturalcook.training/lifestyle-training/",
+    "website": "https://www.naturalcook.training/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -1977,6 +2042,7 @@
     "main_fields": "Culinary Arts and Related Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://www.naturalcook.training/lifestyle-training/",
     "county": "Boulder"
    },
    "geometry": {
@@ -2003,6 +2069,7 @@
     "main_fields": "Mental and Social Health Services and Allied Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Mesa"
    },
    "geometry": {
@@ -2021,7 +2088,7 @@
     "address": "7400 E. Orchard Rd Suite 1450n",
     "city": "Greenwood Village",
     "zip": "80111",
-    "website": "http://skilldistillery.com",
+    "website": "https://skilldistillery.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2048,7 +2115,7 @@
     "address": "39845 Mathews Lane",
     "city": "Paonia",
     "zip": "81428",
-    "website": "http://www.solarenergy.org/courses/solar-training-advanced-pv-system-design-and-the-nec-grid-direct-online/",
+    "website": "https://www.solarenergy.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2057,6 +2124,7 @@
     "main_fields": "Environmental Control Technologies/Technicians",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://www.solarenergy.org/courses/solar-training-advanced-pv-system-design-and-the-nec-grid-direct-online/",
     "county": "Delta"
    },
    "geometry": {
@@ -2075,7 +2143,7 @@
     "address": "1373 Grant St",
     "city": "Denver",
     "zip": "80203",
-    "website": "http://interpreternetwork.org/bridging-the-gap/",
+    "website": "https://interpreternetwork.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2084,6 +2152,7 @@
     "main_fields": "Linguistic, Comparative, and Related Language Studies and Services",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://interpreternetwork.org/bridging-the-gap/",
     "county": "Denver"
    },
    "geometry": {
@@ -2102,7 +2171,7 @@
     "address": "34 Van Gordon Street Suite 200",
     "city": "Lakewood",
     "zip": "80228",
-    "website": "http://www.sahems.org/SHE/Courses/Paramedic-Academy/",
+    "website": "https://www.sahems.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2111,6 +2180,7 @@
     "main_fields": "Allied Health Diagnostic, Intervention, and Treatment Professions",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://www.sahems.org/SHE/Courses/Paramedic-Academy/",
     "county": "Jefferson"
    },
    "geometry": {
@@ -2129,7 +2199,7 @@
     "address": "5541 Hannibal Street",
     "city": "Denver",
     "zip": "80239",
-    "website": "http://t-n-t-training.com/tnt2/?page_id=6/home",
+    "website": "https://t-n-t-training.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2138,6 +2208,7 @@
     "main_fields": "Ground Transportation",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://t-n-t-training.com/tnt2/?page_id=6/home",
     "county": "Denver"
    },
    "geometry": {
@@ -2164,6 +2235,7 @@
     "main_fields": "Computer and Information Sciences, General",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Arapahoe"
    },
    "geometry": {
@@ -2182,7 +2254,7 @@
     "address": "646 Mariposa St.",
     "city": "Denver",
     "zip": "80204",
-    "website": "www.themastersapprentice.org",
+    "website": "https://www.themastersapprentice.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2210,7 +2282,7 @@
     "address": "2150 Orchard Ave",
     "city": "Boulder",
     "zip": "80304",
-    "website": "https://transformanceadvisors.com/portfolio-view/certified-lean-expert/",
+    "website": "https://transformanceadvisors.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2219,6 +2291,7 @@
     "main_fields": "Business Administration, Management and Operations",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://transformanceadvisors.com/portfolio-view/certified-lean-expert/",
     "county": "Boulder"
    },
    "geometry": {
@@ -2232,7 +2305,7 @@
   {
    "type": "Feature",
    "properties": {
-    "name": "Trinidad State Junior College",
+    "name": "Trinidad State College",
     "category": "Workforce Development / Training Providers",
     "address": "1011 Main Street",
     "city": "Alamosa",
@@ -2246,6 +2319,9 @@
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
     "apprenticeship_program_names": "(apprenticeship named in description)",
+    "etpl_name": "Trinidad State Junior College",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.trinidadstate.edu/",
     "county": "Alamosa"
    },
    "geometry": {
@@ -2264,7 +2340,7 @@
     "address": "3050 67th Ave. Suite 101",
     "city": "Greeley",
     "zip": "80634",
-    "website": "NULL",
+    "website": null,
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2291,7 +2367,7 @@
     "address": "1420 Austin Bluffs Parkway",
     "city": "Colorado Springs",
     "zip": "80918",
-    "website": "https://business.uccs.edu/c-cap",
+    "website": "https://business.uccs.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2301,6 +2377,7 @@
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
     "apprenticeship_program_names": "Cybersecurity Analyst Registered Apprenticeship Program",
+    "program_url": "https://business.uccs.edu/c-cap",
     "county": "El Paso"
    },
    "geometry": {
@@ -2319,7 +2396,7 @@
     "address": "8150 W. 48th Avenue",
     "city": "Wheat Ridge",
     "zip": "80033",
-    "website": "https://ustruck.com/class-b-cdl-training/",
+    "website": "https://ustruck.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2328,6 +2405,7 @@
     "main_fields": "Ground Transportation",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "https://ustruck.com/class-b-cdl-training/",
     "county": "Jefferson"
    },
    "geometry": {
@@ -2354,6 +2432,7 @@
     "main_fields": "Computer/Information Technology Administration and Management, Business Administration, Management and Operations, Computer Software and Media Applications",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "Arapahoe"
    },
    "geometry": {
@@ -2380,6 +2459,7 @@
     "main_fields": "Business Administration, Management and Operations, Computer/Information Technology Administration and Management, Computer and Information Sciences, General",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website": null,
     "county": "El Paso"
    },
    "geometry": {
@@ -2406,6 +2486,8 @@
     "main_fields": "Registered Nursing, Nursing Administration, Nursing Research and Clinical Nursing, Computer/Information Technology Administration and Management",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
+    "website": "https://www.uccs.edu/",
     "county": "El Paso"
    },
    "geometry": {
@@ -2424,7 +2506,7 @@
     "address": "1380 Lawrence Street Cb 106",
     "city": "Denver",
     "zip": "80204",
-    "website": "www.aspiretoteach.org",
+    "website": "https://www.aspiretoteach.org/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2451,7 +2533,7 @@
     "address": "2197 S University Boulevard",
     "city": "Denver",
     "zip": "80210",
-    "website": "NULL",
+    "website": "https://www.du.edu/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2460,6 +2542,7 @@
     "main_fields": "Computer and Information Sciences, General",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "website_source": "IPEDS directory 2024",
     "county": "Denver"
    },
    "geometry": {
@@ -2478,7 +2561,7 @@
     "address": "11915 Airport Way Suite 4",
     "city": "Broomfield",
     "zip": "80021",
-    "website": "http://www.westernairflightacademy.com/training/certified-flight-instructor/",
+    "website": "https://www.westernairflightacademy.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",
@@ -2487,6 +2570,7 @@
     "main_fields": "Air Transportation",
     "entity_type": "Other",
     "apprenticeship_programs": "No",
+    "program_url": "http://www.westernairflightacademy.com/training/certified-flight-instructor/",
     "county": "Broomfield"
    },
    "geometry": {
@@ -2494,33 +2578,6 @@
     "coordinates": [
      -105.107662,
      39.913504
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "name": "Western Colorado Community College",
-    "category": "Workforce Development / Training Providers",
-    "address": "2508 Blichmann Ave",
-    "city": "Grand Junction",
-    "zip": "81505",
-    "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
-    "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
-    "geocode": "census-rooftop",
-    "retrieved": "2026-11-13",
-    "program_count": 51,
-    "main_fields": "Business Administration, Management and Operations, Precision Metal Working, Allied Health Diagnostic, Intervention, and Treatment Professions",
-    "entity_type": "Other",
-    "apprenticeship_programs": "Yes",
-    "apprenticeship_program_names": "(apprenticeship named in description)",
-    "county": "Mesa"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -108.586812,
-     39.096896
     ]
    }
   },
@@ -2541,6 +2598,7 @@
     "entity_type": "Other",
     "apprenticeship_programs": "Yes",
     "apprenticeship_program_names": "(apprenticeship named in description)",
+    "website": null,
     "county": "Mesa"
    },
    "geometry": {
@@ -2559,7 +2617,7 @@
     "address": "5055 Mark Dabling Blvd",
     "city": "Colorado Springs",
     "zip": "80918",
-    "website": "www.beopersonalcare.com",
+    "website": "https://www.beopersonalcare.com/",
     "source": "U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30)",
     "source_url": "https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx",
     "geocode": "census-rooftop",

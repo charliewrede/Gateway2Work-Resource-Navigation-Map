@@ -19,3 +19,5 @@ These steps would complete or strengthen the layers. Most only need a person wit
 | Low | 21 Staffing / Second-Chance (removed) | Only if WAGEES/LCCL shares its employer network list: rebuild Layer 21 from it | LCCL / WAGEES |
 | Low | 11 Probation | Add the 16th JD probation office (La Junta) address | Colorado Judicial Branch |
 | Low | all | Phone numbers from older sources (HIFLD 2015–18, AJC 2022) should be confirmed before publication | — |
+| Medium | 3 Workforce Providers | Compare private schools with CDHE's closed-schools list (blocked to scripts); confirm Galvanize Boulder, General Assembly and Flatiron Denver campuses; fill 24 missing websites | cdhe.colorado.gov |
+| Medium | 26 Nonprofit Workforce | Confirm CommunityWorks (ex-DenverWorks; website now spam), Fenix Workforce Foundation, Urban League of Metro Denver; add Groundwork Colorado phone | phone / ColoradoGives |

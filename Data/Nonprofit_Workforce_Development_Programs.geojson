@@ -1,0 +1,719 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "ActivateWork / Per Scholas Denver (tech training)",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "1777 S Harrison St, Suite 350",
+    "city": "Denver",
+    "zip": "80210",
+    "phone": "303-861-0255",
+    "website": "https://www.activatework.org/",
+    "services": "Industry certifications (e.g. CompTIA A+ or Security+), one-on-one career coaching, job search and interview help, free upskilling for life",
+    "source": "Organization's own website",
+    "source_url": "https://www.activatework.org/learn/tuition-free-tech-training/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Full-time tech training (IT Support, Cybersecurity, Data Analytics, Business Intelligence), 12-17 weeks, with Per Scholas",
+    "eligibility": "18+, high school diploma or GED (or working toward one), authorized to work in the U.S., live within commuting distance of Denver; Per Scholas also has income requirements",
+    "program_cost": "Tuition-free (no stipend)",
+    "how_to_apply": "Start with the eligibility form at perscholas.org/eligibility; admission is competitive",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.941896,
+     39.684662
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "African Community Center of Denver - Employment Services",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "925 South Niagara Street, Suite 200",
+    "city": "Denver",
+    "zip": "80224",
+    "phone": "303-399-4500",
+    "website": "https://www.acc-den.org/",
+    "services": "Matches refugees' skills with jobs and works with employers",
+    "source": "Organization's own website",
+    "source_url": "https://www.acc-den.org/employment-services",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Employment Services: employment specialists, job developers, Cultural Orientation and Job Club",
+    "eligibility": "Refugee community members, for 5 years after arrival",
+    "population_served": "Refugees",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.910625,
+     39.69967
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Center for Work Education and Employment (CWEE)",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "1175 Osage St., Suite 300",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "303-892-8444",
+    "website": "https://www.cwee.org/",
+    "services": "Career-readiness training, digital skills, resumes, mock interviews, job search support, job shadows and internships with 150+ employer partners; help with housing stability, childcare and transportation; trauma-informed wellness support",
+    "source": "Organization's own website",
+    "source_url": "https://www.cwee.org/career-seekers/career-preparation/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Foundational, Wellness, and Employment & Education programs",
+    "eligibility": "Low-income, career-seeking parents",
+    "population_served": "Low-income parents",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.005346,
+     39.734871
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "CrossPurpose - Aurora",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "1671 Altura Blvd",
+    "city": "Aurora",
+    "zip": "80011",
+    "phone": "720-724-9544",
+    "website": "https://www.crosspurpose.org/",
+    "services": "Job training and certifications in healthcare, trades, transportation, culinary, sales and office administration; coaching; career-level job connections; optional counseling and recovery support",
+    "source": "Organization's own website",
+    "source_url": "https://crosspurpose.org/apply/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Launch (6-8 week online program with one-to-one coaching); Leader (6-month in-person career and community development program); Legacy (multi-year career advancement for Leader graduates)",
+    "eligibility": "Unemployed or underemployed adults; no work experience needed, but must be willing and able to work after training",
+    "program_cost": "Free",
+    "how_to_apply": "Apply online at crosspurpose.org/apply; Admissions will contact you. Leader classes start on set dates through the year.",
+    "population_served": "Adults facing poverty and unemployment",
+    "org_type": "Nonprofit",
+    "county": "Adams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.814812,
+     39.742953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "CrossPurpose - Denver",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "3050 Richard Allen Ct.",
+    "city": "Denver",
+    "zip": "80205",
+    "phone": "720-724-9544",
+    "website": "https://www.crosspurpose.org/",
+    "services": "Job training and certifications in healthcare, trades, transportation, culinary, sales and office administration; coaching; career-level job connections; optional counseling and recovery support",
+    "source": "Organization's own website",
+    "source_url": "https://crosspurpose.org/apply/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Launch (6-8 week online program with one-to-one coaching); Leader (6-month in-person career and community development program); Legacy (multi-year career advancement for Leader graduates)",
+    "eligibility": "Unemployed or underemployed adults; no work experience needed, but must be willing and able to work after training",
+    "program_cost": "Free",
+    "how_to_apply": "Apply online at crosspurpose.org/apply; Admissions will contact you. Leader classes start on set dates through the year.",
+    "population_served": "Adults facing poverty and unemployment",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.942965,
+     39.759903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "CrossPurpose - North Metro",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "8330 W 80th Ave, Suite 9",
+    "city": "Arvada",
+    "zip": "80005",
+    "phone": "720-724-9544",
+    "website": "https://www.crosspurpose.org/",
+    "services": "Job training and certifications in healthcare, trades, transportation, culinary, sales and office administration; coaching; career-level job connections; optional counseling and recovery support",
+    "source": "Organization's own website",
+    "source_url": "https://crosspurpose.org/apply/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Launch (6-8 week online program with one-to-one coaching); Leader (6-month in-person career and community development program); Legacy (multi-year career advancement for Leader graduates)",
+    "eligibility": "Unemployed or underemployed adults; no work experience needed, but must be willing and able to work after training",
+    "program_cost": "Free",
+    "how_to_apply": "Apply online at crosspurpose.org/apply; Admissions will contact you. Leader classes start on set dates through the year.",
+    "population_served": "Adults facing poverty and unemployment",
+    "org_type": "Nonprofit",
+    "county": "Jefferson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.09048,
+     39.841711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "CrossPurpose - South Metro",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "3855 S Broadway",
+    "city": "Englewood",
+    "zip": "80113",
+    "phone": "720-724-9544",
+    "website": "https://www.crosspurpose.org/",
+    "services": "Job training and certifications in healthcare, trades, transportation, culinary, sales and office administration; coaching; career-level job connections; optional counseling and recovery support",
+    "source": "Organization's own website",
+    "source_url": "https://crosspurpose.org/apply/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Launch (6-8 week online program with one-to-one coaching); Leader (6-month in-person career and community development program); Legacy (multi-year career advancement for Leader graduates)",
+    "eligibility": "Unemployed or underemployed adults; no work experience needed, but must be willing and able to work after training",
+    "program_cost": "Free",
+    "how_to_apply": "Apply online at crosspurpose.org/apply; Admissions will contact you. Leader classes start on set dates through the year.",
+    "population_served": "Adults facing poverty and unemployment",
+    "org_type": "Nonprofit",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.987783,
+     39.646631
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "GRID Alternatives Colorado - Solar Installation Training",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "4845 Oakland Street",
+    "city": "Denver",
+    "zip": "80239",
+    "phone": "303-968-1326",
+    "website": "https://gridalternatives.org/",
+    "services": "Solar installation skills with OSHA 10, First Aid and CPR certifications, for entry- to mid-level solar construction jobs",
+    "source": "Organization's own website",
+    "source_url": "https://gridalternatives.org/workforce-development/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Installation Basics Training (IBT): 5-week, 160-hour hands-on solar installation program (training line 303-481-4381)",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.850757,
+     39.785148
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Groundwork Colorado (Groundwork Denver) - GRIT Program",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "3280 N. Downing Street, Unit E",
+    "city": "Denver",
+    "zip": "80205",
+    "website": "https://groundworkcolorado.org/",
+    "services": "Environmental career exploration, tree and rain-garden training, water conservation, certifications and a year of job support",
+    "source": "Organization's own website",
+    "source_url": "https://groundworkcolorado.org/programs/youth/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "GRIT: 2-month environmental career program (spring and fall cohorts); Green Teams for teens",
+    "eligibility": "Ideal for ages 18-29 (Green Teams ages 14-17)",
+    "how_to_apply": "See current youth job openings at groundworkcolorado.org",
+    "population_served": "Young adults 18-29",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.973264,
+     39.762967
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "International Rescue Committee (IRC) in Denver - Employment Services",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "1873 S. Bellaire St., 5th Floor",
+    "city": "Denver",
+    "zip": "80222",
+    "phone": "720-328-6655",
+    "website": "https://www.rescue.org/united-states/denver-co",
+    "services": "Help preparing for Colorado's job market and finding work, from entry-level to advanced placements",
+    "source": "Organization's own website",
+    "source_url": "https://www.rescue.org/united-states/denver-co",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Employment and job readiness services; Financial Capability program",
+    "eligibility": "Refugees, asylees, survivors of trafficking and torture, and immigrants seeking citizenship",
+    "population_served": "Refugees and immigrants",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.93743,
+     39.683109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jewish Family Service of Colorado - Employment Services",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "3201 South Tamarac Dr.",
+    "city": "Denver",
+    "zip": "80231",
+    "phone": "303-597-5000",
+    "website": "https://www.jewishfamilyservice.org/",
+    "services": "Job placement, on-the-job training and work experience for people with intellectual and developmental disabilities; benefits counseling for SSI/SSDI recipients who want to work; workshops and coaching",
+    "source": "Organization's own website",
+    "source_url": "https://www.jewishfamilyservice.org/employment/for-job-seekers",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Disability Employment Services; Disability Benefits Counseling; Computer Basics; Job Success in the US; support for laid-off nonprofit professionals",
+    "how_to_apply": "Call 303-597-5000 or email through the website",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.900083,
+     39.657469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lower the Barrier Colorado (LOVE Center training site)",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "12005 E. 45th Ave.",
+    "city": "Denver",
+    "zip": "80239",
+    "phone": "720-939-2811",
+    "website": "https://lowerthebarrierco.org/",
+    "services": "Short certification classes and individualized employment preparation; transitional housing and advocacy",
+    "source": "Organization's own website",
+    "source_url": "https://lowerthebarrierco.org/list",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "CDOT Flagger certification (4 hours); Forklift Operator certification; Workforce Ready Intensive",
+    "eligibility": "People returning from incarceration, low-income residents, youth and others facing barriers",
+    "program_cost": "Paid classes: Flagger $100, Forklift $150, Workforce Ready Intensive $200, Forklift + Flagger $200",
+    "how_to_apply": "Register through the class calendar on the website",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.850521,
+     39.778055
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lutheran Family Services Rocky Mountains - Refugee & Asylee Services",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "1035 Osage Street, Suite 700",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "303-922-3433",
+    "website": "https://www.lfsrm.org/",
+    "services": "Employment help as part of resettlement (with housing, English and cultural orientation)",
+    "source": "Organization's own website",
+    "source_url": "https://www.lfsrm.org/Refugee-Asylee",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Refugee & Asylee resettlement services, including employment",
+    "eligibility": "Refugees, asylees, trafficking survivors, Special Immigrant Visa holders and humanitarian parolees",
+    "population_served": "Refugees and immigrants",
+    "status_note": "Main office; LFSRM also has offices in Colorado Springs, Greeley/Evans and Fort Collins",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.005348,
+     39.732685
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mi Casa Resource Center - Career Pathways",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "345 S Grove St",
+    "city": "Denver",
+    "zip": "80219",
+    "phone": "303-573-1302",
+    "website": "https://micasaresourcecenter.org/",
+    "services": "Career readiness, industry-specific training, one-on-one career coaching",
+    "source": "Organization's own website",
+    "source_url": "https://micasaresourcecenter.org/careerpathways/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Career Pathways: Banking Essentials, Healthcare Administration, Human Resources (7-12 weeks each); Google Career Certificates (3-6 months); HVAC Training (6 weeks); High School Diploma",
+    "eligibility": "Banking and Healthcare: high school diploma or GED. HVAC: Social Security Number or work authorization. Google certificates: no experience needed.",
+    "program_cost": "Banking, Healthcare and Google certificates $75; HVAC free with up to $1,350 stipend",
+    "how_to_apply": "Fill out the interest form on the website or call admissions at 303-539-5698; staff call back within 2-3 business days",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.026475,
+     39.710379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mile High Youth Corps - Headquarters",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "1801 Federal Blvd.",
+    "city": "Denver",
+    "zip": "80204",
+    "phone": "303-433-1206",
+    "website": "https://www.milehighyouthcorps.org/",
+    "services": "Paid AmeriCorps crew work with certifications (wildland fire Red Card, chainsaw, pesticide application, trail training)",
+    "source": "Organization's own website",
+    "source_url": "https://www.milehighyouthcorps.org/about-mhyc/get-in-touch/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Land Conservation crews (sawyer, hand, fire); YouthBuild Construction (earn a GED while building); Energy & Water crews",
+    "eligibility": "Young adults ages 18-24; no experience required",
+    "program_cost": "Paid: biweekly stipend plus AmeriCorps Education Award; 2-12 month terms",
+    "how_to_apply": "Apply at milehighyouthcorps.org/apply-now",
+    "population_served": "Young adults 18-24",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.025285,
+     39.745216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mile High Youth Corps - Southern Front Range Office",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "417 E. Vermijo Avenue",
+    "city": "Colorado Springs",
+    "zip": "80903",
+    "phone": "719-630-7421",
+    "website": "https://www.milehighyouthcorps.org/",
+    "services": "Paid AmeriCorps crew work with job certifications",
+    "source": "Organization's own website",
+    "source_url": "https://www.milehighyouthcorps.org/about-mhyc/get-in-touch/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Land Conservation crews and other AmeriCorps career pathways",
+    "eligibility": "Young adults ages 18-24; no experience required",
+    "program_cost": "Paid: biweekly stipend plus AmeriCorps Education Award",
+    "how_to_apply": "Apply at milehighyouthcorps.org/apply-now",
+    "population_served": "Young adults 18-24",
+    "org_type": "Nonprofit",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.817181,
+     38.829378
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mt. Carmel Veterans Service Center - Transition & Employment",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "530 Communication Cir.",
+    "city": "Colorado Springs",
+    "zip": "80905",
+    "phone": "719-772-7000",
+    "website": "https://www.veteranscenter.org/",
+    "services": "Career coaching, civilian and federal resumes, mock interviews, networking, workshops, quarterly job fairs",
+    "source": "Organization's own website",
+    "source_url": "https://www.veteranscenter.org/transition-and-employment/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Peer Navigator-Veterans Integration Program; Veterans Service to Career Program; Military Community Career Development Program (incl. DoD SkillBridge); MilSpouse Career Program",
+    "eligibility": "Transitioning service members (1 year before to 2 years after separation), veterans of any era, military spouses, and children of military families ages 18-26",
+    "program_cost": "Free",
+    "how_to_apply": "Request services on the website or call 719-772-7000 (Mon-Fri, 8am-5pm)",
+    "population_served": "Veterans and military families",
+    "org_type": "Nonprofit",
+    "county": "El Paso"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.845758,
+     38.826066
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rocky Mountain Youth Corps - Conservation Corps 18+",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "991 Captain Jack Drive",
+    "city": "Steamboat Springs",
+    "zip": "80487",
+    "phone": "970-879-2135",
+    "website": "https://www.rockymountainyouthcorps.org/",
+    "services": "Paid crew work in trail building, fencing, invasive species and chainsaw work; sawyer and CPR/First Aid certifications",
+    "source": "Organization's own website",
+    "source_url": "https://www.rockymountainyouthcorps.org/conservation-corps-18",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Conservation Corps 18+: conservation, chainsaw and hybrid crews (summer and fall seasons)",
+    "eligibility": "Ages 18+; little or no experience is fine",
+    "program_cost": "Paid: weekly stipend plus AmeriCorps Education Award",
+    "how_to_apply": "Apply through rockymountainyouthcorps.org/cc-applications",
+    "population_served": "Young adults 18+",
+    "org_type": "Nonprofit",
+    "county": "Routt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -106.85285,
+     40.489585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Southwest Conservation Corps - Four Corners Office",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "701 Camino del Rio, Suite 101",
+    "city": "Durango",
+    "zip": "81301",
+    "phone": "970-259-8607",
+    "website": "https://sccorps.org/",
+    "services": "Paid conservation crew work on public lands",
+    "source": "Organization's own website",
+    "source_url": "https://sccorps.org/crew-positions",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Adult Conservation Crews (ages 18-25); Youth Conservation Crews (high school, $14.42/hour); individual placements",
+    "eligibility": "Adult crews ages 18-25; youth crews ages 14-18 in the Four Corners region",
+    "how_to_apply": "Apply through the crew positions page at sccorps.org",
+    "population_served": "Young adults and youth",
+    "org_type": "Nonprofit",
+    "county": "La Plata"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -107.884208,
+     37.271754
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Southwest Conservation Corps - Los Valles Office",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "701 E. Hwy 50",
+    "city": "Salida",
+    "zip": "81201",
+    "phone": "970-259-8607",
+    "website": "https://sccorps.org/",
+    "services": "Paid conservation crew work on public lands",
+    "source": "Organization's own website",
+    "source_url": "https://sccorps.org/crew-positions",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Adult Conservation Crews (ages 18-25); Youth Conservation Crews (high school)",
+    "eligibility": "Adult crews ages 18-25; youth crews ages 14-18 in Park, Chaffee, Saguache, Mineral, Rio Grande, Alamosa, Costilla and Conejos counties",
+    "how_to_apply": "Apply through the crew positions page at sccorps.org",
+    "population_served": "Young adults and youth",
+    "org_type": "Nonprofit",
+    "county": "Chaffee"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -105.995666,
+     38.530537
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thrive (Transformation at Work)",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "3435 S. Inca St., Suite C",
+    "city": "Englewood",
+    "zip": "80110",
+    "phone": "720-764-2226",
+    "website": "https://www.thrivecolorado.org/",
+    "services": "Job search strategies, resumes, interviewing; alumni community; financial incentives at milestones",
+    "source": "Organization's own website",
+    "source_url": "https://thrivecolorado.org/jobseekers/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "THRIVE Program: 5-week live online job-search coaching (join anytime)",
+    "eligibility": "Unemployed job seekers, including people with criminal histories, housing instability or single parenthood; serves Denver, Broomfield, Boulder, Aurora and Jefferson County",
+    "program_cost": "Free",
+    "how_to_apply": "Apply online at thrivecolorado.org",
+    "status_note": "Program is online; the address is Thrive's mailing address",
+    "org_type": "Nonprofit",
+    "county": "Arapahoe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.998106,
+     39.654659
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Western Colorado Conservation Corps (Mesa County Partners)",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "2818 1/2 North Ave.",
+    "city": "Grand Junction",
+    "zip": "81501",
+    "phone": "970-241-1027",
+    "website": "https://www.wcccpartners.org/",
+    "services": "Paid crew work on public lands in Mesa, Delta, Montrose and Gunnison counties",
+    "source": "Organization's own website",
+    "source_url": "https://www.wcccpartners.org/join-wccc",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "AmeriCorps conservation crews; paid BLM and Forest Service internships",
+    "eligibility": "Young adults ages 16-30, or veterans up to age 35",
+    "program_cost": "Paid: weekly stipend plus AmeriCorps Education Award",
+    "how_to_apply": "See positions at wcccpartners.org/positions-available",
+    "population_served": "Young adults 16-30 and veterans",
+    "org_type": "Nonprofit",
+    "county": "Mesa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -108.530367,
+     39.07743
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Work Options - Culinary Job Training",
+    "category": "Nonprofit Workforce Development Programs",
+    "address": "1895 Quebec St",
+    "city": "Denver",
+    "zip": "80220",
+    "phone": "720-668-0532",
+    "website": "https://www.workoptions.org/",
+    "services": "Culinary skills (knife skills, food safety, kitchen math), case management, life skills, job readiness and job search",
+    "source": "Organization's own website",
+    "source_url": "https://workoptions.org/job-training/",
+    "geocode": "census-rooftop",
+    "verified": "Address and program details from the organization's own website, read 2026-12-09",
+    "retrieved": "2026-12-09",
+    "program": "Culinary Job Training (4-6 weeks), then a paid apprenticeship for selected graduates",
+    "eligibility": "People from historically excluded backgrounds facing barriers to work",
+    "program_cost": "Free",
+    "how_to_apply": "Attend an information session Thursdays at 10:00 a.m. at 1895 Quebec St (Mosaic Community Campus), then apply in person or online",
+    "org_type": "Nonprofit",
+    "county": "Denver"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -104.903529,
+     39.746485
+    ]
+   }
+  }
+ ]
+}

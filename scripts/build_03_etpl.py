@@ -66,6 +66,86 @@ for (prov, addr, city), g in groups.items():
         f["properties"]["apprenticeship_program_names"] = "; ".join(
             sorted({p for p in g["programs"] if "apprentic" in p.lower()})) or "(apprenticeship named in description)"
 
+# ---------------- Data cleaning (2026-12-09) ----------------
+# Current names for colleges renamed since they reported to the ETPL (original kept in etpl_name).
+RENAME = {
+ "Western Colorado Community College": "CMU Tech (formerly Western Colorado Community College)",
+ "Trinidad State Junior College": "Trinidad State College",
+ "Otero Junior College": "Otero College",
+}
+# Two ETPL locations share a name: label the campus.
+CAMPUS_SUFFIX = {("Colorado Northwestern Community College", "Rangely"): " - Rangely",
+                 ("Colorado Northwestern Community College", "Craig"): " - Craig"}
+# Website for public colleges/universities with no usable ETPL link: from the federal IPEDS
+# directory (Data/raw/ipeds_dir_CO_2024.json, field url_school).
+IPEDS_NAME = {
+ "Community College of Aurora": "Community College of Aurora", "Lamar Community College": "Lamar Community College",
+ "Northeastern Junior College": "Northeastern Junior College", "Otero College": "Otero College",
+ "Pickens Technical College": "Pickens Technical College", "Red Rocks Community College": "Red Rocks Community College",
+ "Trinidad State College": "Trinidad State College", "Pueblo Community College": "Pueblo Community College",
+ "Colorado State University - Pueblo": "Colorado State University Pueblo",
+ "University of Colorado Colorado Springs": "University of Colorado Colorado Springs",
+ "University of Denver - non-credit programs": "University of Denver",
+ "CMU Tech (formerly Western Colorado Community College)": "Colorado Mesa University",
+ "Paul Mitchell The School Denver": "Paul Mitchell the School-Denver",
+}
+# Status notes from the 2026-12-09 spot check (see Data/sources/03_Workforce_Development_Providers.md).
+STATUS = {
+ "Galvanize Inc. - Boulder": "Status unconfirmed: Galvanize consolidated its Colorado sites in 2023; a map listing shows this location closed. Call before referring.",
+ "General Assembly": "Status unconfirmed: a map listing shows the Denver campus closed; GA also teaches online. Call before referring.",
+ "Flatiron School": "Status unconfirmed: a map listing shows the Denver campus closed; Flatiron also teaches online. Call before referring.",
+ "Flatiron School-Denver": "Status unconfirmed: a map listing shows the Denver campus closed; Flatiron also teaches online. Call before referring.",
+ "Embry-Riddle Aeronautical University": "Located on Schriever Space Force Base (base access required).",
+ "Colorado State University-Global Campus": "Online university; this is its administrative address.",
+}
+# Removed: closed according to news coverage (kept in Data/raw/etpl_CO.csv).
+REMOVE = {"Galvanize Inc. - Denver Platte": "Galvanize closed its remaining Denver location in August 2023 (BusinessDen, 2023-08-16)"}
+# Same organization as another ETPL entry that gives a website.
+SIBLING = {"ACI Learning Tech Academy - Centennial": "https://acilearning.com/"}
+BAD_DOMAINS = {"www.colorado.gov", "colorado.gov"}   # retired colorado.gov/pacific pages, not the provider's site
+
+ipeds = {x["inst_name"]: x.get("url_school") for x in
+         __import__("json").load(open(os.path.join(RAW, "ipeds_dir_CO_2024.json")))["results"]}
+
+
+def homepage(v):
+    """ETPL program link -> provider homepage ('NULL', 'Network+', 'Galvanize Website' -> None)."""
+    v = (v or "").strip()
+    if not v or " " in v or "." not in v or v.upper() in ("NULL", "UNKNOWN", "N/A"):
+        return None
+    if not re.match(r"https?://", v, re.I):
+        v = "https://" + v
+    m = re.match(r"(https?://[^/?#]+)", v, re.I)
+    host = m.group(1).split("//")[1].lower()
+    return None if host in BAD_DOMAINS else m.group(1).replace("http://", "https://") + "/"
+
+
+removed = []
+for f in list(feats3):
+    p = f["properties"]
+    if p["name"] in REMOVE:
+        removed.append(f"{p['name']}: {REMOVE[p['name']]}"); feats3.remove(f); continue
+    orig = p["name"]
+    p["name"] = RENAME.get(orig, orig) + CAMPUS_SUFFIX.get((orig, p.get("city")), "")
+    if p["name"] != orig:
+        p["etpl_name"] = orig
+    raw = p.get("website")
+    site = homepage(raw)
+    if raw and site and re.sub(r"^https?://", "", raw.strip(), flags=re.I).rstrip("/").lower() != \
+            re.sub(r"^https?://", "", site).rstrip("/").lower():
+        p["program_url"] = raw if re.match(r"https?://", raw, re.I) else "https://" + raw
+    if not site and p["name"] in SIBLING:          # same organization, another ETPL entry
+        site = SIBLING[p["name"]]
+    if not site and IPEDS_NAME.get(p["name"]) and ipeds.get(IPEDS_NAME[p["name"]]):
+        u = ipeds[IPEDS_NAME[p["name"]]]
+        site = (u if u.startswith("http") else "https://" + u)
+        p["website_source"] = "IPEDS directory 2024"
+    p["website"] = site
+    if p["name"] in STATUS or orig in STATUS:
+        p["status_note"] = STATUS.get(p["name"], STATUS.get(orig))
+for r in removed:
+    print("  removed:", r)
+
 # The ETPL file was downloaded on 2026-11-13; keep that as the collection date on rebuilds.
 for f in feats3:
     f["properties"]["retrieved"] = "2026-11-13"

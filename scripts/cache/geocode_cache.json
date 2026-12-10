@@ -263,6 +263,12 @@
   "matched": "1031 SANTA FE DR, DENVER, CO, 80204",
   "method": "census-rooftop"
  },
+ "1035 OSAGE STREET, DENVER, CO 80204": {
+  "lat": 39.732685,
+  "lon": -105.005348,
+  "matched": "1035 OSAGE ST, DENVER, CO, 80204",
+  "method": "census-rooftop"
+ },
  "10367 W CENTENNIAL RD, LITTLETON, CO 80127": {
   "lat": 39.567537,
   "lon": -105.114996,
@@ -737,6 +743,12 @@
   "matched": "11700 E 11TH AVE, AURORA, CO, 80010",
   "method": "census-rooftop"
  },
+ "1175 OSAGE ST., DENVER, CO 80204": {
+  "lat": 39.734871,
+  "lon": -105.005346,
+  "matched": "1175 OSAGE ST, DENVER, CO, 80204",
+  "method": "census-rooftop"
+ },
  "1177 ROSE AVENUE, BURLINGTON, CO 80807": {
   "lat": 39.300941,
   "lon": -102.26472,
@@ -879,6 +891,12 @@
   "lat": 39.696648,
   "lon": -105.00159,
   "matched": "1200 W MISSISSIPPI AVE, DENVER, CO, 80223",
+  "method": "census-rooftop"
+ },
+ "12005 E. 45TH AVE., DENVER, CO 80239": {
+  "lat": 39.778055,
+  "lon": -104.850521,
+  "matched": "12005 E 45TH AVE, DENVER, CO, 80239",
   "method": "census-rooftop"
  },
  "1205 HARRISON AVENUE, LEADVILLE, CO 80461": {
@@ -1865,6 +1883,12 @@
   "matched": "166 E BENNETT AVE, CRIPPLE CREEK, CO, 80813",
   "method": "census-rooftop"
  },
+ "1671 ALTURA BLVD, AURORA, CO 80011": {
+  "lat": 39.742953,
+  "lon": -104.814812,
+  "matched": "1671 ALTURA BLVD, AURORA, CO, 80011",
+  "method": "census-rooftop"
+ },
  "1675 BROADWAY, DENVER, CO 80202": {
   "lat": 39.742822,
   "lon": -104.987469,
@@ -1979,6 +2003,18 @@
   "matched": "1777 6TH ST, BOULDER, CO, 80302",
   "method": "census-rooftop"
  },
+ "1777 S HARRISON ST, DENVER, CO 80210": {
+  "lat": 39.684662,
+  "lon": -104.941896,
+  "matched": "1777 S HARRISON ST, DENVER, CO, 80210",
+  "method": "census-rooftop"
+ },
+ "1801 FEDERAL BLVD., DENVER, CO 80204": {
+  "lat": 39.745216,
+  "lon": -105.025285,
+  "matched": "1801 FEDERAL BLVD, DENVER, CO, 80204",
+  "method": "census-rooftop"
+ },
  "1802 COLORADO AVENUE, LA JUNTA, CO 81050": {
   "lat": 37.971609,
   "lon": -103.543181,
@@ -2033,6 +2069,12 @@
   "matched": "1860 LINCOLN ST, DENVER, CO, 80203",
   "method": "census-rooftop"
  },
+ "1873 S. BELLAIRE ST., 5TH, DENVER, CO 80222": {
+  "lat": 39.683109,
+  "lon": -104.93743,
+  "matched": "1873 S BELLAIRE ST, DENVER, CO, 80222",
+  "method": "census-rooftop"
+ },
  "1880 S CASCADE AVE, COLORADO SPRINGS, CO": {
   "lat": 38.807146,
   "lon": -104.826743,
@@ -2055,6 +2097,12 @@
   "lat": 39.74464,
   "lon": -104.841952,
   "matched": "1890 N REVERE CT, AURORA, CO, 80045",
+  "method": "census-rooftop"
+ },
+ "1895 QUEBEC ST, DENVER, CO 80220": {
+  "lat": 39.746485,
+  "lon": -104.903529,
+  "matched": "1895 QUEBEC ST, DENVER, CO, 80220",
   "method": "census-rooftop"
  },
  "1898 S. FLATIRON CT, BOULDER, CO 80301": {
@@ -3179,6 +3227,12 @@
   "matched": "2801 9TH ST, CRAIG, CO, 81625",
   "method": "census-rooftop"
  },
+ "2818 1/2 NORTH AVE., GRAND JUNCTION, CO 81501": {
+  "lat": 39.07743,
+  "lon": -108.530367,
+  "matched": "2818 1/2 NORTH AVE, GRAND JUNCTION, CO, 81501",
+  "method": "census-rooftop"
+ },
  "2822 EAST COLFAX AVENUE, DENVER, CO 80206": {
   "lat": 39.74012,
   "lon": -104.953493,
@@ -3437,6 +3491,12 @@
   "matched": "3050 67TH AVE, GREELEY, CO, 80634",
   "method": "census-rooftop"
  },
+ "3050 RICHARD ALLEN CT., DENVER, CO 80205": {
+  "lat": 39.759903,
+  "lon": -104.942965,
+  "matched": "3050 RICHARD ALLEN CT, DENVER, CO, 80205",
+  "method": "census-rooftop"
+ },
  "307 E MAIN STREET, MONTROSE, CO 81401": {
   "lat": 38.478866,
   "lon": -107.877655,
@@ -3575,6 +3635,12 @@
   "matched": "3200 CARBON PL, BOULDER, CO, 80301",
   "method": "census-rooftop"
  },
+ "3201 SOUTH TAMARAC DR., DENVER, CO 80231": {
+  "lat": 39.657469,
+  "lon": -104.900083,
+  "matched": "3201 S TAMARAC DR, DENVER, CO, 80231",
+  "method": "census-rooftop"
+ },
  "321 MESA RD, COLORADO SPRINGS, CO": {
   "lat": 38.845795,
   "lon": -104.831625,
@@ -3645,6 +3711,12 @@
   "lat": 39.031965,
   "lon": -104.294753,
   "matched": "328 TENTH ST, CALHAN, CO, 80808",
+  "method": "census-rooftop"
+ },
+ "3280 N. DOWNING STREET, DENVER, CO 80205": {
+  "lat": 39.762967,
+  "lon": -104.973264,
+  "matched": "3280 DOWNING ST, DENVER, CO, 80205",
   "method": "census-rooftop"
  },
  "330 FIEDLER AVENUE, SUITE 103, DILLON, CO 80435": {
@@ -3737,6 +3809,12 @@
   "matched": "340 BIRCH ST, WRAY, CO, 80758",
   "method": "census-rooftop"
  },
+ "3435 S. INCA ST., ENGLEWOOD, CO 80110": {
+  "lat": 39.654659,
+  "lon": -104.998106,
+  "matched": "3435 S INCA ST, ENGLEWOOD, CO, 80110",
+  "method": "census-rooftop"
+ },
  "3440 W 71ST PL, WESTMINSTER, CO 80030": {
   "lat": 39.826037,
   "lon": -105.032221,
@@ -3753,6 +3831,12 @@
   "lat": 40.036996,
   "lon": -107.909601,
   "matched": "345 MARKET ST, MEEKER, CO, 81641",
+  "method": "census-rooftop"
+ },
+ "345 S GROVE ST, DENVER, CO 80219": {
+  "lat": 39.710379,
+  "lon": -105.026475,
+  "matched": "345 S GROVE ST, DENVER, CO, 80219",
   "method": "census-rooftop"
  },
  "3457 RINGSBY CT, DENVER, CO 80216": {
@@ -3987,6 +4071,12 @@
   "lat": 39.770003,
   "lon": -104.959665,
   "matched": "3836 YORK ST, DENVER, CO, 80205",
+  "method": "census-rooftop"
+ },
+ "3855 S BROADWAY, ENGLEWOOD, CO 80113": {
+  "lat": 39.646631,
+  "lon": -104.987783,
+  "matched": "3855 S BROADWAY, ENGLEWOOD, CO, 80113",
   "method": "census-rooftop"
  },
  "3858 WALNUT ST, DENVER, CO 80205": {
@@ -4233,6 +4323,12 @@
   "lat": 40.072813,
   "lon": -106.105115,
   "matched": "416 BYERS AVE, HOT SULPHUR SPRINGS, CO, 80451",
+  "method": "census-rooftop"
+ },
+ "417 E. VERMIJO AVENUE, COLORADO SPRINGS, CO 80903": {
+  "lat": 38.829378,
+  "lon": -104.817181,
+  "matched": "417 E VERMIJO AVE, COLORADO SPRINGS, CO, 80903",
   "method": "census-rooftop"
  },
  "420 S 14TH STREET, BURLINGTON, CO 80807": {
@@ -4533,6 +4629,12 @@
   "lat": 38.623698,
   "lon": -107.987894,
   "matched": "4806 N RIVER RD, OLATHE, CO, 81425",
+  "method": "census-rooftop"
+ },
+ "4845 OAKLAND STREET, DENVER, CO 80239": {
+  "lat": 39.785148,
+  "lon": -104.850757,
+  "matched": "4845 OAKLAND ST, DENVER, CO, 80239",
   "method": "census-rooftop"
  },
  "485 2ND AVE, LONGMONT, CO 80501": {
@@ -4863,6 +4965,12 @@
   "lat": 40.130365,
   "lon": -102.722205,
   "matched": "529 N ALBANY ST, YUMA, CO, 80759",
+  "method": "census-rooftop"
+ },
+ "530 COMMUNICATION CIR., COLORADO SPRINGS, CO 80905": {
+  "lat": 38.826066,
+  "lon": -104.845758,
+  "matched": "530 COMMUNICATION CIR, COLORADO SPRINGS, CO, 80905",
   "method": "census-rooftop"
  },
  "530 E MAIN ST, ASPEN, CO 81611": {
@@ -5387,10 +5495,22 @@
   "matched": "701 CAM DEL RIO, DURANGO, CO, 81301",
   "method": "census-rooftop"
  },
+ "701 CAMINO DEL RIO, DURANGO, CO 81301": {
+  "lat": 37.271754,
+  "lon": -107.884208,
+  "matched": "701 CAM DEL RIO, DURANGO, CO, 81301",
+  "method": "census-rooftop"
+ },
  "701 DELAWARE AVENUE, LONGMONT, CO 80501": {
   "lat": 40.154789,
   "lon": -105.104189,
   "matched": "701 DELAWARE AVE, LONGMONT, CO, 80501",
+  "method": "census-rooftop"
+ },
+ "701 E. HWY 50, SALIDA, CO 81201": {
+  "lat": 38.530537,
+  "lon": -105.995666,
+  "matched": "701 E ST, SALIDA, CO, 81201",
   "method": "census-rooftop"
  },
  "701 GOLD HILL PLACE, SOUTH, WOODLAND PARK, CO 80863": {
@@ -5921,6 +6041,12 @@
   "matched": "830 W ABRIENDO AVE, PUEBLO, CO, 81004",
   "method": "census-rooftop"
  },
+ "8330 W 80TH AVE, ARVADA, CO 80005": {
+  "lat": 39.841711,
+  "lon": -105.09048,
+  "matched": "8330 W 80TH AVE, ARVADA, CO, 80005",
+  "method": "census-rooftop"
+ },
  "84-2 CO HWY 105, PALMER LAKE, CO 80133": {
   "lat": 39.12184,
   "lon": -104.915171,
@@ -6239,6 +6365,12 @@
   "matched": "925 6TH ST, DEL NORTE, CO, 81132",
   "method": "census-rooftop"
  },
+ "925 SOUTH NIAGARA STREET, DENVER, CO 80224": {
+  "lat": 39.69967,
+  "lon": -104.910625,
+  "matched": "925 S NIAGARA ST, DENVER, CO, 80224",
+  "method": "census-rooftop"
+ },
  "928 RUSSELL AVENUE, WALSENBURG, CO 81089": {
   "lat": 37.621725,
   "lon": -104.777837,
@@ -6363,6 +6495,12 @@
   "lat": 38.87631,
   "lon": -104.839405,
   "matched": "985 W FILLMORE ST, COLORADO SPRINGS, CO, 80907",
+  "method": "census-rooftop"
+ },
+ "991 CAPTAIN JACK DRIVE, STEAMBOAT SPRINGS, CO 80487": {
+  "lat": 40.489585,
+  "lon": -106.85285,
+  "matched": "991 CAPTAIN JACK DR, STEAMBOAT SPRINGS, CO, 80487",
   "method": "census-rooftop"
  },
  "ALAMOSA, COLORADO": {

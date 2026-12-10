@@ -347,7 +347,7 @@ export const POPUP_LAYOUT = {
         { key: "website", label: "Website", linkText: "Visit website" },
         { key: "source",  label: "Source" }
     ],
-    hide: [
+    hide: ["website_source", 
         // provenance / audit trail
         "source_url", "geocode", "retrieved", "verified", "hifld_source_date",
         "address_status", "listed_in", "also_in_layer", "status_note", "location_note",
@@ -375,6 +375,8 @@ export const POPUP_LAYOUT = {
         certifier_list: "Certified Operator List",
         programs: "Programs (2-1-1)", agency: "Agency",
         organization: "Organization", site_type: "Site Type", rehire_colorado: "ReHire Colorado",
+        program: "Programs", program_cost: "Cost", how_to_apply: "How to Apply", population_served: "Who It Serves",
+        program_url: "ETPL Program Page", etpl_name: "Name on ETPL List",
         po_box_only: "PO Box Only", org_type: "Organization Type", area_served: "Area Served",
         mailing_address: "Mailing Address", tdd: "TDD", employer_phone: "Employer Phone",
         employer_fax: "Employer Fax", job_hotline: "Job Hotline", appointment_note: "Note",
@@ -405,6 +407,7 @@ export const LAYERS = [
     { file: "Reentry_and_Transitional_Services.geojson",      label: "Reentry & Transitional Services (L10)",         group: "Employment Service Providers", color: "#6A1B9A", shape: "diamond" },
     { file: "IPS_Agencies.geojson",                           label: "IPS Supported Employment (L8)",                 group: "Employment Service Providers", color: "#0277BD", shape: "triangle", visible: false },
     { file: "DVR_Offices.geojson",                            label: "Vocational Rehabilitation (DVR) Offices (L9)",  group: "Employment Service Providers", color: "#283593", shape: "circle", visible: false },
+    { file: "Nonprofit_Workforce_Development_Programs.geojson", label: "Nonprofit Workforce Programs (L26)",         group: "Employment Service Providers", color: "#00695C", shape: "diamond", visible: false },
     { file: "Workforce_Development_Training_Providers.geojson", label: "Training Providers - WIOA ETPL (L3)",         group: "Employment Service Providers", color: "#5C6BC0", shape: "circle", visible: false },
     { file: "Community_Colleges_and_Technical_Schools.geojson", label: "Community Colleges & Technical Schools (L16)", group: "Employment Service Providers", color: "#F9A825", shape: "book", visible: false },
     { file: "Adult_Education_and_GED_Programs.geojson",       label: "Adult Education & GED (L18)",                   group: "Employment Service Providers", color: "#FF8F00", shape: "book", visible: false },

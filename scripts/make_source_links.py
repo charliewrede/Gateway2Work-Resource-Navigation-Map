@@ -36,6 +36,7 @@ LAYERS = [
     (23, "Community Mental Health Providers", "Community_Mental_Health_Providers", "23_Community_Mental_Health.md"),
     (24, "Veterans Services (all VA facilities)", "Veterans_Employment_and_Reentry", "24_Veterans.md"),
     (25, "Social Enterprises and Transitional Employment", "Social_Enterprises_and_Transitional_Employment", "25_Social_Enterprises.md"),
+    (26, "Nonprofit Workforce Development Programs (added 2026-12-09)", "Nonprofit_Workforce_Development_Programs", "26_Nonprofit_Workforce.md"),
 ]
 
 
@@ -45,7 +46,7 @@ def cell(s):
 
 out = ["# Source links, layer by layer",
        "",
-       "Every source and link behind the map points, in framework order (layers 1-25).",
+       "Every source and link behind the map points, in framework order (layers 1-25, plus project-added layer 26).",
        "Generated from the GeoJSON by `scripts/make_source_links.py`; do not edit by hand.",
        "For how each source was found, checked and corrected, open the layer's write-up.",
        ""]

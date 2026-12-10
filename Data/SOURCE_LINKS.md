@@ -1,9 +1,9 @@
 # Source links, layer by layer
 
-Every source and link behind the map points, in framework order (layers 1-25).
+Every source and link behind the map points, in framework order (layers 1-25, plus project-added layer 26).
 Generated from the GeoJSON by `scripts/make_source_links.py`; do not edit by hand.
 For how each source was found, checked and corrected, open the layer's write-up.
-**Totals:** 1310 points, 166 distinct source/link pairs across 23 built layers.
+**Totals:** 1332 points, 184 distinct source/link pairs across 23 built layers.
 
 
 ## 1. Recovery-Friendly Employers
@@ -27,11 +27,11 @@ Write-up: [sources/02_Workforce_Centers.md](sources/02_Workforce_Centers.md)
 ## 3. Workforce Development Training Providers
 Write-up: [sources/03_Workforce_Development_Providers.md](sources/03_Workforce_Development_Providers.md)
 
-`Workforce_Development_Training_Providers.geojson` - 96 points, 1 source(s)
+`Workforce_Development_Training_Providers.geojson` - 95 points, 1 source(s)
 
 | # | Source | Link | Points | Used for |
 |---|---|---|---|---|
-| 1 | U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30) | [https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx](https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx) | 96 | (all points in this group) |
+| 1 | U.S. DOL TrainingProviderResults.gov - Colorado Eligible Training Provider List (as of 2024-06-30) | [https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx](https://www.trainingproviderresults.gov/data/DownloadPrograms.xlsx) | 95 | (all points in this group) |
 
 ## 4. Substance Use and Mental Health Treatment
 Write-up: [sources/04_Treatment_and_Mental_Health.md](sources/04_Treatment_and_Mental_Health.md)
@@ -362,4 +362,30 @@ Write-up: [sources/25_Social_Enterprises.md](sources/25_Social_Enterprises.md)
 | 6 | CO Attorney General Reentry Report (2021); address: ColoradoGives; Second Chance Business Coalition listing | [https://www.coloradogives.org/organization/MileHighWorkShop](https://www.coloradogives.org/organization/MileHighWorkShop) | 1 | Mile High WorkShop |
 | 7 | Rose Community Foundation handout (2024); address: own website | [https://womensbeanproject.com/](https://womensbeanproject.com/) | 1 | Women's Bean Project |
 | 8 | WAGEES partner page | [https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/](https://wageesco.org/community-partners/bridge-house-ready-to-work-boulder/) | 1 | Bridge House Ready to Work - Boulder |
+
+## 26. Nonprofit Workforce Development Programs (added 2026-12-09)
+Write-up: [sources/26_Nonprofit_Workforce.md](sources/26_Nonprofit_Workforce.md)
+
+`Nonprofit_Workforce_Development_Programs.geojson` - 23 points, 18 source(s)
+
+| # | Source | Link | Points | Used for |
+|---|---|---|---|---|
+| 1 | Organization's own website | [https://crosspurpose.org/apply/](https://crosspurpose.org/apply/) | 4 | (all points in this group) |
+| 2 | Organization's own website | [https://www.milehighyouthcorps.org/about-mhyc/get-in-touch/](https://www.milehighyouthcorps.org/about-mhyc/get-in-touch/) | 2 | Mile High Youth Corps - Headquarters; Mile High Youth Corps - Southern Front Range Office |
+| 3 | Organization's own website | [https://sccorps.org/crew-positions](https://sccorps.org/crew-positions) | 2 | Southwest Conservation Corps - Four Corners Office; Southwest Conservation Corps - Los Valles Office |
+| 4 | Organization's own website | [https://www.activatework.org/learn/tuition-free-tech-training/](https://www.activatework.org/learn/tuition-free-tech-training/) | 1 | ActivateWork / Per Scholas Denver (tech training) |
+| 5 | Organization's own website | [https://www.acc-den.org/employment-services](https://www.acc-den.org/employment-services) | 1 | African Community Center of Denver - Employment Services |
+| 6 | Organization's own website | [https://www.cwee.org/career-seekers/career-preparation/](https://www.cwee.org/career-seekers/career-preparation/) | 1 | Center for Work Education and Employment (CWEE) |
+| 7 | Organization's own website | [https://gridalternatives.org/workforce-development/](https://gridalternatives.org/workforce-development/) | 1 | GRID Alternatives Colorado - Solar Installation Training |
+| 8 | Organization's own website | [https://groundworkcolorado.org/programs/youth/](https://groundworkcolorado.org/programs/youth/) | 1 | Groundwork Colorado (Groundwork Denver) - GRIT Program |
+| 9 | Organization's own website | [https://www.rescue.org/united-states/denver-co](https://www.rescue.org/united-states/denver-co) | 1 | International Rescue Committee (IRC) in Denver - Employment Services |
+| 10 | Organization's own website | [https://www.jewishfamilyservice.org/employment/for-job-seekers](https://www.jewishfamilyservice.org/employment/for-job-seekers) | 1 | Jewish Family Service of Colorado - Employment Services |
+| 11 | Organization's own website | [https://lowerthebarrierco.org/list](https://lowerthebarrierco.org/list) | 1 | Lower the Barrier Colorado (LOVE Center training site) |
+| 12 | Organization's own website | [https://www.lfsrm.org/Refugee-Asylee](https://www.lfsrm.org/Refugee-Asylee) | 1 | Lutheran Family Services Rocky Mountains - Refugee & Asylee Services |
+| 13 | Organization's own website | [https://micasaresourcecenter.org/careerpathways/](https://micasaresourcecenter.org/careerpathways/) | 1 | Mi Casa Resource Center - Career Pathways |
+| 14 | Organization's own website | [https://www.veteranscenter.org/transition-and-employment/](https://www.veteranscenter.org/transition-and-employment/) | 1 | Mt. Carmel Veterans Service Center - Transition & Employment |
+| 15 | Organization's own website | [https://www.rockymountainyouthcorps.org/conservation-corps-18](https://www.rockymountainyouthcorps.org/conservation-corps-18) | 1 | Rocky Mountain Youth Corps - Conservation Corps 18+ |
+| 16 | Organization's own website | [https://thrivecolorado.org/jobseekers/](https://thrivecolorado.org/jobseekers/) | 1 | Thrive (Transformation at Work) |
+| 17 | Organization's own website | [https://www.wcccpartners.org/join-wccc](https://www.wcccpartners.org/join-wccc) | 1 | Western Colorado Conservation Corps (Mesa County Partners) |
+| 18 | Organization's own website | [https://workoptions.org/job-training/](https://workoptions.org/job-training/) | 1 | Work Options - Culinary Job Training |
 
